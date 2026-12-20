@@ -1,52 +1,28 @@
 {
-  "id": "./",
   "name": "通勤播放器",
   "short_name": "通勤播放器",
   "description": "每日复习音频、技术与面试语音、通勤音乐，手机点开即播。",
-  "lang": "zh-CN",
-  "start_url": "./?tab=all",
-  "scope": "./",
+  "start_url": "/takeoff-player/",
+  "scope": "/takeoff-player/",
   "display": "standalone",
+  "background_color": "#0b1220",
   "theme_color": "#0b1220",
-  "background_color": "#09111f",
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "/takeoff-player/icons/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "/takeoff-player/icons/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "type": "image/png"
     },
     {
-      "src": "icons/icon-maskable-512.png",
+      "src": "/takeoff-player/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
-    }
-  ],
-  "shortcuts": [
-    {
-      "name": "每日复习",
-      "short_name": "每日复习",
-      "url": "./?tab=daily",
-      "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]
-    },
-    {
-      "name": "技术与面试",
-      "short_name": "技术与面试",
-      "url": "./?tab=tech",
-      "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]
-    },
-    {
-      "name": "通勤音乐",
-      "short_name": "通勤音乐",
-      "url": "./?tab=music",
-      "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"}]
     }
   ]
 }

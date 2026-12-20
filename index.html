@@ -248,8 +248,11 @@ h1{margin:10px 0 8px;font-size:clamp(32px,7vw,52px);line-height:1.05;letter-spac
     showToast('通勤播放器已安装到手机桌面');
   });
   if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    window.addEventListener('load', async () => {
+      try {
+        const regs = await navigator.serviceWorker.getRegistrations();
+        for (const reg of regs) await reg.unregister();
+      } catch (e) {}
     });
   }
 
