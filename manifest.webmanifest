@@ -1,7 +1,7 @@
 {
-  "name": "通勤播放器",
-  "short_name": "通勤播放器",
-  "description": "每日复习音频、技术与面试语音、通勤音乐，手机点开即播。",
+  "name": "王天宇的通勤播放器",
+  "short_name": "王天宇播放器",
+  "description": "王天宇的个人通勤音频站：每日复习、技术与面试、技术快报、音乐、播客和读书。",
   "start_url": "/takeoff-player/",
   "scope": "/takeoff-player/",
   "display": "standalone",
