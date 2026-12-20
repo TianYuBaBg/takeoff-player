@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<meta name="robots" content="noindex,nofollow">
+<title>通勤播放器</title>
+<style>
+:root{--bg:#09111f;--panel:#111c2e;--line:#223149;--text:#edf4ff;--muted:#9db0cb;--accent:#3ee0a5;--accent2:#79b8ff;--glow:0 16px 50px rgba(0,0,0,.38);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;padding-bottom:calc(170px + env(safe-area-inset-bottom));background:radial-gradient(1000px 520px at 15% -10%,#16436a 0,transparent 55%),radial-gradient(760px 500px at 100% 5%,#12382f 0,transparent 55%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+button,input,a{-webkit-tap-highlight-color:transparent}
+button{font:inherit}
+.hero{max-width:960px;margin:0 auto;padding:44px 20px 8px}
+.kicker{font-size:12px;letter-spacing:.22em;color:var(--accent);font-weight:700}
+h1{margin:10px 0 8px;font-size:clamp(32px,7vw,52px);line-height:1.05;letter-spacing:-.04em}
+.hero p{margin:0;color:var(--muted);font-size:15px;line-height:1.7}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.pill{font-size:12px;color:#cbdcf4;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.045);border-radius:999px;padding:6px 10px}
+.wrap{max-width:960px;margin:0 auto;padding:18px 16px 26px}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0 16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 6px;flex:1 1 300px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;border:1px solid var(--line);background:rgba(17,28,46,.82);color:#c7d5eb;border-radius:999px;padding:9px 13px;cursor:pointer;font-size:13px}
+.tab[aria-selected="true"]{border-color:rgba(62,224,165,.65);background:rgba(62,224,165,.14);color:#e9fff7;font-weight:700}
+.tab .count{margin-left:5px;opacity:.62;font-size:11px}
+.search{flex:1 1 180px;min-width:130px;background:rgba(9,17,31,.62);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--text);outline:none;font-size:14px}
+.search:focus{border-color:var(--accent2);box-shadow:0 0 0 3px rgba(121,184,255,.12)}
+.list{display:flex;flex-direction:column;gap:8px}
+.track{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid transparent;background:rgba(16,28,46,.62);border-radius:15px;padding:11px 12px;color:inherit;cursor:pointer;transition:background .15s,border-color .15s}
+.track:hover{background:rgba(24,40,64,.86)}
+.track.active{border-color:rgba(62,224,165,.55);background:linear-gradient(100deg,rgba(62,224,165,.13),rgba(121,184,255,.08))}
+.track .num{width:27px;flex:0 0 27px;text-align:center;color:#7c91ad;font-size:12px;font-variant-numeric:tabular-nums}
+.track.active .num{color:var(--accent)}
+.track .txt{min-width:0;flex:1}
+.track .title{display:block;font-size:15px;line-height:1.45;font-weight:600;overflow-wrap:anywhere}
+.track .meta{display:block;margin-top:3px;color:var(--muted);font-size:12px;line-height:1.35}
+.track .dur{flex:0 0 auto;color:#a9bbd3;font-size:12px;font-variant-numeric:tabular-nums}
+.empty{padding:34px 16px;text-align:center;color:var(--muted);background:rgba(17,28,46,.5);border:1px dashed var(--line);border-radius:15px}
+.now{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,17,30,.93);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);box-shadow:0 -12px 40px rgba(0,0,0,.34);padding-bottom:env(safe-area-inset-bottom)}
+.now-inner{max-width:960px;margin:auto;padding:10px 16px 12px}
+.progress{display:flex;align-items:center;gap:9px;font-size:11px;color:#91a6c2;font-variant-numeric:tabular-nums}
+#seek{appearance:none;-webkit-appearance:none;flex:1;height:22px;background:transparent;cursor:pointer}
+#seek::-webkit-slider-runnable-track{height:4px;border-radius:99px;background:linear-gradient(to right,var(--accent) var(--p,0%),#2a3a52 var(--p,0%))}
+#seek::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:#fff;margin-top:-5px;box-shadow:0 0 0 3px rgba(62,224,165,.22)}
+#seek::-moz-range-track{height:4px;border-radius:99px;background:#2a3a52}
+#seek::-moz-range-progress{height:4px;border-radius:99px;background:var(--accent)}
+#seek::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:50%;background:#fff}
+.controls{display:flex;align-items:center;gap:8px;margin-top:3px}
+.ctrl{border:1px solid var(--line);background:rgba(255,255,255,.045);color:#e8f2ff;border-radius:50%;width:38px;height:38px;font-size:14px;cursor:pointer;display:grid;place-items:center;flex:0 0 auto}
+.ctrl:disabled{opacity:.35;cursor:default}
+.ctrl.main{background:var(--accent);border-color:var(--accent);color:#052116;width:46px;height:46px;font-size:19px;font-weight:900}
+.nowtxt{min-width:0;flex:1;padding:0 5px}
+#nowTitle{font-size:13px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#nowMeta{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.dl{font-size:12px;color:var(--accent2);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 10px;white-space:nowrap}
+.dl[hidden]{display:none}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(134px + env(safe-area-inset-bottom));background:#2a1720;border:1px solid #644458;color:#ffd9df;padding:9px 14px;border-radius:12px;font-size:13px;z-index:30;box-shadow:var(--glow);max-width:90vw}
+.toast[hidden]{display:none}
+.footer{max-width:960px;margin:0 auto;padding:2px 20px 18px;color:#7086a4;font-size:12px;line-height:1.7}
+@media (max-width:480px){.hero{padding-top:30px}.track{padding:10px}.track .title{font-size:14px}.ctrl{width:35px;height:35px}.ctrl.main{width:44px;height:44px}.dl{padding:7px 8px}.now-inner{padding-left:12px;padding-right:12px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="kicker">TAKEOFF PLAYER</div>
+  <h1>通勤播放器</h1>
+  <p>每天复习音频、技术面试语音、通勤音乐，一个页面直接播。</p>
+  <div class="pills"><span class="pill" id="statTracks">加载中…</span><span class="pill">点击列表即播放</span><span class="pill">可锁屏继续听</span></div>
+</header>
+<main class="wrap">
+  <div class="toolbar">
+    <div class="tabs" id="tabs" role="tablist" aria-label="音频分类"></div>
+    <input class="search" id="search" type="search" placeholder="搜索标题…" aria-label="搜索音频">
+  </div>
+  <div class="list" id="list"></div>
+</main>
+<footer class="footer">每日复习音频自动更新 · 音源存放在本公开仓库 · 所有音频可在当前页连续播放</footer>
+<div class="toast" id="toast" hidden></div>
+<div class="now" id="nowbar">
+  <div class="now-inner">
+    <div class="progress"><span id="cur">0:00</span><input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="播放进度"><span id="dur">0:00</span></div>
+    <div class="controls">
+      <button class="ctrl" id="prevBtn" aria-label="上一首">⏮</button>
+      <button class="ctrl main" id="playBtn" aria-label="播放">▶</button>
+      <button class="ctrl" id="nextBtn" aria-label="下一首">⏭</button>
+      <div class="nowtxt"><div id="nowTitle">选一个音频开始</div><div id="nowMeta">今日复习 / 技术面试 / 音乐</div></div>
+      <a class="dl" id="downloadLink" hidden download>下载</a>
+    </div>
+  </div>
+</div>
+<audio id="audio" preload="metadata"></audio>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const audio = $('audio'), listEl = $('list'), tabsEl = $('tabs'), searchEl = $('search');
+  const playBtn = $('playBtn'), prevBtn = $('prevBtn'), nextBtn = $('nextBtn'), seek = $('seek');
+  const curEl = $('cur'), durEl = $('dur'), nowTitle = $('nowTitle'), nowMeta = $('nowMeta'), dl = $('downloadLink'), toast = $('toast');
+  let catalog = null, activeGroup = 'all', active = null, queue = [], toastTimer = 0;
+  const groupMap = {};
+  const groupName = (id) => (groupMap[id] || (groupMap[id] = catalog.groups.find(g => g.id === id) || {name: id})).name;
+
+  function fmt(sec) {
+    if (!Number.isFinite(sec) || sec < 0) sec = 0;
+    sec = Math.floor(sec);
+    const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
+    return h ? `${h}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}` : `${m}:${String(s).padStart(2,'0')}`;
+  }
+  function showToast(msg) {
+    toast.textContent = msg; toast.hidden = false;
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.hidden = true, 4500);
+  }
+  function filtered() {
+    const q = searchEl.value.trim().toLowerCase();
+    return catalog.tracks.filter(t => (activeGroup === 'all' || t.groupId === activeGroup) &&
+      (!q || (t.title + ' ' + (t.meta || '')).toLowerCase().includes(q)));
+  }
+  function buildTabs() {
+    const tabs = [{id:'all', name:'全部'}].concat(catalog.groups);
+    tabsEl.innerHTML = '';
+    tabs.forEach(g => {
+      const b = document.createElement('button');
+      b.className = 'tab'; b.type = 'button'; b.setAttribute('role','tab'); b.dataset.group = g.id;
+      const n = g.id === 'all' ? catalog.tracks.length : catalog.tracks.filter(t => t.groupId === g.id).length;
+      const label = document.createElement('span'); label.textContent = g.name;
+      const count = document.createElement('span'); count.className = 'count'; count.textContent = String(n);
+      b.append(label, count);
+      b.setAttribute('aria-selected', String(g.id === activeGroup));
+      b.addEventListener('click', () => { activeGroup = g.id; searchEl.value=''; buildTabs(); render(); });
+      tabsEl.appendChild(b);
+    });
+  }
+  function render() {
+    queue = filtered();
+    listEl.innerHTML = '';
+    if (!queue.length) {
+      const e = document.createElement('div'); e.className='empty'; e.textContent='没有找到匹配的音频'; listEl.appendChild(e); return;
+    }
+    queue.forEach((t, i) => {
+      const b = document.createElement('button'); b.type='button'; b.className='track' + (active && active.id === t.id ? ' active' : ''); b.dataset.id=t.id;
+      const num = document.createElement('span'); num.className='num'; num.textContent = active && active.id === t.id ? '▶' : String(i+1);
+      const txt = document.createElement('span'); txt.className='txt';
+      const title = document.createElement('span'); title.className='title'; title.textContent=t.title;
+      const meta = document.createElement('span'); meta.className='meta'; meta.textContent=t.meta || groupName(t.groupId);
+      txt.append(title, meta);
+      const dur = document.createElement('span'); dur.className='dur'; dur.textContent=fmt(t.duration);
+      b.append(num, txt, dur);
+      b.addEventListener('click', () => playTrack(t));
+      listEl.appendChild(b);
+    });
+  }
+  function setActiveUI() {
+    document.querySelectorAll('.track').forEach(el => {
+      const on = active && el.dataset.id === active.id;
+      el.classList.toggle('active', !!on);
+      const n = el.querySelector('.num'); if (n) n.textContent = on ? '▶' : [...listEl.children].indexOf(el) + 1;
+    });
+    if (!active) return;
+    nowTitle.textContent = active.title; nowMeta.textContent = active.meta || groupName(active.groupId);
+    dl.hidden = false; dl.href = active.src; dl.setAttribute('download', active.src.split('/').pop() || 'audio.mp3');
+    if ('mediaSession' in navigator && 'MediaMetadata' in window) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({title: active.title, artist:'通勤播放器', album: groupName(active.groupId)});
+      } catch (e) {}
+    }
+  }
+  async function playTrack(t) {
+    if (active && audio.src && active.id === t.id) {
+      if (audio.paused) { try { await audio.play(); } catch (e) { showToast('播放失败：' + (e.message || e)); } } else audio.pause();
+      return;
+    }
+    active = t; setActiveUI();
+    audio.src = t.src; audio.load();
+    try { await audio.play(); } catch (e) { showToast('点一下播放按钮再试：' + (e.message || e)); updatePlayIcon(); }
+  }
+  function updatePlayIcon() { playBtn.textContent = audio.paused ? '▶' : '⏸'; playBtn.setAttribute('aria-label', audio.paused ? '播放' : '暂停'); }
+  function step(delta) {
+    if (!queue.length) return;
+    let idx = active ? queue.findIndex(t => t.id === active.id) : -1;
+    if (idx < 0) idx = delta > 0 ? -1 : 0;
+    idx = (idx + delta + queue.length) % queue.length;
+    playTrack(queue[idx]);
+  }
+  audio.addEventListener('play', updatePlayIcon);
+  audio.addEventListener('pause', updatePlayIcon);
+  audio.addEventListener('loadedmetadata', () => { if (Number.isFinite(audio.duration)) { durEl.textContent = fmt(audio.duration); seek.max = String(audio.duration); } });
+  audio.addEventListener('timeupdate', () => {
+    curEl.textContent = fmt(audio.currentTime);
+    const d = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : (active ? active.duration : 0);
+    if (d > 0) { seek.max = String(d); seek.value = String(audio.currentTime); seek.style.setProperty('--p', (audio.currentTime / d * 100).toFixed(2) + '%'); durEl.textContent = fmt(d); }
+  });
+  audio.addEventListener('ended', () => { updatePlayIcon(); if (queue.length > 1) step(1); else { seek.value = '0'; seek.style.setProperty('--p','0%'); } });
+  audio.addEventListener('error', () => showToast('音频加载失败，请刷新或检查网络'));
+  playBtn.addEventListener('click', () => {
+    if (!active) { if (queue.length) playTrack(queue[0]); else showToast('没有可播放的音频'); }
+    else if (audio.paused) { audio.play().catch(e => showToast('播放失败：' + (e.message || e))); } else audio.pause();
+  });
+  prevBtn.addEventListener('click', () => step(-1));
+  nextBtn.addEventListener('click', () => step(1));
+  seek.addEventListener('input', () => { if (active && Number.isFinite(audio.duration)) { audio.currentTime = Number(seek.value); const d=audio.duration; seek.style.setProperty('--p',(audio.currentTime/d*100).toFixed(2)+'%'); curEl.textContent=fmt(audio.currentTime); } });
+  searchEl.addEventListener('input', render);
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.setActionHandler('play', () => audio.play());
+      navigator.mediaSession.setActionHandler('pause', () => audio.pause());
+      navigator.mediaSession.setActionHandler('previoustrack', () => step(-1));
+      navigator.mediaSession.setActionHandler('nexttrack', () => step(1));
+    } catch (e) {}
+  }
+
+  fetch('tracks.json', {cache:'no-store'}).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(data => {
+    catalog = data;
+    $('statTracks').textContent = `${catalog.tracks.length} 个音频 · ${(catalog.tracks.reduce((s,t)=>s+(t.duration||0),0)/3600).toFixed(1)} 小时`;
+    buildTabs(); render();
+  }).catch(e => { listEl.innerHTML = '<div class="empty">播放列表加载失败：' + e.message + '<br>请刷新重试</div>'; });
+})();
+</script>
+</body>
+</html>
