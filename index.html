@@ -17,7 +17,7 @@
 :root{--bg:#06101d;--panel:rgba(14,28,48,.74);--line:rgba(161,202,255,.16);--text:#f2f8ff;--muted:#9bb1cb;--mint:#45e8b5;--sky:#79bdff;--gold:#ffd075;--pink:#ff9ec9;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;padding-bottom:calc(216px + env(safe-area-inset-bottom));background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;padding-bottom:calc(216px + env(safe-area-inset-bottom));background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(1000px 620px at 6% -12%,rgba(46,130,189,.55),transparent 58%),radial-gradient(860px 620px at 100% 2%,rgba(20,124,101,.48),transparent 56%),radial-gradient(900px 600px at 60% 105%,rgba(115,70,150,.22),transparent 60%),linear-gradient(180deg,#05101e 0%,#071522 46%,#06101d 100%)}
 body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.34;background-image:radial-gradient(rgba(255,255,255,.22) .7px,transparent .7px);background-size:22px 22px;mask-image:linear-gradient(to bottom,#000 0,transparent 68%)}
 button,input,a{-webkit-tap-highlight-color:transparent}
