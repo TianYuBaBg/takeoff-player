@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:48:17+00:00",
+  "generated_at": "2026-12-20T23:35:33+00:00",
   "groups": [
     {
       "id": "daily",
@@ -15,6 +15,11 @@
       "id": "technews",
       "name": "技术快报",
       "desc": "美团技术团队 / InfoQ 最新技术文章中文音频摘要"
+    },
+    {
+      "id": "ai",
+      "name": "AI 前沿",
+      "desc": "OpenAI 官方博客 / GitHub Blog 最新文章中文摘要"
     },
     {
       "id": "free",
@@ -264,6 +269,82 @@
       "external": true,
       "sourceUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
       "externalUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r"
+    },
+    {
+      "id": "ai:collection",
+      "groupId": "ai",
+      "title": "AI 前沿合集（6 条一次听完）",
+      "artist": "OpenAI / GitHub Blog",
+      "src": "audio/ai/%E5%90%88%E9%9B%86-AI%E5%89%8D%E6%B2%BF6%E6%9D%A1.mp3",
+      "duration": 212,
+      "meta": "OpenAI 官方博客 + GitHub Blog · 中文摘要",
+      "external": false
+    },
+    {
+      "id": "ai:openai-oversight",
+      "groupId": "ai",
+      "title": "OpenAI：测量人类对 Agent 主导 AI 研究的监督",
+      "artist": "OpenAI News",
+      "src": "audio/ai/01-openai-oversight.mp3",
+      "duration": 38,
+      "meta": "OpenAI News · 2026-12-18 · 中文摘要",
+      "external": true,
+      "externalUrl": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "id": "ai:openai-gptlive",
+      "groupId": "ai",
+      "title": "OpenAI：GPT-Live-1.2 带来全双工视频",
+      "artist": "OpenAI News",
+      "src": "audio/ai/02-openai-gptlive.mp3",
+      "duration": 33,
+      "meta": "OpenAI News · 2026-12-18 · 中文摘要",
+      "external": true,
+      "externalUrl": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "id": "ai:openai-qodo",
+      "groupId": "ai",
+      "title": "OpenAI：Qodo 用 AI 做代码审查，1.5 倍速度、少 50% token",
+      "artist": "OpenAI 客户案例",
+      "src": "audio/ai/03-openai-qodo.mp3",
+      "duration": 38,
+      "meta": "OpenAI 客户案例 · 2026-12-18 · 中文摘要",
+      "external": true,
+      "externalUrl": "https://openai.com/business/customer-stories/qodo"
+    },
+    {
+      "id": "ai:github-copilot-fusion",
+      "groupId": "ai",
+      "title": "GitHub：Copilot Fusion 怎么选模型？Copilot Day 问答",
+      "artist": "GitHub Blog",
+      "src": "audio/ai/04-github-copilot-fusion.mp3",
+      "duration": 36,
+      "meta": "GitHub Blog · 2026-12-17 · 中文摘要",
+      "external": true,
+      "externalUrl": "https://github.blog/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+    },
+    {
+      "id": "ai:github-evals",
+      "groupId": "ai",
+      "title": "GitHub：怎么用 evals 让 Copilot 更有效",
+      "artist": "GitHub Blog",
+      "src": "audio/ai/05-github-evals.mp3",
+      "duration": 36,
+      "meta": "GitHub Blog · 2026-12-16 · 中文摘要",
+      "external": true,
+      "externalUrl": "https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+    },
+    {
+      "id": "ai:github-copilot-energy",
+      "groupId": "ai",
+      "title": "GitHub：Copilot Fusion 如何节省编码代理的能耗",
+      "artist": "GitHub Blog",
+      "src": "audio/ai/06-github-copilot-energy.mp3",
+      "duration": 31,
+      "meta": "GitHub Blog · 2026-12-15 · 中文摘要",
+      "external": true,
+      "externalUrl": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
     },
     {
       "id": "free:180443",
@@ -1099,5 +1180,5 @@
       "meta": "通勤音乐 · 2026-10-27"
     }
   ],
-  "updated_note": "2026-12-21 05:50: removed Apple previews; added 10 full CC tracks from Free Music Archive + 7 Chinese tech-news audio (Meituan/InfoQ)."
+  "updated_note": "2026-12-21 07:45: added 7 AI-frontier audio items (OpenAI + GitHub Blog); total 128 tracks / 8 columns."
 }

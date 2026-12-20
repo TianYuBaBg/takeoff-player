@@ -4,13 +4,14 @@
 
 这是只用于公开播放器的仓库：页面 + 可公开的音频，不包含个人文档。每日复习音频会自动加入，按「每日复习」分类即可查看。
 
-## 栏目（7 个）
+## 栏目（8 个）
 
 | 栏目 | 内容 | 来源 |
 |---|---|---|
 | 每日复习 | 每天 21:00 自动更新的每日复习音频 | 本项目自制（Edge TTS） |
 | 技术与面试 | 16 讲技术面试短音频 + 16 讲合集 | 本项目自制 |
 | 技术快报 | 6 条中文技术文章摘要 + 合集 | 美团技术团队 3 篇、InfoQ 中文站 3 篇（最新文章，原文链接附在节目里） |
+| AI 前沿 | 6 条中文 AI 新闻摘要 + 合集 | OpenAI News / GitHub Blog 最新官方文章（2026-12-15 至 12-18，原文链接附在节目里） |
 | 自由音乐 | 10 首完整曲目 | Free Music Archive，CC BY / CC BY-SA 公开授权，艺术家与许可证见条目 |
 | Java 播客 | Oracle Inside Java 官方播客最新 5 期（英文） | 官方 RSS enclosure 直链 |
 | 读书充电 | 《国富论》有声书 6 集 | 从本地 `music` 音频中整理 |
@@ -22,6 +23,11 @@
 
 - 美团技术团队：[让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践](https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html)、[从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践](https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html)、[从模仿到自我纠错：Keeta 客服模型的 RSI 实践](https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html)
 - InfoQ 中文站：[AICon 2026 北京站落幕](https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ)、[Uber 通过模块化架构和隔离式集群重构广告市场](https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW)、[e2e 代理式测试框架 0.23](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r)
+
+### AI 前沿本期来源（2026-12-21）
+
+- OpenAI：[Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)、[Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)、[Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo)
+- GitHub Blog：[How GitHub Copilot Fusion picks a model](https://github.blog/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/)、[How to use evals to make GitHub Copilot more effective](https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/)、[How GitHub Copilot Fusion can save energy on coding agent tasks](https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
 
 ## 安装到手机桌面（PWA）
 
