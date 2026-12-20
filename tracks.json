@@ -1,17 +1,35 @@
 {
-  "generated_at": "2026-12-20T17:30:09+00:00",
+  "generated_at": "2026-12-20T17:47:24+00:00",
   "groups": [
     {
       "id": "daily",
-      "name": "每日复习"
+      "name": "每日复习",
+      "desc": "每天 21:00 自动更新"
     },
     {
       "id": "tech",
-      "name": "技术与面试"
+      "name": "技术与面试",
+      "desc": "16 讲高频考点、项目讲述与 HR 红线"
+    },
+    {
+      "id": "hot",
+      "name": "热门试听",
+      "desc": "Apple Music 中国榜 · 官方 30 秒试听（不下载、不存文件）"
+    },
+    {
+      "id": "book",
+      "name": "读书充电",
+      "desc": "《国富论》有声书（6 集）"
+    },
+    {
+      "id": "javapod",
+      "name": "Java 播客",
+      "desc": "Oracle Inside Java 官方播客 · 最新 5 期（英文）"
     },
     {
       "id": "music",
-      "name": "通勤音乐"
+      "name": "通勤音乐",
+      "desc": "本地收藏 · 81 个音频中已把《国富论》移到读书栏"
     }
   ],
   "tracks": [
@@ -160,6 +178,384 @@
       "meta": "技术与面试 · 16"
     },
     {
+      "id": "hot:255921025",
+      "groupId": "hot",
+      "title": "我不难过 — 孙燕姿",
+      "artist": "孙燕姿",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/b0/40/6db040c5-34fb-0873-a766-be6a4647a36e/mzaf_2285663894330283624.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #1 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87/255920420?i=255921025&uo=4"
+    },
+    {
+      "id": "hot:535824738",
+      "groupId": "hot",
+      "title": "晴天 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/d0/e7/20d0e7db-9c12-795a-d738-2fc3dde4ac9a/mzaf_10317517925583301645.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #2 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E6%99%B4%E5%A4%A9/535824731?i=535824738&uo=4"
+    },
+    {
+      "id": "hot:536115199",
+      "groupId": "hot",
+      "title": "搁浅 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/e6/e6/f7e6e6e4-4dfa-7e7f-b905-a67738621992/mzaf_5977864392377716485.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #3 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E6%90%81%E6%B5%85/536114662?i=536115199&uo=4"
+    },
+    {
+      "id": "hot:536115195",
+      "groupId": "hot",
+      "title": "七里香 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/4e/e2/994ee285-7c0d-73ab-85b7-8d3899a17242/mzaf_12441330510018253101.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #4 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E4%B8%83%E9%87%8C%E9%A6%99/536114662?i=536115195&uo=4"
+    },
+    {
+      "id": "hot:536009644",
+      "groupId": "hot",
+      "title": "发如雪 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/c1/6f/bac16f2d-765b-66bc-dbbe-641875368d3b/mzaf_13471254576706727031.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #5 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E5%8F%91%E5%A6%82%E9%9B%AA/536009641?i=536009644&uo=4"
+    },
+    {
+      "id": "hot:905226305",
+      "groupId": "hot",
+      "title": "我怀念的 — 孙燕姿",
+      "artist": "孙燕姿",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/12/cd/3112cdad-110b-9da9-88e4-0242f7efb715/mzaf_8081013030607847076.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #6 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E6%88%91%E6%80%80%E5%BF%B5%E7%9A%84/905226289?i=905226305&uo=4"
+    },
+    {
+      "id": "hot:913803072",
+      "groupId": "hot",
+      "title": "Love Options — BESTie",
+      "artist": "BESTie",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/a3/cd/aaa3cd99-677a-a7e5-43eb-1618daf2f700/mzaf_8528094798423796934.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #7 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/love-options/913802950?i=913803072&uo=4"
+    },
+    {
+      "id": "hot:587743637",
+      "groupId": "hot",
+      "title": "明明就 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/26/78/f8267897-56d4-113e-1229-25835d85a9cd/mzaf_6646037562562297510.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #8 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E6%98%8E%E6%98%8E%E5%B0%B1/587743633?i=587743637&uo=4"
+    },
+    {
+      "id": "hot:1624001317",
+      "groupId": "hot",
+      "title": "花海 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/3a/eb/1c3aebf6-4a62-d5ea-c817-135d74a3a69c/mzaf_15367067968247495108.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #9 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E8%8A%B1%E6%B5%B7/1624000713?i=1624001317&uo=4"
+    },
+    {
+      "id": "hot:1134344911",
+      "groupId": "hot",
+      "title": "爱错 — 王力宏",
+      "artist": "王力宏",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/56/e0/ce56e06c-498b-b424-a7b6-079ebd0154c6/mzaf_9100749884298557907.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #10 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E7%88%B1%E9%94%99/1134344345?i=1134344911&uo=4"
+    },
+    {
+      "id": "hot:536009753",
+      "groupId": "hot",
+      "title": "一路向北 (Bonus Track) — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/23/91/f6239173-79c5-663b-0894-b143753d1722/mzaf_10517715920157224642.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #11 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E4%B8%80%E8%B7%AF%E5%90%91%E5%8C%97-bonus-track/536009641?i=536009753&uo=4"
+    },
+    {
+      "id": "hot:535739349",
+      "groupId": "hot",
+      "title": "爱在西元前 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/57/b1/0457b1cf-eddf-e2af-a4a0-53544f0f1118/mzaf_17009623038916082523.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #12 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E7%88%B1%E5%9C%A8%E8%A5%BF%E5%85%83%E5%89%8D/535739206?i=535739349&uo=4"
+    },
+    {
+      "id": "hot:1336404847",
+      "groupId": "hot",
+      "title": "等你下课 (with 杨瑞代) — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/6b/9c/de6b9c3d-9958-651e-9a51-6d33cd2d1f33/mzaf_14025154633738503066.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #13 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E7%AD%89%E4%BD%A0%E4%B8%8B%E8%AF%BE-with-%E6%9D%A8%E7%91%9E%E4%BB%A3/1336404440?i=1336404847&uo=4"
+    },
+    {
+      "id": "hot:298837675",
+      "groupId": "hot",
+      "title": "开始懂了 — 孙燕姿",
+      "artist": "孙燕姿",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/7f/b3/9f7fb3f8-602b-5b34-d5fa-0690b731b044/mzaf_11696553960136214494.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #14 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E5%BC%80%E5%A7%8B%E6%87%82%E4%BA%86/298837646?i=298837675&uo=4"
+    },
+    {
+      "id": "hot:1624001324",
+      "groupId": "hot",
+      "title": "稻香 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/d8/da/afd8daa7-b2aa-fb44-b4e0-258ad25187f5/mzaf_18323630198043973445.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #15 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E7%A8%BB%E9%A6%99/1624000713?i=1624001324&uo=4"
+    },
+    {
+      "id": "hot:536162079",
+      "groupId": "hot",
+      "title": "半岛铁盒 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/49/2d/5d492d71-e1df-f87c-a217-1f5a46793c50/mzaf_15710362005868192426.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #16 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E5%8D%8A%E5%B2%9B%E9%93%81%E7%9B%92/536161722?i=536162079&uo=4"
+    },
+    {
+      "id": "hot:1095630246",
+      "groupId": "hot",
+      "title": "情歌 — 梁静茹",
+      "artist": "梁静茹",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/be/1c/72be1ca1-8236-1167-acf0-a2f7e0eb2f59/mzaf_14824218466385830524.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #17 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E6%83%85%E6%AD%8C/1095630068?i=1095630246&uo=4"
+    },
+    {
+      "id": "hot:6829122414",
+      "groupId": "hot",
+      "title": "Hong Kong (feat. 王菲季候風) — The Weeknd",
+      "artist": "The Weeknd",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/bc/8f/25bc8fa6-d5ce-1bb3-b0dc-6d756c8e0167/mzaf_11986309454262643541.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #18 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/hong-kong-feat-%E7%8E%8B%E8%8F%B2%E5%AD%A3%E5%80%99%E9%A2%A8/6829122413?i=6829122414&uo=4"
+    },
+    {
+      "id": "hot:536009642",
+      "groupId": "hot",
+      "title": "夜曲 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/d9/63/49d96370-e197-5629-b8bb-bdd954c1b576/mzaf_217123187122990137.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #19 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E5%A4%9C%E6%9B%B2/536009641?i=536009642&uo=4"
+    },
+    {
+      "id": "hot:905206660",
+      "groupId": "hot",
+      "title": "爱我还是他 — 陶喆",
+      "artist": "陶喆",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/27/9d/91279d8c-7117-7ce7-c77b-4406b2712442/mzaf_18429253256854806937.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #20 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E7%88%B1%E6%88%91%E8%BF%98%E6%98%AF%E4%BB%96/905206649?i=905206660&uo=4"
+    },
+    {
+      "id": "hot:1579903651",
+      "groupId": "hot",
+      "title": "特别的人 — 方大同",
+      "artist": "方大同",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/07/3b/58073b3d-0757-5c14-454f-26fc54b4925f/mzaf_10536451132764070294.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #21 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E7%89%B9%E5%88%AB%E7%9A%84%E4%BA%BA/1579903639?i=1579903651&uo=4"
+    },
+    {
+      "id": "hot:1443352465",
+      "groupId": "hot",
+      "title": "爱情转移 — 陈奕迅",
+      "artist": "陈奕迅",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/3c/2e/9c3c2eed-8702-02b4-5762-2f0f3de96e4a/mzaf_2964000792473274118.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #22 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E7%88%B1%E6%83%85%E8%BD%AC%E7%A7%BB/1443352354?i=1443352465&uo=4"
+    },
+    {
+      "id": "hot:1443375474",
+      "groupId": "hot",
+      "title": "葡萄成熟时 — 陈奕迅",
+      "artist": "陈奕迅",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/3c/8c/263c8c2f-581c-f0b3-1ffd-e4179cb68f4c/mzaf_11288138757540527541.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #23 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6/1443374875?i=1443375474&uo=4"
+    },
+    {
+      "id": "hot:1118757877",
+      "groupId": "hot",
+      "title": "告白气球 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/24/59/e5245986-c2d0-a701-5bde-bbc9373da1dc/mzaf_13819014783674734406.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #24 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83/1118757859?i=1118757877&uo=4"
+    },
+    {
+      "id": "hot:6771326799",
+      "groupId": "hot",
+      "title": "那天下雨了 — 周杰伦",
+      "artist": "周杰伦",
+      "src": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/5c/63/135c63a1-d9e7-a09f-4b47-6c7db86ba108/mzaf_5918155703069584701.plus.aac.p.m4a",
+      "duration": 30,
+      "meta": "Apple Music 中国榜 #25 · 30 秒官方试听",
+      "external": true,
+      "externalUrl": "https://music.apple.com/cn/album/%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86/6771326786?i=6771326799&uo=4"
+    },
+    {
+      "id": "book:2025-10/带你读懂《国富论》（完结）/00 导读：历史作为显影剂.mp3",
+      "groupId": "book",
+      "title": "00 导读：历史作为显影剂",
+      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/00%20%E5%AF%BC%E8%AF%BB%EF%BC%9A%E5%8E%86%E5%8F%B2%E4%BD%9C%E4%B8%BA%E6%98%BE%E5%BD%B1%E5%89%82.mp3",
+      "duration": 632,
+      "meta": "《国富论》· 有声书"
+    },
+    {
+      "id": "book:2025-10/带你读懂《国富论》（完结）/01 国家的财富是什么？.mp3",
+      "groupId": "book",
+      "title": "01 国家的财富是什么？",
+      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/01%20%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B4%A2%E5%AF%8C%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F.mp3",
+      "duration": 745,
+      "meta": "《国富论》· 有声书"
+    },
+    {
+      "id": "book:2025-10/带你读懂《国富论》（完结）/02 国家的财富如何增长.mp3",
+      "groupId": "book",
+      "title": "02 国家的财富如何增长",
+      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/02%20%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B4%A2%E5%AF%8C%E5%A6%82%E4%BD%95%E5%A2%9E%E9%95%BF.mp3",
+      "duration": 732,
+      "meta": "《国富论》· 有声书"
+    },
+    {
+      "id": "book:2025-10/带你读懂《国富论》（完结）/03 “看不见的手”如何发挥作用？.mp3",
+      "groupId": "book",
+      "title": "03 “看不见的手”如何发挥作用？",
+      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/03%20%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%89%8B%E2%80%9D%E5%A6%82%E4%BD%95%E5%8F%91%E6%8C%A5%E4%BD%9C%E7%94%A8%EF%BC%9F.mp3",
+      "duration": 658,
+      "meta": "《国富论》· 有声书"
+    },
+    {
+      "id": "book:2025-10/带你读懂《国富论》（完结）/04 人在经济生活里扮演什么角色？.MP3",
+      "groupId": "book",
+      "title": "04 人在经济生活里扮演什么角色？",
+      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/04%20%E4%BA%BA%E5%9C%A8%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB%E9%87%8C%E6%89%AE%E6%BC%94%E4%BB%80%E4%B9%88%E8%A7%92%E8%89%B2%EF%BC%9F.MP3",
+      "duration": 867,
+      "meta": "《国富论》· 有声书"
+    },
+    {
+      "id": "book:2025-10/带你读懂《国富论》（完结）/05 国家要承担哪些责任？.mp3",
+      "groupId": "book",
+      "title": "05 国家要承担哪些责任？",
+      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/05%20%E5%9B%BD%E5%AE%B6%E8%A6%81%E6%89%BF%E6%8B%85%E5%93%AA%E4%BA%9B%E8%B4%A3%E4%BB%BB%EF%BC%9F.mp3",
+      "duration": 925,
+      "meta": "《国富论》· 有声书"
+    },
+    {
+      "id": "insidejava:e4ef4691-003d-4143-a5af-1be57cfddf8c",
+      "groupId": "javapod",
+      "title": "\"AI Transformation Strategies\" [I/O]",
+      "artist": "Oracle Inside Java",
+      "src": "https://traffic.libsyn.com/secure/insidejava/ijp-78.mp3?dest-id=2318780",
+      "duration": 1112,
+      "meta": "Inside Java 官方播客 · 2026-12-17",
+      "external": true,
+      "externalUrl": "https://inside.java/podcast/78/"
+    },
+    {
+      "id": "insidejava:427f1632-9cd6-43be-9148-e8096537f40a",
+      "groupId": "javapod",
+      "title": "\"Everything Great in JDK 28\" [IJN]",
+      "artist": "Oracle Inside Java",
+      "src": "https://traffic.libsyn.com/secure/insidejava/2026-12-inside-java-news-118.mp3?dest-id=2318780",
+      "duration": 878,
+      "meta": "Inside Java 官方播客 · 2026-12-05",
+      "external": true,
+      "externalUrl": "https://inside.java/newscast/118"
+    },
+    {
+      "id": "insidejava:86a1c354-2845-4773-8e53-be5849b5b7ff",
+      "groupId": "javapod",
+      "title": "\"Java in the Age of AI\" [AtA]",
+      "artist": "Oracle Inside Java",
+      "src": "https://traffic.libsyn.com/secure/insidejava/ijp-76.mp3?dest-id=2318780",
+      "duration": 1442,
+      "meta": "Inside Java 官方播客 · 2026-11-26",
+      "external": true,
+      "externalUrl": "https://inside.java/podcast/76"
+    },
+    {
+      "id": "insidejava:162fb263-0544-4c82-8404-9233676252a1",
+      "groupId": "javapod",
+      "title": "\"Adaptive Heap Sizing + Numeric Conversion + Primitive Patterns\" [IJN]",
+      "artist": "Oracle Inside Java",
+      "src": "https://traffic.libsyn.com/secure/insidejava/2026-11-inside-java-news-117--podcast.mp3?dest-id=2318780",
+      "duration": 553,
+      "meta": "Inside Java 官方播客 · 2026-11-14",
+      "external": true,
+      "externalUrl": "https://inside.java/newscast/117/"
+    },
+    {
+      "id": "insidejava:46375157-f81a-47f2-a4fc-a7ffe53511cb",
+      "groupId": "javapod",
+      "title": "\"Valhalla? AI? Better Modules? String Templates?\" [AtA]",
+      "artist": "Oracle Inside Java",
+      "src": "https://traffic.libsyn.com/secure/insidejava/ijp-74.mp3?dest-id=2318780",
+      "duration": 2750,
+      "meta": "Inside Java 官方播客 · 2026-11-05",
+      "external": true,
+      "externalUrl": "https://inside.java/2026/11/04/podcast-074/"
+    },
+    {
       "id": "music:2025-10/Beautiful Journey-平井大#ipA0P.mp3",
       "groupId": "music",
       "title": "Beautiful Journey-平井大",
@@ -245,54 +641,6 @@
       "title": "太委屈-陶晶莹",
       "src": "audio/music/2025-10/%E5%A4%AA%E5%A7%94%E5%B1%88-%E9%99%B6%E6%99%B6%E8%8E%B9%2396ex.mp3",
       "duration": 291,
-      "meta": "通勤音乐 · 2025-10"
-    },
-    {
-      "id": "music:2025-10/带你读懂《国富论》（完结）/00 导读：历史作为显影剂.mp3",
-      "groupId": "music",
-      "title": "00 导读：历史作为显影剂",
-      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/00%20%E5%AF%BC%E8%AF%BB%EF%BC%9A%E5%8E%86%E5%8F%B2%E4%BD%9C%E4%B8%BA%E6%98%BE%E5%BD%B1%E5%89%82.mp3",
-      "duration": 632,
-      "meta": "通勤音乐 · 2025-10"
-    },
-    {
-      "id": "music:2025-10/带你读懂《国富论》（完结）/01 国家的财富是什么？.mp3",
-      "groupId": "music",
-      "title": "01 国家的财富是什么？",
-      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/01%20%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B4%A2%E5%AF%8C%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F.mp3",
-      "duration": 745,
-      "meta": "通勤音乐 · 2025-10"
-    },
-    {
-      "id": "music:2025-10/带你读懂《国富论》（完结）/02 国家的财富如何增长.mp3",
-      "groupId": "music",
-      "title": "02 国家的财富如何增长",
-      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/02%20%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B4%A2%E5%AF%8C%E5%A6%82%E4%BD%95%E5%A2%9E%E9%95%BF.mp3",
-      "duration": 732,
-      "meta": "通勤音乐 · 2025-10"
-    },
-    {
-      "id": "music:2025-10/带你读懂《国富论》（完结）/03 “看不见的手”如何发挥作用？.mp3",
-      "groupId": "music",
-      "title": "03 “看不见的手”如何发挥作用？",
-      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/03%20%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%89%8B%E2%80%9D%E5%A6%82%E4%BD%95%E5%8F%91%E6%8C%A5%E4%BD%9C%E7%94%A8%EF%BC%9F.mp3",
-      "duration": 658,
-      "meta": "通勤音乐 · 2025-10"
-    },
-    {
-      "id": "music:2025-10/带你读懂《国富论》（完结）/04 人在经济生活里扮演什么角色？.MP3",
-      "groupId": "music",
-      "title": "04 人在经济生活里扮演什么角色？",
-      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/04%20%E4%BA%BA%E5%9C%A8%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB%E9%87%8C%E6%89%AE%E6%BC%94%E4%BB%80%E4%B9%88%E8%A7%92%E8%89%B2%EF%BC%9F.MP3",
-      "duration": 867,
-      "meta": "通勤音乐 · 2025-10"
-    },
-    {
-      "id": "music:2025-10/带你读懂《国富论》（完结）/05 国家要承担哪些责任？.mp3",
-      "groupId": "music",
-      "title": "05 国家要承担哪些责任？",
-      "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/05%20%E5%9B%BD%E5%AE%B6%E8%A6%81%E6%89%BF%E6%8B%85%E5%93%AA%E4%BA%9B%E8%B4%A3%E4%BB%BB%EF%BC%9F.mp3",
-      "duration": 925,
       "meta": "通勤音乐 · 2025-10"
     },
     {
@@ -807,5 +1155,6 @@
       "duration": 285,
       "meta": "通勤音乐 · 2026-10-27"
     }
-  ]
+  ],
+  "updated_note": "2026-12-21: 新增热门试听（Apple官方30秒）、读书充电、Java官方播客；《国富论》从音乐移入读书"
 }

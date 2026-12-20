@@ -176,10 +176,15 @@ h1{margin:10px 0 8px;font-size:clamp(32px,7vw,52px);line-height:1.05;letter-spac
     });
     if (!active) return;
     nowTitle.textContent = active.title; nowMeta.textContent = active.meta || groupName(active.groupId);
-    dl.hidden = false; dl.href = active.src; dl.setAttribute('download', active.src.split('/').pop() || 'audio.mp3');
+    dl.hidden = false; dl.href = active.external ? (active.externalUrl || active.src) : active.src;
+    if (active.external) {
+      dl.textContent = '官方页面'; dl.removeAttribute('download'); dl.target = '_blank'; dl.rel = 'noopener';
+    } else {
+      dl.textContent = '下载'; dl.setAttribute('download', active.src.split('/').pop() || 'audio.mp3'); dl.removeAttribute('target'); dl.removeAttribute('rel');
+    }
     if ('mediaSession' in navigator && 'MediaMetadata' in window) {
       try {
-        navigator.mediaSession.metadata = new MediaMetadata({title: active.title, artist:'通勤播放器', album: groupName(active.groupId)});
+        navigator.mediaSession.metadata = new MediaMetadata({title: active.title, artist: active.artist || '通勤播放器', album: groupName(active.groupId)});
       } catch (e) {}
     }
   }
