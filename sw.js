@@ -1,4 +1,4 @@
-const CACHE = 'takeoff-player-shell-v3';
+const CACHE = 'takeoff-player-shell-v4';
 const SHELL = [
   './',
   './index.html',
