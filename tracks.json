@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:35:33+00:00",
+  "generated_at": "2026-12-21T11:08:58+00:00",
   "groups": [
     {
       "id": "daily",
@@ -35,6 +35,11 @@
       "id": "book",
       "name": "读书充电",
       "desc": "《国富论》有声书（6 集）"
+    },
+    {
+      "id": "novel",
+      "name": "小说",
+      "desc": "《凡人修仙传》官方正版有声书入口 · 付费内容仅提供官方链接"
     },
     {
       "id": "music",
@@ -578,6 +583,18 @@
       "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/05%20%E5%9B%BD%E5%AE%B6%E8%A6%81%E6%89%BF%E6%8B%85%E5%93%AA%E4%BA%9B%E8%B4%A3%E4%BB%BB%EF%BC%9F.mp3",
       "duration": 925,
       "meta": "《国富论》· 有声书"
+    },
+    {
+      "id": "novel:fanren-xiuxian",
+      "groupId": "novel",
+      "title": "凡人修仙传 · 姜广涛配音多播版（官方正版）",
+      "artist": "忘语 / 喜马拉雅",
+      "src": null,
+      "duration": 0,
+      "meta": "官方付费有声书 · 前40集免费试听 · 点击打开喜马拉雅官方专辑",
+      "linkOnly": true,
+      "external": true,
+      "externalUrl": "https://www.ximalaya.com/album/61310701"
     },
     {
       "id": "music:2025-10/Beautiful Journey-平井大#ipA0P.mp3",

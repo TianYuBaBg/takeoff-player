@@ -140,7 +140,7 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
 <main class="wrap">
   <div class="section-head">
     <div><span class="section-kicker">YOUR LIBRARY</span><h2>今天想听什么？</h2></div>
-    <div class="section-note">8 个栏目 · 每日复习、技术面试、技术快报、AI 前沿、音乐、播客、读书<br>每一段都值得你的通勤时间</div>
+    <div class="section-note">9 个栏目 · 每日复习、技术面试、技术快报、AI 前沿、音乐、播客、读书、小说<br>每一段都值得你的通勤时间</div>
   </div>
   <div class="toolbar">
     <div class="tabs" id="tabs" role="tablist" aria-label="音频栏目"></div>
@@ -179,7 +179,7 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
   const installBtn = $('installBtn'), installHint = $('installHint');
   const groupMap = {};
   const groupName = (id) => (groupMap[id] || (groupMap[id] = catalog.groups.find(g => g.id === id) || {name: id})).name;
-  const iconMap = {all:'✦',daily:'📖',tech:'🛠',technews:'📰',free:'🎧',javapod:'🎙',book:'📚',music:'💿'};
+  const iconMap = {all:'✦',daily:'📖',tech:'🛠',technews:'📰',ai:'✨',free:'🎧',javapod:'🎙',book:'📚',novel:'📕',music:'💿'};
 
   function fmt(sec) {
     if (!Number.isFinite(sec) || sec < 0) sec = 0;
@@ -224,12 +224,12 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
     }
     queue.forEach((t, i) => {
       const b = document.createElement('button'); b.type='button'; b.className='track' + (active && active.id === t.id ? ' active' : ''); b.dataset.id=t.id; b.dataset.group=t.groupId;
-      const num = document.createElement('span'); num.className='num'; num.textContent = active && active.id === t.id ? '▶' : String(i+1);
+      const num = document.createElement('span'); num.className='num'; num.textContent = active && active.id === t.id ? '▶' : (t.linkOnly ? '↗' : String(i+1));
       const txt = document.createElement('span'); txt.className='txt';
       const title = document.createElement('span'); title.className='title'; title.textContent=t.title;
       const meta = document.createElement('span'); meta.className='meta'; meta.textContent=t.meta || groupName(t.groupId);
       txt.append(title, meta);
-      const dur = document.createElement('span'); dur.className='dur'; dur.textContent=fmt(t.duration);
+      const dur = document.createElement('span'); dur.className='dur'; dur.textContent=t.linkOnly ? '官方' : fmt(t.duration);
       b.append(num, txt, dur);
       b.addEventListener('click', () => playTrack(t));
       listEl.appendChild(b);
@@ -239,7 +239,8 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
     document.querySelectorAll('.track').forEach((el, idx) => {
       const on = active && el.dataset.id === active.id;
       el.classList.toggle('active', !!on);
-      const n = el.querySelector('.num'); if (n) n.textContent = on ? '▶' : String(idx + 1);
+      const t = catalog.tracks.find(x => x.id === el.dataset.id);
+      const n = el.querySelector('.num'); if (n) n.textContent = on ? '▶' : (t && t.linkOnly ? '↗' : String(idx + 1));
     });
     if (!active) return;
     nowTitle.textContent = active.title; nowMeta.textContent = active.meta || groupName(active.groupId);
@@ -256,6 +257,7 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
     }
   }
   async function playTrack(t) {
+    if (t.linkOnly) { if (t.externalUrl) window.open(t.externalUrl, '_blank', 'noopener'); return; }
     if (active && audio.src && active.id === t.id) {
       if (audio.paused) { try { await audio.play(); } catch (e) { showToast('播放失败：' + (e.message || e)); } } else audio.pause();
       return;
@@ -270,11 +272,12 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
     nowbar.classList.toggle('playing', !audio.paused);
   }
   function step(delta) {
-    if (!queue.length) return;
-    let idx = active ? queue.findIndex(t => t.id === active.id) : -1;
+    const playable = queue.filter(t => !t.linkOnly);
+    if (!playable.length) return;
+    let idx = active ? playable.findIndex(t => t.id === active.id) : -1;
     if (idx < 0) idx = delta > 0 ? -1 : 0;
-    idx = (idx + delta + queue.length) % queue.length;
-    playTrack(queue[idx]);
+    idx = (idx + delta + playable.length) % playable.length;
+    playTrack(playable[idx]);
   }
   audio.addEventListener('play', updatePlayIcon);
   audio.addEventListener('pause', updatePlayIcon);
@@ -284,7 +287,7 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
     const d = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : (active ? active.duration : 0);
     if (d > 0) { seek.max = String(d); seek.value = String(audio.currentTime); seek.style.setProperty('--p', (audio.currentTime / d * 100).toFixed(2) + '%'); durEl.textContent = fmt(d); }
   });
-  audio.addEventListener('ended', () => { updatePlayIcon(); if (queue.length > 1) step(1); else { seek.value = '0'; seek.style.setProperty('--p','0%'); } });
+  audio.addEventListener('ended', () => { updatePlayIcon(); if (queue.filter(t => !t.linkOnly).length > 1) step(1); else { seek.value = '0'; seek.style.setProperty('--p','0%'); } });
   audio.addEventListener('error', () => showToast('音频加载失败，请刷新或检查网络'));
   playBtn.addEventListener('click', () => {
     if (!active) { if (queue.length) playTrack(queue[0]); else showToast('没有可播放的音频'); }
@@ -322,7 +325,8 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
     catalog = data;
     const wantedTab = new URLSearchParams(location.search).get('tab');
     if (wantedTab && (wantedTab === 'all' || catalog.groups.some(g => g.id === wantedTab))) activeGroup = wantedTab;
-    $('statTracks').textContent = `${catalog.tracks.length} 个音频 · ${(catalog.tracks.reduce((s,t)=>s+(t.duration||0),0)/3600).toFixed(1)} 小时`;
+    const audioTracks = catalog.tracks.filter(t => !t.linkOnly);
+    $('statTracks').textContent = `${audioTracks.length} 个音频 · ${(audioTracks.reduce((s,t)=>s+(t.duration||0),0)/3600).toFixed(1)} 小时`;
     buildTabs(); render();
   }).catch(e => { listEl.innerHTML = '<div class="empty">播放列表加载失败：' + e.message + '<br>请刷新重试</div>'; });
 })();
