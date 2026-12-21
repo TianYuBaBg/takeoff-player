@@ -2,9 +2,36 @@
 
 在线使用：https://tianyubabg.github.io/takeoff-player/
 
-这是只用于公开播放器的仓库：页面 + 可公开的音频，不包含个人文档。每日复习音频会自动加入，按「每日复习」分类即可查看。
+这是只用于公开播放器的仓库：页面 + 可公开的音频，不包含个人文档。每日复习音频会自动加入「每日复习」专辑。
 
-## 栏目（9 个）
+## 通用专辑 JSON 结构（`albums.json`）
+
+播放器改为**专辑（album）→ 剧集（episode）**两级结构；页面的列表、专辑目录、断点续播、倍速都是数据驱动的，不再写死栏目。
+
+- 默认数据文件：`albums.json`；也可用 `?data=<URL>` 指定外部 JSON（该 JSON 需允许 CORS；episode 的 `src` 可为绝对 URL 或相对 JSON 文件的路径）。
+- `?album=demo` 可直接打开某张专辑；旧 `?tab=tech` 形式也兼容。
+- 示例模板：[albums.example.json](albums.example.json)：两张测试专辑 + 2 条公开测试音频（SoundHelix Song 1/2），专门验证目录切换、断点续播、倍速。
+- 每张专辑：`id/title/description/icon/accent/episodes[]`。
+- 每个剧集：`id`（全局唯一，用来保存断点）、`title`、`src`（MP3 URL）、`duration`（秒，可空）、`meta`、可选 `external`/`externalUrl`、`linkOnly`。
+- 本地存储键：`takeoff-player-state-v2`，保存每集播放位置、上次播放的专辑/剧集、倍速（0.75/1/1.25/1.5/1.75/2×）；下次打开会自动回到上次剧集并停在上次位置（浏览器禁止自动播放，要点播放继续）。
+- 专辑目录切换：顶部栏目胶囊（`全部` + 所有专辑）与 `?album=` 链接；切歌自动跳过 `linkOnly` 的官方外链入口。
+
+```json
+{
+  "schemaVersion": 1,
+  "defaultAlbumId": "demo-a",
+  "albums": [{
+    "id": "demo-a", "title": "专辑标题", "description": "简介",
+    "icon": "🎧", "accent": "#79bdff",
+    "episodes": [{
+      "id": "ep-001", "title": "第 1 集", "src": "https://example.com/ep1.mp3",
+      "duration": 180, "meta": "来源 · 备注"
+    }]
+  }]
+}
+```
+
+## 专辑（10 张）
 
 | 栏目 | 内容 | 来源 |
 |---|---|---|
@@ -16,6 +43,7 @@
 | Java 播客 | Oracle Inside Java 官方播客最新 5 期（英文） | 官方 RSS enclosure 直链 |
 | 读书充电 | 《国富论》有声书 6 集 | 从本地 `music` 音频中整理 |
 | 小说 | 《凡人修仙传》官方正版入口（1 条，不是站内音频） | 喜马拉雅官方付费专辑，前 40 集可试听；点击卡片打开官方页面 |
+| 公开测试专辑（占位） | 2 条公开测试音频（SoundHelix Song 1 / 2） | SoundHelix 公开音频示例；专用于验证目录切换、断点续播、倍速 |
 | 通勤音乐 | 本地收藏音乐 75 首 | 本机 H 盘导入（已去掉重复） |
 
 > 版权说明：**没有从 gequbao.com 抓取或搬运未授权的热门流行歌曲。** 原「热门试听」30 秒 Apple 预览已移除，改成可合法公开播放的 Free Music Archive CC BY / BY-SA **完整曲目**（已保存到 `audio/free/`，每条保留作者、许可证和原始链接）；技术快报是原创中文摘要音频（附原文链接）；Java 播客直接播官方 RSS 的音频链接。音乐版权归各原作者所有。
@@ -38,7 +66,7 @@
 - 安装后桌面出现「通勤播放器」图标，独立全屏窗口打开，可锁屏继续播放。
 - 支持 PWA 的浏览器会把它当应用安装；旧浏览器只会创建普通桌面快捷方式。
 
-> 2026-12-21 兼容性修正：对比在小米 17 Pro Chrome 上能正常安装的 RoamDial 后，把 manifest 改成与它相同的**根路径绝对地址**（`start_url` / `scope` / icons 都是 `/takeoff-player/...`，不带 `?tab=` 查询），并去掉 `id`、`shortcuts` 和 Service Worker（RoamDial 也没有 SW）。页面仍保留分类与 `?tab=daily|tech|music|hot|book|javapod` 直达参数。
+> 2026-12-21 兼容性修正：对比在小米 17 Pro Chrome 上能正常安装的 RoamDial 后，把 manifest 改成与它相同的**根路径绝对地址**（`start_url` / `scope` / icons 都是 `/takeoff-player/...`），并去掉 `id`、`shortcuts` 和 Service Worker。新版用 `?album=daily|tech|music|demo` 直达专辑；旧 `?tab=` 参数仍兼容。
 
 ### 点安装后「正在安装」消失、桌面没图标怎么办
 

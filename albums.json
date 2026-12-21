@@ -1,0 +1,1140 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-21T11:25:36+00:00",
+  "player": {
+    "name": "王天宇的通勤播放器",
+    "brand": "TY"
+  },
+  "defaultAlbumId": "daily",
+  "albums": [
+    {
+      "id": "daily",
+      "title": "每日复习",
+      "icon": "📖",
+      "accent": "#ffd075",
+      "description": "每天 21:00 自动更新",
+      "episodes": [
+        {
+          "id": "daily:2026-12-21",
+          "title": "2026-12-21 每日复习资料",
+          "src": "audio/daily/2026-12-21.mp3",
+          "duration": 811,
+          "meta": "每日复习 · 2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "技术与面试",
+      "icon": "🛠",
+      "accent": "#6ee8c0",
+      "description": "16 讲高频考点 + 项目 + HR",
+      "episodes": [
+        {
+          "id": "tech:collection",
+          "title": "16 讲合集（一次听完）",
+          "src": "audio/tech/%E5%90%88%E9%9B%86-16%E8%AE%B2.mp3",
+          "duration": 855,
+          "meta": "技术与面试 · 约 14.3 分钟"
+        },
+        {
+          "id": "tech:01",
+          "title": "线程池：7 个参数 + 为什么不用 Executors",
+          "src": "audio/tech/01-%E7%BA%BF%E7%A8%8B%E6%B1%A0.mp3",
+          "duration": 64,
+          "meta": "技术与面试 · 01"
+        },
+        {
+          "id": "tech:02",
+          "title": "并发与锁：volatile / synchronized / CAS / AQS",
+          "src": "audio/tech/02-%E5%B9%B6%E5%8F%91%E4%B8%8E%E9%94%81.mp3",
+          "duration": 56,
+          "meta": "技术与面试 · 02"
+        },
+        {
+          "id": "tech:03",
+          "title": "JVM：内存区域 + CPU 100% / OOM 怎么查",
+          "src": "audio/tech/03-JVM.mp3",
+          "duration": 56,
+          "meta": "技术与面试 · 03"
+        },
+        {
+          "id": "tech:04",
+          "title": "Spring：IoC、AOP 和事务失效",
+          "src": "audio/tech/04-Spring.mp3",
+          "duration": 49,
+          "meta": "技术与面试 · 04"
+        },
+        {
+          "id": "tech:05",
+          "title": "MySQL 索引与慢 SQL 优化",
+          "src": "audio/tech/05-MySQL%E7%B4%A2%E5%BC%95%E4%B8%8E%E6%85%A2SQL%E4%BC%98%E5%8C%96.mp3",
+          "duration": 54,
+          "meta": "技术与面试 · 05"
+        },
+        {
+          "id": "tech:06",
+          "title": "MySQL 事务隔离与 MVCC",
+          "src": "audio/tech/06-MySQL%E4%BA%8B%E5%8A%A1%E9%9A%94%E7%A6%BB%E4%B8%8EMVCC.mp3",
+          "duration": 49,
+          "meta": "技术与面试 · 06"
+        },
+        {
+          "id": "tech:07",
+          "title": "Redis 缓存三问与分布式锁",
+          "src": "audio/tech/07-Redis%E7%BC%93%E5%AD%98%E4%B8%89%E9%97%AE%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81.mp3",
+          "duration": 71,
+          "meta": "技术与面试 · 07"
+        },
+        {
+          "id": "tech:08",
+          "title": "Kafka / RabbitMQ 消息队列",
+          "src": "audio/tech/08-Kafka-RabbitMQ%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97.mp3",
+          "duration": 73,
+          "meta": "技术与面试 · 08"
+        },
+        {
+          "id": "tech:09",
+          "title": "分布式事务、Nacos 和 K8s",
+          "src": "audio/tech/09-%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E3%80%81Nacos%E5%92%8CK8s.mp3",
+          "duration": 71,
+          "meta": "技术与面试 · 09"
+        },
+        {
+          "id": "tech:10",
+          "title": "AI 辅助开发、RAG 和 Agent",
+          "src": "audio/tech/10-AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91%E3%80%81RAG%E5%92%8CAgent.mp3",
+          "duration": 55,
+          "meta": "技术与面试 · 10"
+        },
+        {
+          "id": "tech:11",
+          "title": "项目讲述 1：新奥城燃数字化平台",
+          "src": "audio/tech/11-%E9%A1%B9%E7%9B%AE1.mp3",
+          "duration": 55,
+          "meta": "技术与面试 · 11"
+        },
+        {
+          "id": "tech:12",
+          "title": "项目讲述 2：订单综合管理系统",
+          "src": "audio/tech/12-%E9%A1%B9%E7%9B%AE2.mp3",
+          "duration": 34,
+          "meta": "技术与面试 · 12"
+        },
+        {
+          "id": "tech:13",
+          "title": "项目讲述 3：当前电力项目",
+          "src": "audio/tech/13-%E9%A1%B9%E7%9B%AE3.mp3",
+          "duration": 32,
+          "meta": "技术与面试 · 13"
+        },
+        {
+          "id": "tech:14",
+          "title": "HR 追问与红线",
+          "src": "audio/tech/14-HR.mp3",
+          "duration": 33,
+          "meta": "技术与面试 · 14"
+        },
+        {
+          "id": "tech:15",
+          "title": "30 秒自我介绍",
+          "src": "audio/tech/15-%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D.mp3",
+          "duration": 46,
+          "meta": "技术与面试 · 15"
+        },
+        {
+          "id": "tech:16",
+          "title": "非研发岗位：售前 / 项目经理 / 数据治理怎么讲",
+          "src": "audio/tech/16-%E9%9D%9E%E7%A0%94%E5%8F%91%E8%BF%81%E7%A7%BB.mp3",
+          "duration": 56,
+          "meta": "技术与面试 · 16"
+        }
+      ]
+    },
+    {
+      "id": "technews",
+      "title": "技术快报",
+      "icon": "📰",
+      "accent": "#7fc0ff",
+      "description": "美团技术团队 / InfoQ 最新技术文章中文音频摘要",
+      "episodes": [
+        {
+          "id": "technews:collection",
+          "title": "技术快报合集（6 条一次听完）",
+          "artist": "美团技术团队 / InfoQ 中文站",
+          "src": "audio/technews/%E5%90%88%E9%9B%86-%E6%8A%80%E6%9C%AF%E5%BF%AB%E6%8A%A56%E6%9D%A1.mp3",
+          "duration": 308,
+          "meta": "美团技术团队 + InfoQ 中文站 · 中文摘要",
+          "external": false,
+          "sourceUrl": null
+        },
+        {
+          "id": "technews:mt-ontology",
+          "title": "美团：让 Agent 看懂业务数据，本体在搜索运营中的探索与实践",
+          "artist": "美团技术团队",
+          "src": "audio/technews/01-mt-ontology.mp3",
+          "duration": 59,
+          "meta": "美团技术团队 · 2026-12-10 · 中文摘要",
+          "external": true,
+          "sourceUrl": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+          "externalUrl": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html"
+        },
+        {
+          "id": "technews:mt-aide",
+          "title": "美团：从代码生成到可信交付，AIDE 数据研发 Agent 实践",
+          "artist": "美团技术团队",
+          "src": "audio/technews/02-mt-aide.mp3",
+          "duration": 57,
+          "meta": "美团技术团队 · 2026-12-03 · 中文摘要",
+          "external": true,
+          "sourceUrl": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+          "externalUrl": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"
+        },
+        {
+          "id": "technews:mt-rsr",
+          "title": "美团：从模仿到自我纠错，Keeta 客服模型的 RSI 实践",
+          "artist": "美团技术团队",
+          "src": "audio/technews/03-mt-rsr.mp3",
+          "duration": 44,
+          "meta": "美团技术团队 · 2026-11-26 · 中文摘要",
+          "external": true,
+          "sourceUrl": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+          "externalUrl": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"
+        },
+        {
+          "id": "technews:iq-aicon",
+          "title": "InfoQ：AICon 2026 北京站落幕，AI Agent 规模化落地与工程边界",
+          "artist": "InfoQ 中文站",
+          "src": "audio/technews/04-iq-aicon.mp3",
+          "duration": 47,
+          "meta": "InfoQ 中文站 · 2026-12-20 · 中文摘要",
+          "external": true,
+          "sourceUrl": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
+          "externalUrl": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ"
+        },
+        {
+          "id": "technews:iq-uber-ads",
+          "title": "InfoQ：Uber 通过模块化架构和隔离式集群重构广告市场",
+          "artist": "InfoQ 中文站",
+          "src": "audio/technews/05-iq-uber-ads.mp3",
+          "duration": 52,
+          "meta": "InfoQ 中文站 · 2026-12-20 · 中文摘要",
+          "external": true,
+          "sourceUrl": "https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW",
+          "externalUrl": "https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW"
+        },
+        {
+          "id": "technews:iq-e2e",
+          "title": "InfoQ：e2e 代理式测试框架 0.23，经 ACP 运行代理测试步骤",
+          "artist": "InfoQ 中文站",
+          "src": "audio/technews/06-iq-e2e.mp3",
+          "duration": 50,
+          "meta": "InfoQ 中文站 · 2026-12-20 · 中文摘要",
+          "external": true,
+          "sourceUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+          "externalUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI 前沿",
+      "icon": "✨",
+      "accent": "#b5a0ff",
+      "description": "OpenAI 官方博客 / GitHub Blog 最新文章中文摘要",
+      "episodes": [
+        {
+          "id": "ai:collection",
+          "title": "AI 前沿合集（6 条一次听完）",
+          "artist": "OpenAI / GitHub Blog",
+          "src": "audio/ai/%E5%90%88%E9%9B%86-AI%E5%89%8D%E6%B2%BF6%E6%9D%A1.mp3",
+          "duration": 212,
+          "meta": "OpenAI 官方博客 + GitHub Blog · 中文摘要",
+          "external": false
+        },
+        {
+          "id": "ai:openai-oversight",
+          "title": "OpenAI：测量人类对 Agent 主导 AI 研究的监督",
+          "artist": "OpenAI News",
+          "src": "audio/ai/01-openai-oversight.mp3",
+          "duration": 38,
+          "meta": "OpenAI News · 2026-12-18 · 中文摘要",
+          "external": true,
+          "externalUrl": "https://openai.com/index/human-oversight-of-ai-research"
+        },
+        {
+          "id": "ai:openai-gptlive",
+          "title": "OpenAI：GPT-Live-1.2 带来全双工视频",
+          "artist": "OpenAI News",
+          "src": "audio/ai/02-openai-gptlive.mp3",
+          "duration": 33,
+          "meta": "OpenAI News · 2026-12-18 · 中文摘要",
+          "external": true,
+          "externalUrl": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "id": "ai:openai-qodo",
+          "title": "OpenAI：Qodo 用 AI 做代码审查，1.5 倍速度、少 50% token",
+          "artist": "OpenAI 客户案例",
+          "src": "audio/ai/03-openai-qodo.mp3",
+          "duration": 38,
+          "meta": "OpenAI 客户案例 · 2026-12-18 · 中文摘要",
+          "external": true,
+          "externalUrl": "https://openai.com/business/customer-stories/qodo"
+        },
+        {
+          "id": "ai:github-copilot-fusion",
+          "title": "GitHub：Copilot Fusion 怎么选模型？Copilot Day 问答",
+          "artist": "GitHub Blog",
+          "src": "audio/ai/04-github-copilot-fusion.mp3",
+          "duration": 36,
+          "meta": "GitHub Blog · 2026-12-17 · 中文摘要",
+          "external": true,
+          "externalUrl": "https://github.blog/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+        },
+        {
+          "id": "ai:github-evals",
+          "title": "GitHub：怎么用 evals 让 Copilot 更有效",
+          "artist": "GitHub Blog",
+          "src": "audio/ai/05-github-evals.mp3",
+          "duration": 36,
+          "meta": "GitHub Blog · 2026-12-16 · 中文摘要",
+          "external": true,
+          "externalUrl": "https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+        },
+        {
+          "id": "ai:github-copilot-energy",
+          "title": "GitHub：Copilot Fusion 如何节省编码代理的能耗",
+          "artist": "GitHub Blog",
+          "src": "audio/ai/06-github-copilot-energy.mp3",
+          "duration": 31,
+          "meta": "GitHub Blog · 2026-12-15 · 中文摘要",
+          "external": true,
+          "externalUrl": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "title": "自由音乐",
+      "icon": "🎧",
+      "accent": "#c7a1ff",
+      "description": "Free Music Archive · CC BY/BY-SA · 完整曲目",
+      "episodes": [
+        {
+          "id": "free:180443",
+          "title": "Take it when it comes (Driving busy city streets daytime guitar) — Lorenzo's Music",
+          "artist": "Lorenzo's Music",
+          "src": "audio/free/fma-180443.mp3",
+          "duration": 130,
+          "meta": "Free Music Archive · CC BY-SA · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/Lorenzos_Music/Rom-Comm_Mixtape/13_Take_it_when_it_comes_Driving_busy_city_streets_daytime_guitar/",
+          "license": "CC BY-SA",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/"
+        },
+        {
+          "id": "free:163193",
+          "title": "Chill Breeze — Evan Schaeffer",
+          "artist": "Evan Schaeffer",
+          "src": "audio/free/fma-163193.mp3",
+          "duration": 207,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/Evan_Schaeffer/Glow_1216/Evan_Schaeffer_-_14_-_Chill_Breeze_1474/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:263154",
+          "title": "Chill Out — 1000 Handz",
+          "artist": "1000 Handz",
+          "src": "audio/free/fma-263154.mp3",
+          "duration": 183,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/chill-out-1/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:222870",
+          "title": "Chill Down — Mr Smith",
+          "artist": "Mr Smith",
+          "src": "audio/free/fma-222870.mp3",
+          "duration": 207,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/mr-smith/fever-dreams-1/chill-down/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:280245",
+          "title": "Chill Groovin — Joseph Sacco",
+          "artist": "Joseph Sacco",
+          "src": "audio/free/fma-280245.mp3",
+          "duration": 184,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/joseph-sacco/walk-in-the-park/chill-groovin/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:215195",
+          "title": "Constance Chill — Mr Smith",
+          "artist": "Mr Smith",
+          "src": "audio/free/fma-215195.mp3",
+          "duration": 89,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/mr-smith/fever-dreams-1/constance-chill/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:270712",
+          "title": "Chill Factor — Geoff Harvey - Purple Planet Music",
+          "artist": "Geoff Harvey - Purple Planet Music",
+          "src": "audio/free/fma-270712.mp3",
+          "duration": 125,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/beach-life/chill-factor/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:209050",
+          "title": "After Chill — Squire Tuck",
+          "artist": "Squire Tuck",
+          "src": "audio/free/fma-209050.mp3",
+          "duration": 244,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/squire-tuck/ambient-sounds/after-chill/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:185973",
+          "title": "Away — Meydän",
+          "artist": "Meydän",
+          "src": "audio/free/fma-185973.mp3",
+          "duration": 200,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/Meydan/Ambient_1860/Away_1569/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:263765",
+          "title": "Electronic Inspirational — Music for Creators",
+          "artist": "Music for Creators",
+          "src": "audio/free/fma-263765.mp3",
+          "duration": 143,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/fretbound/electronic-background-music/electronic-inspirational/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        }
+      ]
+    },
+    {
+      "id": "javapod",
+      "title": "Java 播客",
+      "icon": "🎙",
+      "accent": "#ffa985",
+      "description": "Oracle Inside Java 官方播客 · 最新 5 期（英文）",
+      "episodes": [
+        {
+          "id": "insidejava:e4ef4691-003d-4143-a5af-1be57cfddf8c",
+          "title": "\"AI Transformation Strategies\" [I/O]",
+          "artist": "Oracle Inside Java",
+          "src": "https://traffic.libsyn.com/secure/insidejava/ijp-78.mp3?dest-id=2318780",
+          "duration": 1112,
+          "meta": "Inside Java 官方播客 · 2026-12-17",
+          "external": true,
+          "externalUrl": "https://inside.java/podcast/78/"
+        },
+        {
+          "id": "insidejava:427f1632-9cd6-43be-9148-e8096537f40a",
+          "title": "\"Everything Great in JDK 28\" [IJN]",
+          "artist": "Oracle Inside Java",
+          "src": "https://traffic.libsyn.com/secure/insidejava/2026-12-inside-java-news-118.mp3?dest-id=2318780",
+          "duration": 878,
+          "meta": "Inside Java 官方播客 · 2026-12-05",
+          "external": true,
+          "externalUrl": "https://inside.java/newscast/118"
+        },
+        {
+          "id": "insidejava:86a1c354-2845-4773-8e53-be5849b5b7ff",
+          "title": "\"Java in the Age of AI\" [AtA]",
+          "artist": "Oracle Inside Java",
+          "src": "https://traffic.libsyn.com/secure/insidejava/ijp-76.mp3?dest-id=2318780",
+          "duration": 1442,
+          "meta": "Inside Java 官方播客 · 2026-11-26",
+          "external": true,
+          "externalUrl": "https://inside.java/podcast/76"
+        },
+        {
+          "id": "insidejava:162fb263-0544-4c82-8404-9233676252a1",
+          "title": "\"Adaptive Heap Sizing + Numeric Conversion + Primitive Patterns\" [IJN]",
+          "artist": "Oracle Inside Java",
+          "src": "https://traffic.libsyn.com/secure/insidejava/2026-11-inside-java-news-117--podcast.mp3?dest-id=2318780",
+          "duration": 553,
+          "meta": "Inside Java 官方播客 · 2026-11-14",
+          "external": true,
+          "externalUrl": "https://inside.java/newscast/117/"
+        },
+        {
+          "id": "insidejava:46375157-f81a-47f2-a4fc-a7ffe53511cb",
+          "title": "\"Valhalla? AI? Better Modules? String Templates?\" [AtA]",
+          "artist": "Oracle Inside Java",
+          "src": "https://traffic.libsyn.com/secure/insidejava/ijp-74.mp3?dest-id=2318780",
+          "duration": 2750,
+          "meta": "Inside Java 官方播客 · 2026-11-05",
+          "external": true,
+          "externalUrl": "https://inside.java/2026/11/04/podcast-074/"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "title": "读书充电",
+      "icon": "📚",
+      "accent": "#ffd075",
+      "description": "《国富论》有声书（6 集）",
+      "episodes": [
+        {
+          "id": "book:2025-10/带你读懂《国富论》（完结）/00 导读：历史作为显影剂.mp3",
+          "title": "00 导读：历史作为显影剂",
+          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/00%20%E5%AF%BC%E8%AF%BB%EF%BC%9A%E5%8E%86%E5%8F%B2%E4%BD%9C%E4%B8%BA%E6%98%BE%E5%BD%B1%E5%89%82.mp3",
+          "duration": 632,
+          "meta": "《国富论》· 有声书"
+        },
+        {
+          "id": "book:2025-10/带你读懂《国富论》（完结）/01 国家的财富是什么？.mp3",
+          "title": "01 国家的财富是什么？",
+          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/01%20%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B4%A2%E5%AF%8C%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F.mp3",
+          "duration": 745,
+          "meta": "《国富论》· 有声书"
+        },
+        {
+          "id": "book:2025-10/带你读懂《国富论》（完结）/02 国家的财富如何增长.mp3",
+          "title": "02 国家的财富如何增长",
+          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/02%20%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B4%A2%E5%AF%8C%E5%A6%82%E4%BD%95%E5%A2%9E%E9%95%BF.mp3",
+          "duration": 732,
+          "meta": "《国富论》· 有声书"
+        },
+        {
+          "id": "book:2025-10/带你读懂《国富论》（完结）/03 “看不见的手”如何发挥作用？.mp3",
+          "title": "03 “看不见的手”如何发挥作用？",
+          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/03%20%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%89%8B%E2%80%9D%E5%A6%82%E4%BD%95%E5%8F%91%E6%8C%A5%E4%BD%9C%E7%94%A8%EF%BC%9F.mp3",
+          "duration": 658,
+          "meta": "《国富论》· 有声书"
+        },
+        {
+          "id": "book:2025-10/带你读懂《国富论》（完结）/04 人在经济生活里扮演什么角色？.MP3",
+          "title": "04 人在经济生活里扮演什么角色？",
+          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/04%20%E4%BA%BA%E5%9C%A8%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB%E9%87%8C%E6%89%AE%E6%BC%94%E4%BB%80%E4%B9%88%E8%A7%92%E8%89%B2%EF%BC%9F.MP3",
+          "duration": 867,
+          "meta": "《国富论》· 有声书"
+        },
+        {
+          "id": "book:2025-10/带你读懂《国富论》（完结）/05 国家要承担哪些责任？.mp3",
+          "title": "05 国家要承担哪些责任？",
+          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/05%20%E5%9B%BD%E5%AE%B6%E8%A6%81%E6%89%BF%E6%8B%85%E5%93%AA%E4%BA%9B%E8%B4%A3%E4%BB%BB%EF%BC%9F.mp3",
+          "duration": 925,
+          "meta": "《国富论》· 有声书"
+        }
+      ]
+    },
+    {
+      "id": "novel",
+      "title": "小说",
+      "icon": "📕",
+      "accent": "#ff9ec9",
+      "description": "《凡人修仙传》官方正版有声书入口 · 付费内容仅提供官方链接",
+      "episodes": [
+        {
+          "id": "novel:fanren-xiuxian",
+          "title": "凡人修仙传 · 姜广涛配音多播版（官方正版）",
+          "artist": "忘语 / 喜马拉雅",
+          "src": null,
+          "duration": 0,
+          "meta": "官方付费有声书 · 前40集免费试听 · 点击打开喜马拉雅官方专辑",
+          "linkOnly": true,
+          "external": true,
+          "externalUrl": "https://www.ximalaya.com/album/61310701"
+        }
+      ]
+    },
+    {
+      "id": "demo",
+      "title": "公开测试专辑（占位）",
+      "icon": "🧪",
+      "accent": "#ffd075",
+      "description": "2 条公开测试音频 · 验证专辑目录切换、断点续播、0.75–2 倍速",
+      "episodes": [
+        {
+          "id": "demo:song-1",
+          "title": "公开测试音频 1 · SoundHelix Song 1",
+          "artist": "SoundHelix",
+          "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+          "duration": 373,
+          "meta": "公开测试链接 · SoundHelix Song 1",
+          "external": true,
+          "externalUrl": "https://www.soundhelix.com/audio-examples"
+        },
+        {
+          "id": "demo:song-2",
+          "title": "公开测试音频 2 · SoundHelix Song 2",
+          "artist": "SoundHelix",
+          "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+          "duration": 426,
+          "meta": "公开测试链接 · SoundHelix Song 2",
+          "external": true,
+          "externalUrl": "https://www.soundhelix.com/audio-examples"
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title": "通勤音乐",
+      "icon": "💿",
+      "accent": "#7de7ea",
+      "description": "本地收藏 · 75 首",
+      "episodes": [
+        {
+          "id": "music:2025-10/Beautiful Journey-平井大#ipA0P.mp3",
+          "title": "Beautiful Journey-平井大",
+          "src": "audio/music/2025-10/Beautiful%20Journey-%E5%B9%B3%E4%BA%95%E5%A4%A7%23ipA0P.mp3",
+          "duration": 258,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/DEPAPEPE - Wedding Bell - 纯音乐版_爱给网_aigei_com.mp3",
+          "title": "DEPAPEPE - Wedding Bell - 纯音乐版_爱给网_aigei_com",
+          "src": "audio/music/2025-10/DEPAPEPE%20-%20Wedding%20Bell%20-%20%E7%BA%AF%E9%9F%B3%E4%B9%90%E7%89%88_%E7%88%B1%E7%BB%99%E7%BD%91_aigei_com.mp3",
+          "duration": 290,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/Perfect-Ed Sheeran#eXSXd.mp3",
+          "title": "Perfect-Ed Sheeran",
+          "src": "audio/music/2025-10/Perfect-Ed%20Sheeran%23eXSXd.mp3",
+          "duration": 263,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/一起来看流星雨-曾轶可#1H02i.mp3",
+          "title": "一起来看流星雨-曾轶可",
+          "src": "audio/music/2025-10/%E4%B8%80%E8%B5%B7%E6%9D%A5%E7%9C%8B%E6%B5%81%E6%98%9F%E9%9B%A8-%E6%9B%BE%E8%BD%B6%E5%8F%AF%231H02i.mp3",
+          "duration": 171,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/下一个天亮-郭静#a0rP.mp3",
+          "title": "下一个天亮-郭静",
+          "src": "audio/music/2025-10/%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%A4%A9%E4%BA%AE-%E9%83%AD%E9%9D%99%23a0rP.mp3",
+          "duration": 267,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/为你我受冷风吹-林忆莲#9LuV.mp3",
+          "title": "为你我受冷风吹-林忆莲",
+          "src": "audio/music/2025-10/%E4%B8%BA%E4%BD%A0%E6%88%91%E5%8F%97%E5%86%B7%E9%A3%8E%E5%90%B9-%E6%9E%97%E5%BF%86%E8%8E%B2%239LuV.mp3",
+          "duration": 260,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/你的酒馆对我打了烊-陈雪凝#hQPDe.mp3",
+          "title": "你的酒馆对我打了烊-陈雪凝",
+          "src": "audio/music/2025-10/%E4%BD%A0%E7%9A%84%E9%85%92%E9%A6%86%E5%AF%B9%E6%88%91%E6%89%93%E4%BA%86%E7%83%8A-%E9%99%88%E9%9B%AA%E5%87%9D%23hQPDe.mp3",
+          "duration": 251,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/凡人歌-李宗盛#fwbnH.mp3",
+          "title": "凡人歌-李宗盛",
+          "src": "audio/music/2025-10/%E5%87%A1%E4%BA%BA%E6%AD%8C-%E6%9D%8E%E5%AE%97%E7%9B%9B%23fwbnH.mp3",
+          "duration": 232,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/夏天的风-蓝心羽#k3Q6I.mp3",
+          "title": "夏天的风-蓝心羽",
+          "src": "audio/music/2025-10/%E5%A4%8F%E5%A4%A9%E7%9A%84%E9%A3%8E-%E8%93%9D%E5%BF%83%E7%BE%BD%23k3Q6I.mp3",
+          "duration": 242,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/夜空中最亮的星-逃跑计划#1Gr4o.mp3",
+          "title": "夜空中最亮的星-逃跑计划",
+          "src": "audio/music/2025-10/%E5%A4%9C%E7%A9%BA%E4%B8%AD%E6%9C%80%E4%BA%AE%E7%9A%84%E6%98%9F-%E9%80%83%E8%B7%91%E8%AE%A1%E5%88%92%231Gr4o.mp3",
+          "duration": 252,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/太委屈-陶晶莹#96ex.mp3",
+          "title": "太委屈-陶晶莹",
+          "src": "audio/music/2025-10/%E5%A4%AA%E5%A7%94%E5%B1%88-%E9%99%B6%E6%99%B6%E8%8E%B9%2396ex.mp3",
+          "duration": 291,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/平凡之路.翻自 朴树.-猫匿爽子.苏煜寞#1KVAL.mp3",
+          "title": "平凡之路.翻自 朴树.-猫匿爽子.苏煜寞",
+          "src": "audio/music/2025-10/%E5%B9%B3%E5%87%A1%E4%B9%8B%E8%B7%AF.%E7%BF%BB%E8%87%AA%20%E6%9C%B4%E6%A0%91.-%E7%8C%AB%E5%8C%BF%E7%88%BD%E5%AD%90.%E8%8B%8F%E7%85%9C%E5%AF%9E%231KVAL.mp3",
+          "duration": 301,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/幻听-许嵩#1r8ZS.mp3",
+          "title": "幻听-许嵩",
+          "src": "audio/music/2025-10/%E5%B9%BB%E5%90%AC-%E8%AE%B8%E5%B5%A9%231r8ZS.mp3",
+          "duration": 273,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/搀扶-马健涛#2FdYs3.mp3",
+          "title": "搀扶-马健涛",
+          "src": "audio/music/2025-10/%E6%90%80%E6%89%B6-%E9%A9%AC%E5%81%A5%E6%B6%9B%232FdYs3.mp3",
+          "duration": 328,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/旅行的意义-曾轶可#cecjajch.mp3",
+          "title": "旅行的意义-曾轶可",
+          "src": "audio/music/2025-10/%E6%97%85%E8%A1%8C%E7%9A%84%E6%84%8F%E4%B9%89-%E6%9B%BE%E8%BD%B6%E5%8F%AF%23cecjajch.mp3",
+          "duration": 134,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/明明白白我的心-陈淑桦.成龙#9lPG.mp3",
+          "title": "明明白白我的心-陈淑桦.成龙",
+          "src": "audio/music/2025-10/%E6%98%8E%E6%98%8E%E7%99%BD%E7%99%BD%E6%88%91%E7%9A%84%E5%BF%83-%E9%99%88%E6%B7%91%E6%A1%A6.%E6%88%90%E9%BE%99%239lPG.mp3",
+          "duration": 297,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/春庭雪-寒情#2l9QfN.mp3",
+          "title": "春庭雪-寒情",
+          "src": "audio/music/2025-10/%E6%98%A5%E5%BA%AD%E9%9B%AA-%E5%AF%92%E6%83%85%232l9QfN.mp3",
+          "duration": 241,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/最美的瞬间-小阿七#2q1dN0.mp3",
+          "title": "最美的瞬间-小阿七",
+          "src": "audio/music/2025-10/%E6%9C%80%E7%BE%8E%E7%9A%84%E7%9E%AC%E9%97%B4-%E5%B0%8F%E9%98%BF%E4%B8%83%232q1dN0.mp3",
+          "duration": 20,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/有何不可-许嵩#aiSY.mp3",
+          "title": "有何不可-许嵩",
+          "src": "audio/music/2025-10/%E6%9C%89%E4%BD%95%E4%B8%8D%E5%8F%AF-%E8%AE%B8%E5%B5%A9%23aiSY.mp3",
+          "duration": 242,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/有形的翅膀-张韶涵#1xVR9.mp3",
+          "title": "有形的翅膀-张韶涵",
+          "src": "audio/music/2025-10/%E6%9C%89%E5%BD%A2%E7%9A%84%E7%BF%85%E8%86%80-%E5%BC%A0%E9%9F%B6%E6%B6%B5%231xVR9.mp3",
+          "duration": 216,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/未必 -孤独的岛--陆杰awr#cdffbigafd.mp3",
+          "title": "未必 -孤独的岛--陆杰awr",
+          "src": "audio/music/2025-10/%E6%9C%AA%E5%BF%85%20-%E5%AD%A4%E7%8B%AC%E7%9A%84%E5%B2%9B--%E9%99%86%E6%9D%B0awr%23cdffbigafd.mp3",
+          "duration": 195,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/海阔天空-Beyond#1KCj8.mp3",
+          "title": "海阔天空-Beyond",
+          "src": "audio/music/2025-10/%E6%B5%B7%E9%98%94%E5%A4%A9%E7%A9%BA-Beyond%231KCj8.mp3",
+          "duration": 325,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/清明雨上-许嵩#1DBFv.mp3",
+          "title": "清明雨上-许嵩",
+          "src": "audio/music/2025-10/%E6%B8%85%E6%98%8E%E9%9B%A8%E4%B8%8A-%E8%AE%B8%E5%B5%A9%231DBFv.mp3",
+          "duration": 220,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/纸短情长-烟把儿乐队#2mlTxp.mp3",
+          "title": "纸短情长-烟把儿乐队",
+          "src": "audio/music/2025-10/%E7%BA%B8%E7%9F%AD%E6%83%85%E9%95%BF-%E7%83%9F%E6%8A%8A%E5%84%BF%E4%B9%90%E9%98%9F%232mlTxp.mp3",
+          "duration": 174,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/给你们-张宇#9ipv.mp3",
+          "title": "给你们-张宇",
+          "src": "audio/music/2025-10/%E7%BB%99%E4%BD%A0%E4%BB%AC-%E5%BC%A0%E5%AE%87%239ipv.mp3",
+          "duration": 288,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/认错-许嵩#cegbdbi.mp3",
+          "title": "认错-许嵩",
+          "src": "audio/music/2025-10/%E8%AE%A4%E9%94%99-%E8%AE%B8%E5%B5%A9%23cegbdbi.mp3",
+          "duration": 276,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/跳楼机-LBI利比.时柏尘.#2ERJIJ.mp3",
+          "title": "跳楼机-LBI利比.时柏尘.",
+          "src": "audio/music/2025-10/%E8%B7%B3%E6%A5%BC%E6%9C%BA-LBI%E5%88%A9%E6%AF%94.%E6%97%B6%E6%9F%8F%E5%B0%98.%232ERJIJ.mp3",
+          "duration": 202,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/酸酸甜甜就是我-张含韵#8REa.mp3",
+          "title": "酸酸甜甜就是我-张含韵",
+          "src": "audio/music/2025-10/%E9%85%B8%E9%85%B8%E7%94%9C%E7%94%9C%E5%B0%B1%E6%98%AF%E6%88%91-%E5%BC%A0%E5%90%AB%E9%9F%B5%238REa.mp3",
+          "duration": 219,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-10/飘洋过海来看你-李宗盛#1IFWL.mp3",
+          "title": "飘洋过海来看你-李宗盛",
+          "src": "audio/music/2025-10/%E9%A3%98%E6%B4%8B%E8%BF%87%E6%B5%B7%E6%9D%A5%E7%9C%8B%E4%BD%A0-%E6%9D%8E%E5%AE%97%E7%9B%9B%231IFWL.mp3",
+          "duration": 256,
+          "meta": "通勤音乐 · 2025-10"
+        },
+        {
+          "id": "music:2025-11-20/M500003dZK2d3cLF0Q.mp3",
+          "title": "M500003dZK2d3cLF0Q",
+          "src": "audio/music/2025-11-20/M500003dZK2d3cLF0Q.mp3",
+          "duration": 222,
+          "meta": "通勤音乐 · 2025-11-20"
+        },
+        {
+          "id": "music:2025-11-20/Stay With Me-Sam Smith#2CqNt6.mp3",
+          "title": "Stay With Me-Sam Smith",
+          "src": "audio/music/2025-11-20/Stay%20With%20Me-Sam%20Smith%232CqNt6.mp3",
+          "duration": 173,
+          "meta": "通勤音乐 · 2025-11-20"
+        },
+        {
+          "id": "music:2025-11-20/ラブ・ストーリーは突然に-小田和正#2pMWnO.mp3",
+          "title": "ラブ・ストーリーは突然に-小田和正",
+          "src": "audio/music/2025-11-20/%E3%83%A9%E3%83%96%E3%83%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC%E3%81%AF%E7%AA%81%E7%84%B6%E3%81%AB-%E5%B0%8F%E7%94%B0%E5%92%8C%E6%AD%A3%232pMWnO.mp3",
+          "duration": 294,
+          "meta": "通勤音乐 · 2025-11-20"
+        },
+        {
+          "id": "music:2025-11-20/名探偵コナン メインテーマ-动漫原声#baqo.mp3",
+          "title": "名探偵コナン メインテーマ-动漫原声",
+          "src": "audio/music/2025-11-20/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3%20%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%86%E3%83%BC%E3%83%9E-%E5%8A%A8%E6%BC%AB%E5%8E%9F%E5%A3%B0%23baqo.mp3",
+          "duration": 153,
+          "meta": "通勤音乐 · 2025-11-20"
+        },
+        {
+          "id": "music:2025-11-20/小宇-蓝心羽#hOj8G.mp3",
+          "title": "小宇-蓝心羽",
+          "src": "audio/music/2025-11-20/%E5%B0%8F%E5%AE%87-%E8%93%9D%E5%BF%83%E7%BE%BD%23hOj8G.mp3",
+          "duration": 269,
+          "meta": "通勤音乐 · 2025-11-20"
+        },
+        {
+          "id": "music:2025-11-20/真夜中のドア.stay with me-松原みき#2uYs71.mp3",
+          "title": "真夜中のドア.stay with me-松原みき",
+          "src": "audio/music/2025-11-20/%E7%9C%9F%E5%A4%9C%E4%B8%AD%E3%81%AE%E3%83%89%E3%82%A2.stay%20with%20me-%E6%9D%BE%E5%8E%9F%E3%81%BF%E3%81%8D%232uYs71.mp3",
+          "duration": 312,
+          "meta": "通勤音乐 · 2025-11-20"
+        },
+        {
+          "id": "music:2025-11-20/科目三-许志航#2xGn1K.mp3",
+          "title": "科目三-许志航",
+          "src": "audio/music/2025-11-20/%E7%A7%91%E7%9B%AE%E4%B8%89-%E8%AE%B8%E5%BF%97%E8%88%AA%232xGn1K.mp3",
+          "duration": 91,
+          "meta": "通勤音乐 · 2025-11-20"
+        },
+        {
+          "id": "music:2025-11-20/遇见-孙燕姿#9Dqo.mp3",
+          "title": "遇见-孙燕姿",
+          "src": "audio/music/2025-11-20/%E9%81%87%E8%A7%81-%E5%AD%99%E7%87%95%E5%A7%BF%239Dqo.mp3",
+          "duration": 211,
+          "meta": "通勤音乐 · 2025-11-20"
+        },
+        {
+          "id": "music:2025-11-4/New Boy-朴树#91tu.mp3",
+          "title": "New Boy-朴树",
+          "src": "audio/music/2025-11-4/New%20Boy-%E6%9C%B4%E6%A0%91%2391tu.mp3",
+          "duration": 224,
+          "meta": "通勤音乐 · 2025-11-4"
+        },
+        {
+          "id": "music:2025-11-4/一直很安静-阿桑#8Pv5.mp3",
+          "title": "一直很安静-阿桑",
+          "src": "audio/music/2025-11-4/%E4%B8%80%E7%9B%B4%E5%BE%88%E5%AE%89%E9%9D%99-%E9%98%BF%E6%A1%91%238Pv5.mp3",
+          "duration": 247,
+          "meta": "通勤音乐 · 2025-11-4"
+        },
+        {
+          "id": "music:2025-11-4/没出息-韩玉#2JyIWI.mp3",
+          "title": "没出息-韩玉",
+          "src": "audio/music/2025-11-4/%E6%B2%A1%E5%87%BA%E6%81%AF-%E9%9F%A9%E7%8E%89%232JyIWI.mp3",
+          "duration": 240,
+          "meta": "通勤音乐 · 2025-11-4"
+        },
+        {
+          "id": "music:2025-11-4/爱的代价-李宗盛#1z6qM.mp3",
+          "title": "爱的代价-李宗盛",
+          "src": "audio/music/2025-11-4/%E7%88%B1%E7%9A%84%E4%BB%A3%E4%BB%B7-%E6%9D%8E%E5%AE%97%E7%9B%9B%231z6qM.mp3",
+          "duration": 272,
+          "meta": "通勤音乐 · 2025-11-4"
+        },
+        {
+          "id": "music:2025-11-4/特别的爱给特别的你-齐秦#1qdnp.mp3",
+          "title": "特别的爱给特别的你-齐秦",
+          "src": "audio/music/2025-11-4/%E7%89%B9%E5%88%AB%E7%9A%84%E7%88%B1%E7%BB%99%E7%89%B9%E5%88%AB%E7%9A%84%E4%BD%A0-%E9%BD%90%E7%A7%A6%231qdnp.mp3",
+          "duration": 299,
+          "meta": "通勤音乐 · 2025-11-4"
+        },
+        {
+          "id": "music:2026-10-10/太多-陈冠蒲#gbbT0.mp3",
+          "title": "太多-陈冠蒲",
+          "src": "audio/music/2026-10-10/%E5%A4%AA%E5%A4%9A-%E9%99%88%E5%86%A0%E8%92%B2%23gbbT0.mp3",
+          "duration": 271,
+          "meta": "通勤音乐 · 2026-10-10"
+        },
+        {
+          "id": "music:2026-10-10/思念是一种病-张震岳.蔡健雅#eeAGL.mp3",
+          "title": "思念是一种病-张震岳.蔡健雅",
+          "src": "audio/music/2026-10-10/%E6%80%9D%E5%BF%B5%E6%98%AF%E4%B8%80%E7%A7%8D%E7%97%85-%E5%BC%A0%E9%9C%87%E5%B2%B3.%E8%94%A1%E5%81%A5%E9%9B%85%23eeAGL.mp3",
+          "duration": 256,
+          "meta": "通勤音乐 · 2026-10-10"
+        },
+        {
+          "id": "music:2026-10-10/风吹麦浪-李健#9oDr.mp3",
+          "title": "风吹麦浪-李健",
+          "src": "audio/music/2026-10-10/%E9%A3%8E%E5%90%B9%E9%BA%A6%E6%B5%AA-%E6%9D%8E%E5%81%A5%239oDr.mp3",
+          "duration": 248,
+          "meta": "通勤音乐 · 2026-10-10"
+        },
+        {
+          "id": "music:2026-10-11/十次相亲九次黄-怪豆儿#2JlAb9.mp3",
+          "title": "十次相亲九次黄-怪豆儿",
+          "src": "audio/music/2026-10-11/%E5%8D%81%E6%AC%A1%E7%9B%B8%E4%BA%B2%E4%B9%9D%E6%AC%A1%E9%BB%84-%E6%80%AA%E8%B1%86%E5%84%BF%232JlAb9.mp3",
+          "duration": 168,
+          "meta": "通勤音乐 · 2026-10-11"
+        },
+        {
+          "id": "music:2026-10-12/小宇-张震岳#1qenD.mp3",
+          "title": "小宇-张震岳",
+          "src": "audio/music/2026-10-12/%E5%B0%8F%E5%AE%87-%E5%BC%A0%E9%9C%87%E5%B2%B3%231qenD.mp3",
+          "duration": 228,
+          "meta": "通勤音乐 · 2026-10-12"
+        },
+        {
+          "id": "music:2026-10-12/白羊-曲肖冰#ghLc1.mp3",
+          "title": "白羊-曲肖冰",
+          "src": "audio/music/2026-10-12/%E7%99%BD%E7%BE%8A-%E6%9B%B2%E8%82%96%E5%86%B0%23ghLc1.mp3",
+          "duration": 169,
+          "meta": "通勤音乐 · 2026-10-12"
+        },
+        {
+          "id": "music:2026-10-12/相见恨晚-彭佳慧#1zlR5.mp3",
+          "title": "相见恨晚-彭佳慧",
+          "src": "audio/music/2026-10-12/%E7%9B%B8%E8%A7%81%E6%81%A8%E6%99%9A-%E5%BD%AD%E4%BD%B3%E6%85%A7%231zlR5.mp3",
+          "duration": 255,
+          "meta": "通勤音乐 · 2026-10-12"
+        },
+        {
+          "id": "music:2026-10-14/一宿.mp3",
+          "title": "一宿",
+          "src": "audio/music/2026-10-14/%E4%B8%80%E5%AE%BF.mp3",
+          "duration": 142,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/习惯的方位.mp3",
+          "title": "习惯的方位",
+          "src": "audio/music/2026-10-14/%E4%B9%A0%E6%83%AF%E7%9A%84%E6%96%B9%E4%BD%8D.mp3",
+          "duration": 154,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/半夜风.mp3",
+          "title": "半夜风",
+          "src": "audio/music/2026-10-14/%E5%8D%8A%E5%A4%9C%E9%A3%8E.mp3",
+          "duration": 176,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/半截烟火.mp3",
+          "title": "半截烟火",
+          "src": "audio/music/2026-10-14/%E5%8D%8A%E6%88%AA%E7%83%9F%E7%81%AB.mp3",
+          "duration": 130,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/只赊春天.mp3",
+          "title": "只赊春天",
+          "src": "audio/music/2026-10-14/%E5%8F%AA%E8%B5%8A%E6%98%A5%E5%A4%A9.mp3",
+          "duration": 21,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/夜车缓行.mp3",
+          "title": "夜车缓行",
+          "src": "audio/music/2026-10-14/%E5%A4%9C%E8%BD%A6%E7%BC%93%E8%A1%8C.mp3",
+          "duration": 120,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/好想好想-古巨基#ftwYo.mp3",
+          "title": "好想好想-古巨基",
+          "src": "audio/music/2026-10-14/%E5%A5%BD%E6%83%B3%E5%A5%BD%E6%83%B3-%E5%8F%A4%E5%B7%A8%E5%9F%BA%23ftwYo.mp3",
+          "duration": 215,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/如果你觉得自由是快乐.mp3",
+          "title": "如果你觉得自由是快乐",
+          "src": "audio/music/2026-10-14/%E5%A6%82%E6%9E%9C%E4%BD%A0%E8%A7%89%E5%BE%97%E8%87%AA%E7%94%B1%E6%98%AF%E5%BF%AB%E4%B9%90.mp3",
+          "duration": 32,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/慢慢.mp3",
+          "title": "慢慢",
+          "src": "audio/music/2026-10-14/%E6%85%A2%E6%85%A2.mp3",
+          "duration": 194,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-14/潮汐与海.mp3",
+          "title": "潮汐与海",
+          "src": "audio/music/2026-10-14/%E6%BD%AE%E6%B1%90%E4%B8%8E%E6%B5%B7.mp3",
+          "duration": 135,
+          "meta": "通勤音乐 · 2026-10-14"
+        },
+        {
+          "id": "music:2026-10-16/趁早-张惠妹#16wK.mp3",
+          "title": "趁早-张惠妹",
+          "src": "audio/music/2026-10-16/%E8%B6%81%E6%97%A9-%E5%BC%A0%E6%83%A0%E5%A6%B9%2316wK.mp3",
+          "duration": 321,
+          "meta": "通勤音乐 · 2026-10-16"
+        },
+        {
+          "id": "music:2026-10-17/一路生花-温奕心#2mlYwL.mp3",
+          "title": "一路生花-温奕心",
+          "src": "audio/music/2026-10-17/%E4%B8%80%E8%B7%AF%E7%94%9F%E8%8A%B1-%E6%B8%A9%E5%A5%95%E5%BF%83%232mlYwL.mp3",
+          "duration": 256,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/七里香-周杰伦#1exL.mp3",
+          "title": "七里香-周杰伦",
+          "src": "audio/music/2026-10-17/%E4%B8%83%E9%87%8C%E9%A6%99-%E5%91%A8%E6%9D%B0%E4%BC%A6%231exL.mp3",
+          "duration": 299,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/东京爱情故事-小田和正#160M.mp3",
+          "title": "东京爱情故事-小田和正",
+          "src": "audio/music/2026-10-17/%E4%B8%9C%E4%BA%AC%E7%88%B1%E6%83%85%E6%95%85%E4%BA%8B-%E5%B0%8F%E7%94%B0%E5%92%8C%E6%AD%A3%23160M.mp3",
+          "duration": 295,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/可惜不是你-梁静茹#1Cks8.mp3",
+          "title": "可惜不是你-梁静茹",
+          "src": "audio/music/2026-10-17/%E5%8F%AF%E6%83%9C%E4%B8%8D%E6%98%AF%E4%BD%A0-%E6%A2%81%E9%9D%99%E8%8C%B9%231Cks8.mp3",
+          "duration": 286,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/告白气球-周杰伦#1PUQv.mp3",
+          "title": "告白气球-周杰伦",
+          "src": "audio/music/2026-10-17/%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83-%E5%91%A8%E6%9D%B0%E4%BC%A6%231PUQv.mp3",
+          "duration": 216,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/就是爱你-陶喆#8P7x.mp3",
+          "title": "就是爱你-陶喆",
+          "src": "audio/music/2026-10-17/%E5%B0%B1%E6%98%AF%E7%88%B1%E4%BD%A0-%E9%99%B6%E5%96%86%238P7x.mp3",
+          "duration": 258,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/梦醒时分-陈淑桦#9muY.mp3",
+          "title": "梦醒时分-陈淑桦",
+          "src": "audio/music/2026-10-17/%E6%A2%A6%E9%86%92%E6%97%B6%E5%88%86-%E9%99%88%E6%B7%91%E6%A1%A6%239muY.mp3",
+          "duration": 249,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/江南-林俊杰#1egl.mp3",
+          "title": "江南-林俊杰",
+          "src": "audio/music/2026-10-17/%E6%B1%9F%E5%8D%97-%E6%9E%97%E4%BF%8A%E6%9D%B0%231egl.mp3",
+          "duration": 268,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/红色高跟鞋-蔡健雅#ahti.mp3",
+          "title": "红色高跟鞋-蔡健雅",
+          "src": "audio/music/2026-10-17/%E7%BA%A2%E8%89%B2%E9%AB%98%E8%B7%9F%E9%9E%8B-%E8%94%A1%E5%81%A5%E9%9B%85%23ahti.mp3",
+          "duration": 207,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/绿色-陈雪凝#hQTjM.mp3",
+          "title": "绿色-陈雪凝",
+          "src": "audio/music/2026-10-17/%E7%BB%BF%E8%89%B2-%E9%99%88%E9%9B%AA%E5%87%9D%23hQTjM.mp3",
+          "duration": 270,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/起风了-买辣椒也用券#j6fuf.mp3",
+          "title": "起风了-买辣椒也用券",
+          "src": "audio/music/2026-10-17/%E8%B5%B7%E9%A3%8E%E4%BA%86-%E4%B9%B0%E8%BE%A3%E6%A4%92%E4%B9%9F%E7%94%A8%E5%88%B8%23j6fuf.mp3",
+          "duration": 326,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-17/青丝-时光胶囊#1B72l.mp3",
+          "title": "青丝-时光胶囊",
+          "src": "audio/music/2026-10-17/%E9%9D%92%E4%B8%9D-%E6%97%B6%E5%85%89%E8%83%B6%E5%9B%8A%231B72l.mp3",
+          "duration": 293,
+          "meta": "通勤音乐 · 2026-10-17"
+        },
+        {
+          "id": "music:2026-10-27/光辉岁月-Beyond#1qyG8.mp3",
+          "title": "光辉岁月-Beyond",
+          "src": "audio/music/2026-10-27/%E5%85%89%E8%BE%89%E5%B2%81%E6%9C%88-Beyond%231qyG8.mp3",
+          "duration": 298,
+          "meta": "通勤音乐 · 2026-10-27"
+        },
+        {
+          "id": "music:2026-10-27/晚婚.Live.-李宗盛#eoU2P.mp3",
+          "title": "晚婚.Live.-李宗盛",
+          "src": "audio/music/2026-10-27/%E6%99%9A%E5%A9%9A.Live.-%E6%9D%8E%E5%AE%97%E7%9B%9B%23eoU2P.mp3",
+          "duration": 294,
+          "meta": "通勤音乐 · 2026-10-27"
+        },
+        {
+          "id": "music:2026-10-27/这个年纪-齐一#1PeCd.mp3",
+          "title": "这个年纪-齐一",
+          "src": "audio/music/2026-10-27/%E8%BF%99%E4%B8%AA%E5%B9%B4%E7%BA%AA-%E9%BD%90%E4%B8%80%231PeCd.mp3",
+          "duration": 285,
+          "meta": "通勤音乐 · 2026-10-27"
+        }
+      ]
+    }
+  ]
+}

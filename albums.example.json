@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-21T19:25:00+08:00",
+  "player": {
+    "name": "王天宇的通勤播放器",
+    "brand": "TY"
+  },
+  "defaultAlbumId": "demo-a",
+  "albums": [
+    {
+      "id": "demo-a",
+      "title": "公开测试专辑 A",
+      "description": "公开测试音频 1 · 验证专辑目录切换 / 断点续播 / 倍速",
+      "icon": "🧪",
+      "accent": "#ffd075",
+      "episodes": [
+        {
+          "id": "demo-a-01",
+          "title": "公开测试音频 1 · SoundHelix Song 1",
+          "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+          "duration": 373,
+          "meta": "公开测试音频 · SoundHelix Song 1",
+          "external": true,
+          "externalUrl": "https://www.soundhelix.com/audio-examples"
+        }
+      ]
+    },
+    {
+      "id": "demo-b",
+      "title": "公开测试专辑 B",
+      "description": "公开测试音频 2 · 验证专辑目录切换 / 断点续播 / 倍速",
+      "icon": "🧪",
+      "accent": "#c7a1ff",
+      "episodes": [
+        {
+          "id": "demo-b-01",
+          "title": "公开测试音频 2 · SoundHelix Song 2",
+          "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+          "duration": 426,
+          "meta": "公开测试音频 · SoundHelix Song 2",
+          "external": true,
+          "externalUrl": "https://www.soundhelix.com/audio-examples"
+        }
+      ]
+    }
+  ]
+}

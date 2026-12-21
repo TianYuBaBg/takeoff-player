@@ -104,6 +104,8 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
 .controls{display:flex;align-items:center;gap:8px;margin-top:4px}
 .ctrl{border:1px solid rgba(162,205,250,.18);background:rgba(255,255,255,.045);color:#e8f2ff;border-radius:50%;width:35px;height:35px;font-size:13px;cursor:pointer;display:grid;place-items:center;flex:0 0 auto}
 .ctrl.main{background:linear-gradient(135deg,var(--mint),#a6e4ff);border:0;color:#042319;width:44px;height:44px;font-size:18px;font-weight:900;box-shadow:0 6px 22px rgba(69,232,181,.26)}
+.speed{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.055);border:1px solid rgba(162,205,250,.18);color:#dff7ff;border-radius:999px;padding:8px 9px;font-size:12px;font-weight:700;outline:none;cursor:pointer;color-scheme:dark}
+.speed:focus{border-color:var(--mint)}
 .signature{margin-left:auto;color:#6f8ca8;font-size:9px;letter-spacing:.18em;text-align:right;line-height:1.5;white-space:nowrap}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(178px + env(safe-area-inset-bottom));background:#172a36;border:1px solid #3f6b70;color:#dcfff6;padding:10px 15px;border-radius:12px;font-size:13px;z-index:30;box-shadow:0 16px 50px rgba(0,0,0,.38);max-width:90vw}
 .toast[hidden]{display:none}
@@ -124,7 +126,7 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
       <span class="eyebrow">王天宇 / 通勤电台</span>
       <h1>王天宇的<br><span>通勤播放器</span></h1>
       <p class="lead">把每天的通勤路，<br>变成自己的进阶时间。<small>每天 21:00 更新 · 上下班路上，随时开机。</small></p>
-      <div class="pills"><span class="pill" id="statTracks">加载中…</span><span class="pill">🎧 点开即播</span><span class="pill">🔒 可锁屏</span></div>
+      <div class="pills"><span class="pill" id="statTracks">加载中…</span><span class="pill">⏱ 断点续播</span><span class="pill">⚡ 0.75–2× 倍速</span></div>
       <div class="hero-actions">
         <button class="install-btn" id="installBtn" type="button" hidden>📲 安装到手机桌面</button>
         <span class="install-hint" id="installHint">安装到桌面：Chrome 菜单 ⋮ →「添加到主屏幕」或「安装应用」<br>失败时查应用抽屉 / 给 Chrome 开「桌面快捷方式」权限，见 README</span>
@@ -140,10 +142,10 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
 <main class="wrap">
   <div class="section-head">
     <div><span class="section-kicker">YOUR LIBRARY</span><h2>今天想听什么？</h2></div>
-    <div class="section-note">9 个栏目 · 每日复习、技术面试、技术快报、AI 前沿、音乐、播客、读书、小说<br>每一段都值得你的通勤时间</div>
+    <div class="section-note" id="sectionNote">正在加载专辑…</div>
   </div>
   <div class="toolbar">
-    <div class="tabs" id="tabs" role="tablist" aria-label="音频栏目"></div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="专辑目录"></div>
     <input class="search" id="search" type="search" placeholder="搜索标题…" aria-label="搜索音频">
   </div>
   <p class="group-desc" id="groupDesc"></p>
@@ -163,173 +165,19 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
       <button class="ctrl" id="prevBtn" aria-label="上一首">⏮</button>
       <button class="ctrl main" id="playBtn" aria-label="播放">▶</button>
       <button class="ctrl" id="nextBtn" aria-label="下一首">⏭</button>
+      <select class="speed" id="speedSelect" aria-label="播放速度">
+        <option value="0.75">0.75×</option>
+        <option value="1" selected>1×</option>
+        <option value="1.25">1.25×</option>
+        <option value="1.5">1.5×</option>
+        <option value="1.75">1.75×</option>
+        <option value="2">2×</option>
+      </select>
       <span class="signature">TY / WANG TIANYU<br>COMMUTE PLAYER</span>
     </div>
   </div>
 </div>
 <audio id="audio" preload="metadata"></audio>
-<script>
-(() => {
-  const $ = (id) => document.getElementById(id);
-  const audio = $('audio'), listEl = $('list'), tabsEl = $('tabs'), searchEl = $('search');
-  const playBtn = $('playBtn'), prevBtn = $('prevBtn'), nextBtn = $('nextBtn'), seek = $('seek');
-  const curEl = $('cur'), durEl = $('dur'), nowTitle = $('nowTitle'), nowMeta = $('nowMeta'), dl = $('downloadLink'), toast = $('toast'), nowbar = $('nowbar'), groupDesc = $('groupDesc');
-  let catalog = null, activeGroup = 'all', active = null, queue = [], toastTimer = 0;
-  let deferredInstallPrompt = null;
-  const installBtn = $('installBtn'), installHint = $('installHint');
-  const groupMap = {};
-  const groupName = (id) => (groupMap[id] || (groupMap[id] = catalog.groups.find(g => g.id === id) || {name: id})).name;
-  const iconMap = {all:'✦',daily:'📖',tech:'🛠',technews:'📰',ai:'✨',free:'🎧',javapod:'🎙',book:'📚',novel:'📕',music:'💿'};
-
-  function fmt(sec) {
-    if (!Number.isFinite(sec) || sec < 0) sec = 0;
-    sec = Math.floor(sec);
-    const h = Math.floor(sec / 3600), m = Math.floor((sec % 3600) / 60), s = sec % 60;
-    return h ? `${h}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}` : `${m}:${String(s).padStart(2,'0')}`;
-  }
-  function showToast(msg) {
-    toast.textContent = msg; toast.hidden = false;
-    clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.hidden = true, 4500);
-  }
-  function filtered() {
-    const q = searchEl.value.trim().toLowerCase();
-    return catalog.tracks.filter(t => (activeGroup === 'all' || t.groupId === activeGroup) &&
-      (!q || (t.title + ' ' + (t.meta || '')).toLowerCase().includes(q)));
-  }
-  function buildTabs() {
-    const tabs = [{id:'all', name:'全部'}].concat(catalog.groups);
-    tabsEl.innerHTML = '';
-    tabs.forEach(g => {
-      const b = document.createElement('button');
-      b.className = 'tab'; b.type = 'button'; b.setAttribute('role','tab'); b.dataset.group = g.id;
-      const n = g.id === 'all' ? catalog.tracks.length : catalog.tracks.filter(t => t.groupId === g.id).length;
-      const icon = document.createElement('span'); icon.className='ti'; icon.textContent = iconMap[g.id] || '♪';
-      const label = document.createElement('span'); label.textContent = g.name;
-      const count = document.createElement('span'); count.className = 'count'; count.textContent = String(n);
-      b.append(icon, label, count);
-      b.setAttribute('aria-selected', String(g.id === activeGroup));
-      b.addEventListener('click', () => { activeGroup = g.id; searchEl.value=''; buildTabs(); render(); });
-      tabsEl.appendChild(b);
-    });
-  }
-  function render() {
-    queue = filtered();
-    listEl.innerHTML = '';
-    const g = catalog.groups.find(x => x.id === activeGroup);
-    groupDesc.textContent = activeGroup === 'all'
-      ? `全部栏目 · ${catalog.groups.map(x => x.name).join(' / ')}`
-      : (g ? `${g.name} · ${g.desc || ''}` : '');
-    if (!queue.length) {
-      const e = document.createElement('div'); e.className='empty'; e.textContent='没有找到匹配的音频'; listEl.appendChild(e); return;
-    }
-    queue.forEach((t, i) => {
-      const b = document.createElement('button'); b.type='button'; b.className='track' + (active && active.id === t.id ? ' active' : ''); b.dataset.id=t.id; b.dataset.group=t.groupId;
-      const num = document.createElement('span'); num.className='num'; num.textContent = active && active.id === t.id ? '▶' : (t.linkOnly ? '↗' : String(i+1));
-      const txt = document.createElement('span'); txt.className='txt';
-      const title = document.createElement('span'); title.className='title'; title.textContent=t.title;
-      const meta = document.createElement('span'); meta.className='meta'; meta.textContent=t.meta || groupName(t.groupId);
-      txt.append(title, meta);
-      const dur = document.createElement('span'); dur.className='dur'; dur.textContent=t.linkOnly ? '官方' : fmt(t.duration);
-      b.append(num, txt, dur);
-      b.addEventListener('click', () => playTrack(t));
-      listEl.appendChild(b);
-    });
-  }
-  function setActiveUI() {
-    document.querySelectorAll('.track').forEach((el, idx) => {
-      const on = active && el.dataset.id === active.id;
-      el.classList.toggle('active', !!on);
-      const t = catalog.tracks.find(x => x.id === el.dataset.id);
-      const n = el.querySelector('.num'); if (n) n.textContent = on ? '▶' : (t && t.linkOnly ? '↗' : String(idx + 1));
-    });
-    if (!active) return;
-    nowTitle.textContent = active.title; nowMeta.textContent = active.meta || groupName(active.groupId);
-    dl.hidden = false; dl.href = active.external ? (active.externalUrl || active.src) : active.src;
-    if (active.external) {
-      dl.textContent = '原文'; dl.removeAttribute('download'); dl.target = '_blank'; dl.rel = 'noopener';
-    } else {
-      dl.textContent = '下载'; dl.setAttribute('download', active.src.split('/').pop() || 'audio.mp3'); dl.removeAttribute('target'); dl.removeAttribute('rel');
-    }
-    if ('mediaSession' in navigator && 'MediaMetadata' in window) {
-      try {
-        navigator.mediaSession.metadata = new MediaMetadata({title: active.title, artist: active.artist || '王天宇 · 通勤播放器', album: groupName(active.groupId)});
-      } catch (e) {}
-    }
-  }
-  async function playTrack(t) {
-    if (t.linkOnly) { if (t.externalUrl) window.open(t.externalUrl, '_blank', 'noopener'); return; }
-    if (active && audio.src && active.id === t.id) {
-      if (audio.paused) { try { await audio.play(); } catch (e) { showToast('播放失败：' + (e.message || e)); } } else audio.pause();
-      return;
-    }
-    active = t; setActiveUI();
-    audio.src = t.src; audio.load();
-    try { await audio.play(); } catch (e) { showToast('点一下播放按钮再试：' + (e.message || e)); updatePlayIcon(); }
-  }
-  function updatePlayIcon() {
-    playBtn.textContent = audio.paused ? '▶' : '⏸';
-    playBtn.setAttribute('aria-label', audio.paused ? '播放' : '暂停');
-    nowbar.classList.toggle('playing', !audio.paused);
-  }
-  function step(delta) {
-    const playable = queue.filter(t => !t.linkOnly);
-    if (!playable.length) return;
-    let idx = active ? playable.findIndex(t => t.id === active.id) : -1;
-    if (idx < 0) idx = delta > 0 ? -1 : 0;
-    idx = (idx + delta + playable.length) % playable.length;
-    playTrack(playable[idx]);
-  }
-  audio.addEventListener('play', updatePlayIcon);
-  audio.addEventListener('pause', updatePlayIcon);
-  audio.addEventListener('loadedmetadata', () => { if (Number.isFinite(audio.duration)) { durEl.textContent = fmt(audio.duration); seek.max = String(audio.duration); } });
-  audio.addEventListener('timeupdate', () => {
-    curEl.textContent = fmt(audio.currentTime);
-    const d = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : (active ? active.duration : 0);
-    if (d > 0) { seek.max = String(d); seek.value = String(audio.currentTime); seek.style.setProperty('--p', (audio.currentTime / d * 100).toFixed(2) + '%'); durEl.textContent = fmt(d); }
-  });
-  audio.addEventListener('ended', () => { updatePlayIcon(); if (queue.filter(t => !t.linkOnly).length > 1) step(1); else { seek.value = '0'; seek.style.setProperty('--p','0%'); } });
-  audio.addEventListener('error', () => showToast('音频加载失败，请刷新或检查网络'));
-  playBtn.addEventListener('click', () => {
-    if (!active) { if (queue.length) playTrack(queue[0]); else showToast('没有可播放的音频'); }
-    else if (audio.paused) { audio.play().catch(e => showToast('播放失败：' + (e.message || e))); } else audio.pause();
-  });
-  prevBtn.addEventListener('click', () => step(-1));
-  nextBtn.addEventListener('click', () => step(1));
-  seek.addEventListener('input', () => { if (active && Number.isFinite(audio.duration)) { audio.currentTime = Number(seek.value); const d=audio.duration; seek.style.setProperty('--p',(audio.currentTime/d*100).toFixed(2)+'%'); curEl.textContent=fmt(audio.currentTime); } });
-  searchEl.addEventListener('input', render);
-  if ('mediaSession' in navigator) {
-    try {
-      navigator.mediaSession.setActionHandler('play', () => audio.play());
-      navigator.mediaSession.setActionHandler('pause', () => audio.pause());
-      navigator.mediaSession.setActionHandler('previoustrack', () => step(-1));
-      navigator.mediaSession.setActionHandler('nexttrack', () => step(1));
-    } catch (e) {}
-  }
-  window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); deferredInstallPrompt = e; installBtn.hidden = false; });
-  installBtn.addEventListener('click', async () => {
-    if (!deferredInstallPrompt) return;
-    deferredInstallPrompt.prompt();
-    try { await deferredInstallPrompt.userChoice; } catch (e) {}
-    deferredInstallPrompt = null; installBtn.hidden = true;
-  });
-  window.addEventListener('appinstalled', () => {
-    installBtn.hidden = true; installHint.textContent = '已安装到手机桌面，以后直接点图标打开';
-    showToast('王天宇的通勤播放器已安装到手机桌面');
-  });
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', async () => {
-      try { const regs = await navigator.serviceWorker.getRegistrations(); for (const reg of regs) await reg.unregister(); } catch (e) {}
-    });
-  }
-  fetch('tracks.json', {cache:'no-store'}).then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(data => {
-    catalog = data;
-    const wantedTab = new URLSearchParams(location.search).get('tab');
-    if (wantedTab && (wantedTab === 'all' || catalog.groups.some(g => g.id === wantedTab))) activeGroup = wantedTab;
-    const audioTracks = catalog.tracks.filter(t => !t.linkOnly);
-    $('statTracks').textContent = `${audioTracks.length} 个音频 · ${(audioTracks.reduce((s,t)=>s+(t.duration||0),0)/3600).toFixed(1)} 小时`;
-    buildTabs(); render();
-  }).catch(e => { listEl.innerHTML = '<div class="empty">播放列表加载失败：' + e.message + '<br>请刷新重试</div>'; });
-})();
-</script>
+<script src="app.js"></script>
 </body>
 </html>
