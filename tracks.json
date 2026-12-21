@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:08:58+00:00",
+  "generated_at": "2026-12-21T11:38:01+00:00",
   "groups": [
     {
       "id": "daily",
@@ -587,14 +587,15 @@
     {
       "id": "novel:fanren-xiuxian",
       "groupId": "novel",
-      "title": "凡人修仙传 · 姜广涛配音多播版（官方正版）",
-      "artist": "忘语 / 喜马拉雅",
+      "title": "凡人修仙传 · 姜广涛配音多播版",
+      "artist": "忘语 / 光合积木",
       "src": null,
       "duration": 0,
-      "meta": "官方付费有声书 · 前40集免费试听 · 点击打开喜马拉雅官方专辑",
+      "meta": "《凡人修仙传》有声小说 · 点击打开外部播放页（本站不托管音频）",
       "linkOnly": true,
       "external": true,
-      "externalUrl": "https://www.ximalaya.com/album/61310701"
+      "externalUrl": "http://www.yuetingba.cn/book/ting/3a154a16-c6fe-8a0c-0005-72020e3d44b8",
+      "source": "悦听吧"
     },
     {
       "id": "music:2025-10/Beautiful Journey-平井大#ipA0P.mp3",
