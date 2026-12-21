@@ -72,7 +72,7 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
 .track{--gc:#79bdff;display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1px solid rgba(160,198,240,.09);border-left:2px solid color-mix(in srgb,var(--gc) 50%,transparent);background:linear-gradient(100deg,rgba(17,37,60,.74),rgba(10,23,39,.60));border-radius:16px;padding:11px 13px;color:inherit;cursor:pointer;transition:transform .16s,background .16s,border-color .16s,box-shadow .16s}
 .track:hover{transform:translateX(3px);background:rgba(25,50,78,.88);box-shadow:0 10px 28px rgba(0,0,0,.17)}
 .track.active{border-color:rgba(69,232,181,.55);border-left-color:var(--mint);background:linear-gradient(100deg,rgba(69,232,181,.17),rgba(121,189,255,.09));box-shadow:0 9px 26px rgba(0,0,0,.18)}
-.track[data-group="daily"]{--gc:#ffd075}.track[data-group="tech"]{--gc:#6ee8c0}.track[data-group="technews"]{--gc:#7fc0ff}.track[data-group="free"]{--gc:#c7a1ff}.track[data-group="javapod"]{--gc:#ffa985}.track[data-group="book"]{--gc:#ffd075}.track[data-group="music"]{--gc:#7de7ea}
+.track[data-group="daily"]{--gc:#ffd075}.track[data-group="tech"]{--gc:#6ee8c0}.track[data-group="technews"]{--gc:#7fc0ff}.track[data-group="free"]{--gc:#c7a1ff}.track[data-group="javapod"]{--gc:#ffa985}.track[data-group="book"]{--gc:#ffd075}.track[data-group="shakespeare"]{--gc:#f4c97a}.track[data-group="music"]{--gc:#7de7ea}
 .track .num{flex:0 0 28px;width:28px;text-align:center;color:var(--gc);font-size:12px;font-weight:800;font-variant-numeric:tabular-nums}
 .track .txt{min-width:0;flex:1}
 .track .title{display:block;font-size:15px;line-height:1.45;font-weight:650;overflow-wrap:anywhere}
@@ -94,6 +94,7 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
 #nowMeta{font-size:11px;color:#8ca6c2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}
 .dl{font-size:11px;color:#b4e4ff;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:999px;padding:7px 10px;white-space:nowrap}
 .dl[hidden]{display:none}
+.textbtn{cursor:pointer;flex:0 0 auto}
 .progress{display:flex;align-items:center;gap:9px;font-size:10.5px;color:#8ea8c3;font-variant-numeric:tabular-nums;margin-top:6px}
 #seek{appearance:none;-webkit-appearance:none;flex:1;height:19px;background:transparent;cursor:pointer;min-width:0}
 #seek::-webkit-slider-runnable-track{height:3px;border-radius:99px;background:linear-gradient(to right,var(--mint) var(--p,0%),rgba(120,155,193,.28) var(--p,0%))}
@@ -109,6 +110,19 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
 .signature{margin-left:auto;color:#6f8ca8;font-size:9px;letter-spacing:.18em;text-align:right;line-height:1.5;white-space:nowrap}
 .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(178px + env(safe-area-inset-bottom));background:#172a36;border:1px solid #3f6b70;color:#dcfff6;padding:10px 15px;border-radius:12px;font-size:13px;z-index:30;box-shadow:0 16px 50px rgba(0,0,0,.38);max-width:90vw}
 .toast[hidden]{display:none}
+dialog.reader{width:min(680px,calc(100vw - 24px));max-width:calc(100vw - 24px);max-height:min(84vh,780px);margin:auto;padding:0;border:1px solid rgba(170,205,250,.22);border-radius:22px;background:linear-gradient(155deg,#132a44,#081522 62%,#0a1a2b);color:var(--text);box-shadow:0 30px 90px rgba(0,0,0,.65);overflow:hidden}
+dialog.reader::backdrop{background:rgba(2,7,14,.76);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.reader-inner{display:flex;flex-direction:column;max-height:min(84vh,780px)}
+.reader-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:20px 22px 14px;border-bottom:1px solid rgba(170,205,250,.13)}
+.reader-kicker{font-size:11px;letter-spacing:.1em;color:#f2c778;font-weight:700;line-height:1.5}
+.reader-head h3{margin:6px 0 0;font-size:18px;line-height:1.4;font-weight:700;letter-spacing:-.01em}
+.reader-close{flex:0 0 auto;width:32px;height:32px;border:1px solid rgba(170,205,250,.2);border-radius:50%;background:rgba(255,255,255,.05);color:#dbeaff;font-size:13px;cursor:pointer}
+.reader-body{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:18px 24px 22px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(16px,2.4vw,19px);line-height:1.72;color:#f4ecd9;white-space:pre-wrap;overflow-wrap:break-word}
+.reader-body:focus{outline:none}
+.reader-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:12px 22px calc(14px + env(safe-area-inset-bottom));border-top:1px solid rgba(170,205,250,.13);font-size:11px;line-height:1.5;color:#8ba5c1}
+.reader-foot a{color:#9edcff;text-decoration:none;font-weight:700}
+.reader-foot a:hover{text-decoration:underline}
+.reader-foot a[hidden]{display:none}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes float{50%{transform:translateY(-6px)}}
 @keyframes blink{50%{opacity:.35}}
@@ -152,12 +166,23 @@ h1 span{display:inline-block;background:linear-gradient(105deg,#effffc 2%,#65f0c
   <div class="list" id="list"></div>
 </main>
 <footer class="footer"><b>王天宇的通勤播放器</b> · 每日自动更新 · 学习/面试/音乐 · <span>TY</span></footer>
+<dialog class="reader" id="readerDialog" aria-labelledby="readerTitle">
+  <div class="reader-inner">
+    <div class="reader-head">
+      <div><div class="reader-kicker" id="readerKicker">英文原文</div><h3 id="readerTitle"></h3></div>
+      <button class="reader-close" id="readerClose" type="button" aria-label="关闭原文">✕</button>
+    </div>
+    <div class="reader-body" id="readerBody" lang="en" tabindex="0"></div>
+    <div class="reader-foot"><span>英文原文 · 公版文本</span><a id="readerSource" href="#" target="_blank" rel="noopener">Open Source Shakespeare ↗</a></div>
+  </div>
+</dialog>
 <div class="toast" id="toast" hidden></div>
 <div class="now" id="nowbar">
   <div class="now-inner">
     <div class="nowrow">
       <div class="cover" id="cover"><span>TY</span></div>
       <div class="nowtxt"><div id="nowTitle">选一个音频开始</div><div id="nowMeta">王天宇 · 通勤播放器</div></div>
+      <button class="dl textbtn" id="textBtn" type="button" hidden>📖 原文</button>
       <a class="dl" id="downloadLink" hidden download>下载</a>
     </div>
     <div class="progress"><span id="cur">0:00</span><input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="播放进度"><span id="dur">0:00</span></div>

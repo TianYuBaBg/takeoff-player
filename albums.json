@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T12:31:19+00:00",
+  "updatedAt": "2026-12-21T15:05:48+00:00",
   "player": {
     "name": "王天宇的通勤播放器",
     "brand": "TY"
@@ -557,6 +557,173 @@
           "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/05%20%E5%9B%BD%E5%AE%B6%E8%A6%81%E6%89%BF%E6%8B%85%E5%93%AA%E4%BA%9B%E8%B4%A3%E4%BB%BB%EF%BC%9F.mp3",
           "duration": 925,
           "meta": "《国富论》· 有声书"
+        }
+      ]
+    },
+    {
+      "id": "shakespeare",
+      "title": "莎士比亚",
+      "icon": "🎭",
+      "accent": "#f4c97a",
+      "description": "英文原版 · 十四行诗与戏剧独白 · Edge TTS 英文朗读",
+      "episodes": [
+        {
+          "id": "shakespeare:sonnet-18",
+          "title": "Sonnet 18 · Shall I compare thee to a summer's day?",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/01-sonnet-18.mp3",
+          "duration": 52,
+          "meta": "William Shakespeare · Sonnet 18",
+          "text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate:\nRough winds do shake the darling buds of May,\nAnd summer's lease hath all too short a date:\nSometime too hot the eye of heaven shines,\nAnd often is his gold complexion dimm'd;\nAnd every fair from fair sometime declines,\nBy chance or nature's changing course untrimm'd;\nBut thy eternal summer shall not fade\nNor lose possession of that fair thou owest;\nNor shall Death brag thou wander'st in his shade,\nWhen in eternal lines to time thou growest:\nSo long as men can breathe or eyes can see,\nSo long lives this and this gives life to thee.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=18"
+        },
+        {
+          "id": "shakespeare:sonnet-29",
+          "title": "Sonnet 29 · When, in disgrace with fortune and men's eyes",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/02-sonnet-29.mp3",
+          "duration": 54,
+          "meta": "William Shakespeare · Sonnet 29",
+          "text": "When, in disgrace with fortune and men's eyes,\nI all alone beweep my outcast state\nAnd trouble deaf heaven with my bootless cries\nAnd look upon myself and curse my fate,\nWishing me like to one more rich in hope,\nFeatured like him, like him with friends possess'd,\nDesiring this man's art and that man's scope,\nWith what I most enjoy contented least;\nYet in these thoughts myself almost despising,\nHaply I think on thee, and then my state,\nLike to the lark at break of day arising\nFrom sullen earth, sings hymns at heaven's gate;\nFor thy sweet love remember'd such wealth brings\nThat then I scorn to change my state with kings.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=29"
+        },
+        {
+          "id": "shakespeare:sonnet-65",
+          "title": "Sonnet 65 · Since brass, nor stone, nor earth, nor boundless sea",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/03-sonnet-65.mp3",
+          "duration": 57,
+          "meta": "William Shakespeare · Sonnet 65",
+          "text": "Since brass, nor stone, nor earth, nor boundless sea,\nBut sad mortality o'er-sways their power,\nHow with this rage shall beauty hold a plea,\nWhose action is no stronger than a flower?\nO, how shall summer's honey breath hold out\nAgainst the wreckful siege of battering days,\nWhen rocks impregnable are not so stout,\nNor gates of steel so strong, but Time decays?\nO fearful meditation! where, alack,\nShall Time's best jewel from Time's chest lie hid?\nOr what strong hand can hold his swift foot back?\nOr who his spoil of beauty can forbid?\nO, none, unless this miracle have might,\nThat in black ink my love may still shine bright.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=65"
+        },
+        {
+          "id": "shakespeare:sonnet-73",
+          "title": "Sonnet 73 · That time of year thou mayst in me behold",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/04-sonnet-73.mp3",
+          "duration": 55,
+          "meta": "William Shakespeare · Sonnet 73",
+          "text": "That time of year thou mayst in me behold\nWhen yellow leaves, or none, or few, do hang\nUpon those boughs which shake against the cold,\nBare ruin'd choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath's second self, that seals up all in rest.\nIn me thou see'st the glowing of such fire\nThat on the ashes of his youth doth lie,\nAs the death-bed whereon it must expire\nConsumed with that which it was nourish'd by.\nThis thou perceivest, which makes thy love more strong,\nTo love that well which thou must leave ere long.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=73"
+        },
+        {
+          "id": "shakespeare:sonnet-116",
+          "title": "Sonnet 116 · Let me not to the marriage of true minds",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/05-sonnet-116.mp3",
+          "duration": 54,
+          "meta": "William Shakespeare · Sonnet 116",
+          "text": "Let me not to the marriage of true minds\nAdmit impediments. Love is not love\nWhich alters when it alteration finds,\nOr bends with the remover to remove:\nO no! it is an ever-fixed mark\nThat looks on tempests and is never shaken;\nIt is the star to every wandering bark,\nWhose worth's unknown, although his height be taken.\nLove's not Time's fool, though rosy lips and cheeks\nWithin his bending sickle's compass come:\nLove alters not with his brief hours and weeks,\nBut bears it out even to the edge of doom.\nIf this be error and upon me proved,\nI never writ, nor no man ever loved.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=116"
+        },
+        {
+          "id": "shakespeare:sonnet-130",
+          "title": "Sonnet 130 · My mistress' eyes are nothing like the sun",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/06-sonnet-130.mp3",
+          "duration": 54,
+          "meta": "William Shakespeare · Sonnet 130",
+          "text": "My mistress' eyes are nothing like the sun;\nCoral is far more red than her lips' red;\nIf snow be white, why then her breasts are dun;\nIf hairs be wires, black wires grow on her head.\nI have seen roses damask'd, red and white,\nBut no such roses see I in her cheeks;\nAnd in some perfumes is there more delight\nThan in the breath that from my mistress reeks.\nI love to hear her speak, yet well I know\nThat music hath a far more pleasing sound;\nI grant I never saw a goddess go;\nMy mistress, when she walks, treads on the ground:\nAnd yet, by heaven, I think my love as rare\nAs any she belied with false compare.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=130"
+        },
+        {
+          "id": "shakespeare:hamlet-to-be",
+          "title": "Hamlet · To be, or not to be",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/07-hamlet-to-be.mp3",
+          "duration": 132,
+          "meta": "William Shakespeare · Hamlet · Act III, Scene 1",
+          "text": "To be, or not to be—that is the question:\nWhether 'tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune\nOr to take arms against a sea of troubles,\nAnd by opposing end them. To die—to sleep—\nNo more; and by a sleep to say we end\nThe heartache, and the thousand natural shocks\nThat flesh is heir to. 'Tis a consummation\nDevoutly to be wish'd. To die—to sleep.\nTo sleep—perchance to dream: ay, there's the rub!\nFor in that sleep of death what dreams may come\nWhen we have shuffled off this mortal coil,\nMust give us pause. There's the respect\nThat makes calamity of so long life.\nFor who would bear the whips and scorns of time,\nTh' oppressor's wrong, the proud man's contumely,\nThe pangs of despis'd love, the law's delay,\nThe insolence of office, and the spurns\nThat patient merit of th' unworthy takes,\nWhen he himself might his quietus make\nWith a bare bodkin? Who would these fardels bear,\nTo grunt and sweat under a weary life,\nBut that the dread of something after death—\nThe undiscover'd country, from whose bourn\nNo traveller returns—puzzles the will,\nAnd makes us rather bear those ills we have\nThan fly to others that we know not of?\nThus conscience does make cowards of us all,\nAnd thus the native hue of resolution\nIs sicklied o'er with the pale cast of thought,\nAnd enterprises of great pith and moment\nWith this regard their currents turn awry\nAnd lose the name of action.—Soft you now!\nThe fair Ophelia!—Nymph, in thy orisons\nBe all my sins rememb'red.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=hamlet&Act=3&Scene=1&Scope=scene"
+        },
+        {
+          "id": "shakespeare:romeo-juliet",
+          "title": "Romeo and Juliet · But, soft! what light through yonder window breaks?",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/08-romeo-juliet.mp3",
+          "duration": 95,
+          "meta": "William Shakespeare · Romeo and Juliet · Act II, Scene 2",
+          "text": "He jests at scars that never felt a wound.\nBut, soft! what light through yonder window breaks?\nIt is the east, and Juliet is the sun.\nArise, fair sun, and kill the envious moon,\nWho is already sick and pale with grief,\nThat thou her maid art far more fair than she:\nBe not her maid, since she is envious;\nHer vestal livery is but sick and green\nAnd none but fools do wear it; cast it off.\nIt is my lady, O, it is my love!\nO, that she knew she were!\nShe speaks yet she says nothing: what of that?\nHer eye discourses; I will answer it.\nI am too bold, 'tis not to me she speaks:\nTwo of the fairest stars in all the heaven,\nHaving some business, do entreat her eyes\nTo twinkle in their spheres till they return.\nWhat if her eyes were there, they in her head?\nThe brightness of her cheek would shame those stars,\nAs daylight doth a lamp; her eyes in heaven\nWould through the airy region stream so bright\nThat birds would sing and think it were not night.\nSee, how she leans her cheek upon her hand!\nO, that I were a glove upon that hand,\nThat I might touch that cheek!",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=romeojuliet&Act=2&Scene=2&Scope=scene"
+        },
+        {
+          "id": "shakespeare:as-you-like-it",
+          "title": "As You Like It · All the world's a stage",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/09-as-you-like-it.mp3",
+          "duration": 110,
+          "meta": "William Shakespeare · As You Like It · Act II, Scene 7",
+          "text": "All the world's a stage,\nAnd all the men and women merely players;\nThey have their exits and their entrances;\nAnd one man in his time plays many parts,\nHis acts being seven ages. At first the infant,\nMewling and puking in the nurse's arms;\nThen the whining school-boy, with his satchel\nAnd shining morning face, creeping like snail\nUnwillingly to school. And then the lover,\nSighing like furnace, with a woeful ballad\nMade to his mistress' eyebrow. Then a soldier,\nFull of strange oaths, and bearded like the pard,\nJealous in honour, sudden and quick in quarrel,\nSeeking the bubble reputation\nEven in the cannon's mouth. And then the justice,\nIn fair round belly with good capon lin'd,\nWith eyes severe and beard of formal cut,\nFull of wise saws and modern instances;\nAnd so he plays his part. The sixth age shifts\nInto the lean and slipper'd pantaloon,\nWith spectacles on nose and pouch on side,\nHis youthful hose, well sav'd, a world too wide\nFor his shrunk shank; and his big manly voice,\nTurning again toward childish treble, pipes\nAnd whistles in his sound. Last scene of all,\nThat ends this strange eventful history,\nIs second childishness and mere oblivion;\nSans teeth, sans eyes, sans taste, sans every thing.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=asyoulikeit&Act=2&Scene=7&Scope=scene"
+        },
+        {
+          "id": "shakespeare:macbeth-tomorrow",
+          "title": "Macbeth · To-morrow, and to-morrow, and to-morrow",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/10-macbeth-tomorrow.mp3",
+          "duration": 47,
+          "meta": "William Shakespeare · Macbeth · Act V, Scene 5",
+          "text": "She should have died hereafter;\nThere would have been a time for such a word.\nTo-morrow, and to-morrow, and to-morrow,\nCreeps in this petty pace from day to day\nTo the last syllable of recorded time,\nAnd all our yesterdays have lighted fools\nThe way to dusty death. Out, out, brief candle!\nLife's but a walking shadow, a poor player\nThat struts and frets his hour upon the stage\nAnd then is heard no more: it is a tale\nTold by an idiot, full of sound and fury,\nSignifying nothing.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=macbeth&Act=5&Scene=5&Scope=scene"
+        },
+        {
+          "id": "shakespeare:tempest-revels",
+          "title": "The Tempest · Our revels now are ended",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/11-tempest-revels.mp3",
+          "duration": 73,
+          "meta": "William Shakespeare · The Tempest · Act IV, Scene 1",
+          "text": "You do look, my son, in a moved sort,\nAs if you were dismay'd: be cheerful, sir.\nOur revels now are ended. These our actors,\nAs I foretold you, were all spirits and\nAre melted into air, into thin air:\nAnd, like the baseless fabric of this vision,\nThe cloud-capp'd towers, the gorgeous palaces,\nThe solemn temples, the great globe itself,\nYe all which it inherit, shall dissolve\nAnd, like this insubstantial pageant faded,\nLeave not a rack behind. We are such stuff\nAs dreams are made on, and our little life\nIs rounded with a sleep. Sir, I am vex'd;\nBear with my weakness; my brain is troubled:\nBe not disturb'd with my infirmity:\nIf you be pleased, retire into my cell\nAnd there repose: a turn or two I'll walk,\nTo still my beating mind.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=tempest&Act=4&Scene=1&Scope=scene"
+        },
+        {
+          "id": "shakespeare:julius-caesar",
+          "title": "Julius Caesar · Friends, Romans, countrymen",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/12-julius-caesar.mp3",
+          "duration": 124,
+          "meta": "William Shakespeare · Julius Caesar · Act III, Scene 2",
+          "text": "Friends, Romans, countrymen, lend me your ears;\nI come to bury Caesar, not to praise him.\nThe evil that men do lives after them;\nThe good is oft interred with their bones;\nSo let it be with Caesar. The noble Brutus\nHath told you Caesar was ambitious:\nIf it were so, it was a grievous fault,\nAnd grievously hath Caesar answer'd it.\nHere, under leave of Brutus and the rest—\nFor Brutus is an honourable man;\nSo are they all, all honourable men—\nCome I to speak in Caesar's funeral.\nHe was my friend, faithful and just to me:\nBut Brutus says he was ambitious;\nAnd Brutus is an honourable man.\nHe hath brought many captives home to Rome\nWhose ransoms did the general coffers fill:\nDid this in Caesar seem ambitious?\nWhen that the poor have cried, Caesar hath wept:\nAmbition should be made of sterner stuff:\nYet Brutus says he was ambitious;\nAnd Brutus is an honourable man.\nYou all did see that on the Lupercal\nI thrice presented him a kingly crown,\nWhich he did thrice refuse: was this ambition?\nYet Brutus says he was ambitious;\nAnd, sure, he is an honourable man.\nI speak not to disprove what Brutus spoke,\nBut here I am to speak what I do know.\nYou all did love him once, not without cause:\nWhat cause withholds you then, to mourn for him?\nO judgment! thou art fled to brutish beasts,\nAnd men have lost their reason. Bear with me;\nMy heart is in the coffin there with Caesar,\nAnd I must pause till it come back to me.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=juliuscaesar&Act=3&Scene=2&Scope=scene"
+        },
+        {
+          "id": "shakespeare:merchant-mercy",
+          "title": "The Merchant of Venice · The quality of mercy is not strain'd",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/13-merchant-mercy.mp3",
+          "duration": 83,
+          "meta": "William Shakespeare · The Merchant of Venice · Act IV, Scene 1",
+          "text": "The quality of mercy is not strain'd,\nIt droppeth as the gentle rain from heaven\nUpon the place beneath: it is twice blest;\nIt blesseth him that gives and him that takes:\n'Tis mightiest in the mightiest: it becomes\nThe throned monarch better than his crown;\nHis sceptre shows the force of temporal power,\nThe attribute to awe and majesty,\nWherein doth sit the dread and fear of kings;\nBut mercy is above this sceptred sway;\nIt is enthroned in the hearts of kings,\nIt is an attribute to God himself;\nAnd earthly power doth then show likest God's\nWhen mercy seasons justice. Therefore, Jew,\nThough justice be thy plea, consider this,\nThat, in the course of justice, none of us\nShould see salvation: we do pray for mercy;\nAnd that same prayer doth teach us all to render\nThe deeds of mercy. I have spoke thus much\nTo mitigate the justice of thy plea;\nWhich if thou follow, this strict court of Venice\nMust needs give sentence 'gainst the merchant there.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=merchantvenice&Act=4&Scene=1&Scope=scene"
+        },
+        {
+          "id": "shakespeare:twelfth-night-music",
+          "title": "Twelfth Night · If music be the food of love",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/14-twelfth-night-music.mp3",
+          "duration": 59,
+          "meta": "William Shakespeare · Twelfth Night · Act I, Scene 1",
+          "text": "If music be the food of love, play on;\nGive me excess of it, that, surfeiting,\nThe appetite may sicken, and so die.\nThat strain again! it had a dying fall:\nO, it came o'er my ear like the sweet sound,\nThat breathes upon a bank of violets,\nStealing and giving odour! Enough; no more:\n'Tis not so sweet now as it was before.\nO spirit of love! how quick and fresh art thou,\nThat, notwithstanding thy capacity\nReceiveth as the sea, nought enters there,\nOf what validity and pitch soe'er,\nBut falls into abatement and low price,\nEven in a minute: so full of shapes is fancy\nThat it alone is high fantastical.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=12night&Act=1&Scene=1&Scope=scene"
+        },
+        {
+          "id": "shakespeare:henry-v-breach",
+          "title": "Henry V · Once more unto the breach",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/15-henry-v-breach.mp3",
+          "duration": 127,
+          "meta": "William Shakespeare · Henry V · Act III, Scene 1",
+          "text": "Once more unto the breach, dear friends, once more;\nOr close the wall up with our English dead.\nIn peace there's nothing so becomes a man\nAs modest stillness and humility:\nBut when the blast of war blows in our ears,\nThen imitate the action of the tiger;\nStiffen the sinews, summon up the blood,\nDisguise fair nature with hard-favour'd rage;\nThen lend the eye a terrible aspect;\nLet pry through the portage of the head\nLike the brass cannon; let the brow o'erwhelm it\nAs fearfully as doth a galled rock\nO'erhang and jutty his confounded base,\nSwill'd with the wild and wasteful ocean.\nNow set the teeth and stretch the nostril wide,\nHold hard the breath and bend up every spirit\nTo his full height. On, on, you noblest English.\nWhose blood is fet from fathers of war-proof!\nFathers that, like so many Alexanders,\nHave in these parts from morn till even fought\nAnd sheathed their swords for lack of argument:\nDishonour not your mothers; now attest\nThat those whom you call'd fathers did beget you.\nBe copy now to men of grosser blood,\nAnd teach them how to war. And you, good yeoman,\nWhose limbs were made in England, show us here\nThe mettle of your pasture; let us swear\nThat you are worth your breeding; which I doubt not;\nFor there is none of you so mean and base,\nThat hath not noble lustre in your eyes.\nI see you stand like greyhounds in the slips,\nStraining upon the start. The game's afoot:\nFollow your spirit, and upon this charge\nCry 'God for Harry, England, and Saint George!'",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=henry5&Act=3&Scene=1&Scope=scene"
+        },
+        {
+          "id": "shakespeare:collection",
+          "title": "Complete Collection · Sonnets & Soliloquies",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/16-complete-collection.mp3",
+          "duration": 1182,
+          "meta": "William Shakespeare · 15 works · English original"
         }
       ]
     },

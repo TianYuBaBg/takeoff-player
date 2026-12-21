@@ -9,6 +9,7 @@
   const playBtn = $('playBtn'), prevBtn = $('prevBtn'), nextBtn = $('nextBtn'), seek = $('seek');
   const curEl = $('cur'), durEl = $('dur'), nowTitle = $('nowTitle'), nowMeta = $('nowMeta'), dl = $('downloadLink'), toast = $('toast'), nowbar = $('nowbar'), groupDesc = $('groupDesc'), speedSelect = $('speedSelect');
   const installBtn = $('installBtn'), installHint = $('installHint');
+  const textBtn = $('textBtn'), readerDialog = $('readerDialog'), readerKicker = $('readerKicker'), readerTitle = $('readerTitle'), readerBody = $('readerBody'), readerSource = $('readerSource'), readerClose = $('readerClose');
 
   let library = null, albums = [], episodes = [], episodeIndex = new Map(), albumMap = new Map();
   let activeAlbumId = 'all', active = null, queue = [], pendingSeek = null;
@@ -31,6 +32,28 @@
   function showToast(msg) {
     toast.textContent = msg; toast.hidden = false;
     clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.hidden = true, 4800);
+  }
+  function isReaderOpen() { return !!(readerDialog && (readerDialog.open || readerDialog.hasAttribute('open'))); }
+  function syncReader() {
+    if (!readerDialog) return;
+    if (!active || !active.text) { if (isReaderOpen()) closeReader(); return; }
+    readerKicker.textContent = active.meta || '英文原文';
+    readerTitle.textContent = active.title;
+    readerBody.textContent = active.text;
+    if (active.sourceUrl) { readerSource.hidden = false; readerSource.href = active.sourceUrl; }
+    else { readerSource.hidden = true; readerSource.removeAttribute('href'); }
+  }
+  function openReader() {
+    if (!active || !active.text) return;
+    syncReader();
+    if (typeof readerDialog.showModal === 'function') { if (!readerDialog.open) readerDialog.showModal(); }
+    else readerDialog.setAttribute('open', '');
+    readerBody.scrollTop = 0;
+    try { readerBody.focus({ preventScroll: true }); } catch (e) {}
+  }
+  function closeReader() {
+    if (typeof readerDialog.close === 'function' && readerDialog.open) readerDialog.close();
+    else readerDialog.removeAttribute('open');
   }
   function savedTime(id) { const n = Number(state.positions[id]); return Number.isFinite(n) && n > 0 ? n : 0; }
   function savePosition(clear) {
@@ -118,6 +141,8 @@
     } else {
       dl.textContent = '下载'; dl.setAttribute('download', active.src.split('/').pop() || 'audio.mp3'); dl.removeAttribute('target'); dl.removeAttribute('rel');
     }
+    textBtn.hidden = !active.text;
+    if (isReaderOpen()) syncReader();
     if ('mediaSession' in navigator && 'MediaMetadata' in window) {
       try {
         navigator.mediaSession.metadata = new MediaMetadata({ title: active.title, artist: active.artist || '王天宇 · 通勤播放器', album: active.albumTitle || '' });
@@ -188,6 +213,9 @@
   });
   prevBtn.addEventListener('click', () => step(-1));
   nextBtn.addEventListener('click', () => step(1));
+  textBtn.addEventListener('click', openReader);
+  readerClose.addEventListener('click', closeReader);
+  readerDialog.addEventListener('click', (e) => { if (e.target === readerDialog) closeReader(); });
   seek.addEventListener('input', () => {
     if (active && Number.isFinite(audio.duration)) {
       audio.currentTime = Number(seek.value);

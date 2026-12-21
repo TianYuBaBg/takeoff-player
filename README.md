@@ -12,7 +12,7 @@
 - `?album=demo` 可直接打开某张专辑；旧 `?tab=tech` 形式也兼容。
 - 示例模板：[albums.example.json](albums.example.json)：两张测试专辑 + 2 条公开测试音频（SoundHelix Song 1/2），专门验证目录切换、断点续播、倍速。
 - 每张专辑：`id/title/description/icon/accent/episodes[]`。
-- 每个剧集：`id`（全局唯一，用来保存断点）、`title`、`src`（MP3 URL）、`duration`（秒，可空）、`meta`、可选 `external`/`externalUrl`、`linkOnly`。
+- 每个剧集：`id`（全局唯一，用来保存断点）、`title`、`src`（MP3 URL）、`duration`（秒，可空）、`meta`、可选 `external`/`externalUrl`、`linkOnly`；带 `text`（英文原文全文）的剧集在播放后可以用底栏「📖 原文」按钮对照原文，`sourceUrl` 为原文出处。
 - 本地存储键：`takeoff-player-state-v2`，保存每集播放位置、上次播放的专辑/剧集、倍速（0.75/1/1.25/1.5/1.75/2×）；下次打开会自动回到上次剧集并停在上次位置（浏览器禁止自动播放，要点播放继续）。
 - 专辑目录切换：顶部栏目胶囊（`全部` + 所有专辑）与 `?album=` 链接；切歌自动跳过 `linkOnly` 的官方外链入口。
 
@@ -31,7 +31,7 @@
 }
 ```
 
-## 专辑（10 张）
+## 专辑（11 张）
 
 | 栏目 | 内容 | 来源 |
 |---|---|---|
@@ -42,9 +42,16 @@
 | 自由音乐 | 10 首完整曲目 | Free Music Archive，CC BY / CC BY-SA 公开授权，艺术家与许可证见条目 |
 | Java 播客 | Oracle Inside Java 官方播客最新 5 期（英文） | 官方 RSS enclosure 直链 |
 | 读书充电 | 《国富论》有声书 6 集 | 从本地 `music` 音频中整理 |
+| 莎士比亚 | 英文原版：6 首十四行诗 + 9 段戏剧独白（15 篇）+ 合集 | 公版原文来自 Open Source Shakespeare，Edge TTS 合成英文朗读 |
 | 小说 | 《凡人修仙传》外部入口（1 条，不是站内音频） | 用户指定的悦听吧播放页；点击卡片打开外部页面，本站不托管该页音频 |
 | 公开测试专辑（占位） | 2 条公开测试音频（SoundHelix Song 1 / 2） | SoundHelix 公开音频示例；专用于验证目录切换、断点续播、倍速 |
 | 通勤音乐 | 本地收藏音乐 75 首 | 本机 H 盘导入（已去掉重复） |
+
+### 莎士比亚专辑（`?album=shakespeare`）
+
+- 15 篇英文原文：Sonnet 18 / 29 / 65 / 73 / 116 / 130，以及《哈姆雷特》《罗密欧与朱丽叶》《皆大欢喜》《麦克白》《暴风雨》《尤利乌斯·凯撒》《威尼斯商人》《第十二夜》《亨利五世》的经典独白与台词；另附 1 条完整合集，共 16 条音频（单独听约 19.6 分钟，合集约 19.7 分钟）。
+- 原文采用 [Open Source Shakespeare](https://www.opensourceshakespeare.org/) 的公版文本，保留原拼写与标点，仅统一了个别排版；每条的 `text` 是英文原文，`sourceUrl` 是对应出处。在播放器底栏点「📖 原文」可打开原文对照窗口。
+- 朗读语音由 Edge TTS（`en-GB-OliverNeural` 英语男声，语速 `-8%`）合成，**不是真人或历史录音**；音频文件在 `audio/shakespeare/`。
 
 > 版权说明：**没有从 gequbao.com 抓取或搬运未授权的热门流行歌曲。** 原「热门试听」30 秒 Apple 预览已移除，改成可合法公开播放的 Free Music Archive CC BY / BY-SA **完整曲目**（已保存到 `audio/free/`，每条保留作者、许可证和原始链接）；技术快报是原创中文摘要音频（附原文链接）；Java 播客直接播官方 RSS 的音频链接。音乐版权归各原作者所有。
 >
