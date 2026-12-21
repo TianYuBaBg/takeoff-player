@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:05:48+00:00",
+  "updatedAt": "2026-12-21T15:09:13+00:00",
   "player": {
     "name": "王天宇的通勤播放器",
     "brand": "TY"
@@ -638,10 +638,20 @@
           "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=hamlet&Act=3&Scene=1&Scope=scene"
         },
         {
+          "id": "shakespeare:hamlet-good-bad",
+          "title": "Hamlet · There is nothing either good or bad",
+          "artist": "William Shakespeare",
+          "src": "audio/shakespeare/08-hamlet-good-bad.mp3",
+          "duration": 16,
+          "meta": "William Shakespeare · Hamlet · Act II, Scene 2",
+          "text": "Why, then 'tis none to you; for there is nothing either good\nor bad but thinking makes it so. To me it is a prison.",
+          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=hamlet&Act=2&Scene=2&Scope=scene"
+        },
+        {
           "id": "shakespeare:romeo-juliet",
           "title": "Romeo and Juliet · But, soft! what light through yonder window breaks?",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/08-romeo-juliet.mp3",
+          "src": "audio/shakespeare/09-romeo-juliet.mp3",
           "duration": 95,
           "meta": "William Shakespeare · Romeo and Juliet · Act II, Scene 2",
           "text": "He jests at scars that never felt a wound.\nBut, soft! what light through yonder window breaks?\nIt is the east, and Juliet is the sun.\nArise, fair sun, and kill the envious moon,\nWho is already sick and pale with grief,\nThat thou her maid art far more fair than she:\nBe not her maid, since she is envious;\nHer vestal livery is but sick and green\nAnd none but fools do wear it; cast it off.\nIt is my lady, O, it is my love!\nO, that she knew she were!\nShe speaks yet she says nothing: what of that?\nHer eye discourses; I will answer it.\nI am too bold, 'tis not to me she speaks:\nTwo of the fairest stars in all the heaven,\nHaving some business, do entreat her eyes\nTo twinkle in their spheres till they return.\nWhat if her eyes were there, they in her head?\nThe brightness of her cheek would shame those stars,\nAs daylight doth a lamp; her eyes in heaven\nWould through the airy region stream so bright\nThat birds would sing and think it were not night.\nSee, how she leans her cheek upon her hand!\nO, that I were a glove upon that hand,\nThat I might touch that cheek!",
@@ -651,7 +661,7 @@
           "id": "shakespeare:as-you-like-it",
           "title": "As You Like It · All the world's a stage",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/09-as-you-like-it.mp3",
+          "src": "audio/shakespeare/10-as-you-like-it.mp3",
           "duration": 110,
           "meta": "William Shakespeare · As You Like It · Act II, Scene 7",
           "text": "All the world's a stage,\nAnd all the men and women merely players;\nThey have their exits and their entrances;\nAnd one man in his time plays many parts,\nHis acts being seven ages. At first the infant,\nMewling and puking in the nurse's arms;\nThen the whining school-boy, with his satchel\nAnd shining morning face, creeping like snail\nUnwillingly to school. And then the lover,\nSighing like furnace, with a woeful ballad\nMade to his mistress' eyebrow. Then a soldier,\nFull of strange oaths, and bearded like the pard,\nJealous in honour, sudden and quick in quarrel,\nSeeking the bubble reputation\nEven in the cannon's mouth. And then the justice,\nIn fair round belly with good capon lin'd,\nWith eyes severe and beard of formal cut,\nFull of wise saws and modern instances;\nAnd so he plays his part. The sixth age shifts\nInto the lean and slipper'd pantaloon,\nWith spectacles on nose and pouch on side,\nHis youthful hose, well sav'd, a world too wide\nFor his shrunk shank; and his big manly voice,\nTurning again toward childish treble, pipes\nAnd whistles in his sound. Last scene of all,\nThat ends this strange eventful history,\nIs second childishness and mere oblivion;\nSans teeth, sans eyes, sans taste, sans every thing.",
@@ -661,7 +671,7 @@
           "id": "shakespeare:macbeth-tomorrow",
           "title": "Macbeth · To-morrow, and to-morrow, and to-morrow",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/10-macbeth-tomorrow.mp3",
+          "src": "audio/shakespeare/11-macbeth-tomorrow.mp3",
           "duration": 47,
           "meta": "William Shakespeare · Macbeth · Act V, Scene 5",
           "text": "She should have died hereafter;\nThere would have been a time for such a word.\nTo-morrow, and to-morrow, and to-morrow,\nCreeps in this petty pace from day to day\nTo the last syllable of recorded time,\nAnd all our yesterdays have lighted fools\nThe way to dusty death. Out, out, brief candle!\nLife's but a walking shadow, a poor player\nThat struts and frets his hour upon the stage\nAnd then is heard no more: it is a tale\nTold by an idiot, full of sound and fury,\nSignifying nothing.",
@@ -671,7 +681,7 @@
           "id": "shakespeare:tempest-revels",
           "title": "The Tempest · Our revels now are ended",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/11-tempest-revels.mp3",
+          "src": "audio/shakespeare/12-tempest-revels.mp3",
           "duration": 73,
           "meta": "William Shakespeare · The Tempest · Act IV, Scene 1",
           "text": "You do look, my son, in a moved sort,\nAs if you were dismay'd: be cheerful, sir.\nOur revels now are ended. These our actors,\nAs I foretold you, were all spirits and\nAre melted into air, into thin air:\nAnd, like the baseless fabric of this vision,\nThe cloud-capp'd towers, the gorgeous palaces,\nThe solemn temples, the great globe itself,\nYe all which it inherit, shall dissolve\nAnd, like this insubstantial pageant faded,\nLeave not a rack behind. We are such stuff\nAs dreams are made on, and our little life\nIs rounded with a sleep. Sir, I am vex'd;\nBear with my weakness; my brain is troubled:\nBe not disturb'd with my infirmity:\nIf you be pleased, retire into my cell\nAnd there repose: a turn or two I'll walk,\nTo still my beating mind.",
@@ -681,7 +691,7 @@
           "id": "shakespeare:julius-caesar",
           "title": "Julius Caesar · Friends, Romans, countrymen",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/12-julius-caesar.mp3",
+          "src": "audio/shakespeare/13-julius-caesar.mp3",
           "duration": 124,
           "meta": "William Shakespeare · Julius Caesar · Act III, Scene 2",
           "text": "Friends, Romans, countrymen, lend me your ears;\nI come to bury Caesar, not to praise him.\nThe evil that men do lives after them;\nThe good is oft interred with their bones;\nSo let it be with Caesar. The noble Brutus\nHath told you Caesar was ambitious:\nIf it were so, it was a grievous fault,\nAnd grievously hath Caesar answer'd it.\nHere, under leave of Brutus and the rest—\nFor Brutus is an honourable man;\nSo are they all, all honourable men—\nCome I to speak in Caesar's funeral.\nHe was my friend, faithful and just to me:\nBut Brutus says he was ambitious;\nAnd Brutus is an honourable man.\nHe hath brought many captives home to Rome\nWhose ransoms did the general coffers fill:\nDid this in Caesar seem ambitious?\nWhen that the poor have cried, Caesar hath wept:\nAmbition should be made of sterner stuff:\nYet Brutus says he was ambitious;\nAnd Brutus is an honourable man.\nYou all did see that on the Lupercal\nI thrice presented him a kingly crown,\nWhich he did thrice refuse: was this ambition?\nYet Brutus says he was ambitious;\nAnd, sure, he is an honourable man.\nI speak not to disprove what Brutus spoke,\nBut here I am to speak what I do know.\nYou all did love him once, not without cause:\nWhat cause withholds you then, to mourn for him?\nO judgment! thou art fled to brutish beasts,\nAnd men have lost their reason. Bear with me;\nMy heart is in the coffin there with Caesar,\nAnd I must pause till it come back to me.",
@@ -691,7 +701,7 @@
           "id": "shakespeare:merchant-mercy",
           "title": "The Merchant of Venice · The quality of mercy is not strain'd",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/13-merchant-mercy.mp3",
+          "src": "audio/shakespeare/14-merchant-mercy.mp3",
           "duration": 83,
           "meta": "William Shakespeare · The Merchant of Venice · Act IV, Scene 1",
           "text": "The quality of mercy is not strain'd,\nIt droppeth as the gentle rain from heaven\nUpon the place beneath: it is twice blest;\nIt blesseth him that gives and him that takes:\n'Tis mightiest in the mightiest: it becomes\nThe throned monarch better than his crown;\nHis sceptre shows the force of temporal power,\nThe attribute to awe and majesty,\nWherein doth sit the dread and fear of kings;\nBut mercy is above this sceptred sway;\nIt is enthroned in the hearts of kings,\nIt is an attribute to God himself;\nAnd earthly power doth then show likest God's\nWhen mercy seasons justice. Therefore, Jew,\nThough justice be thy plea, consider this,\nThat, in the course of justice, none of us\nShould see salvation: we do pray for mercy;\nAnd that same prayer doth teach us all to render\nThe deeds of mercy. I have spoke thus much\nTo mitigate the justice of thy plea;\nWhich if thou follow, this strict court of Venice\nMust needs give sentence 'gainst the merchant there.",
@@ -701,7 +711,7 @@
           "id": "shakespeare:twelfth-night-music",
           "title": "Twelfth Night · If music be the food of love",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/14-twelfth-night-music.mp3",
+          "src": "audio/shakespeare/15-twelfth-night-music.mp3",
           "duration": 59,
           "meta": "William Shakespeare · Twelfth Night · Act I, Scene 1",
           "text": "If music be the food of love, play on;\nGive me excess of it, that, surfeiting,\nThe appetite may sicken, and so die.\nThat strain again! it had a dying fall:\nO, it came o'er my ear like the sweet sound,\nThat breathes upon a bank of violets,\nStealing and giving odour! Enough; no more:\n'Tis not so sweet now as it was before.\nO spirit of love! how quick and fresh art thou,\nThat, notwithstanding thy capacity\nReceiveth as the sea, nought enters there,\nOf what validity and pitch soe'er,\nBut falls into abatement and low price,\nEven in a minute: so full of shapes is fancy\nThat it alone is high fantastical.",
@@ -711,7 +721,7 @@
           "id": "shakespeare:henry-v-breach",
           "title": "Henry V · Once more unto the breach",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/15-henry-v-breach.mp3",
+          "src": "audio/shakespeare/16-henry-v-breach.mp3",
           "duration": 127,
           "meta": "William Shakespeare · Henry V · Act III, Scene 1",
           "text": "Once more unto the breach, dear friends, once more;\nOr close the wall up with our English dead.\nIn peace there's nothing so becomes a man\nAs modest stillness and humility:\nBut when the blast of war blows in our ears,\nThen imitate the action of the tiger;\nStiffen the sinews, summon up the blood,\nDisguise fair nature with hard-favour'd rage;\nThen lend the eye a terrible aspect;\nLet pry through the portage of the head\nLike the brass cannon; let the brow o'erwhelm it\nAs fearfully as doth a galled rock\nO'erhang and jutty his confounded base,\nSwill'd with the wild and wasteful ocean.\nNow set the teeth and stretch the nostril wide,\nHold hard the breath and bend up every spirit\nTo his full height. On, on, you noblest English.\nWhose blood is fet from fathers of war-proof!\nFathers that, like so many Alexanders,\nHave in these parts from morn till even fought\nAnd sheathed their swords for lack of argument:\nDishonour not your mothers; now attest\nThat those whom you call'd fathers did beget you.\nBe copy now to men of grosser blood,\nAnd teach them how to war. And you, good yeoman,\nWhose limbs were made in England, show us here\nThe mettle of your pasture; let us swear\nThat you are worth your breeding; which I doubt not;\nFor there is none of you so mean and base,\nThat hath not noble lustre in your eyes.\nI see you stand like greyhounds in the slips,\nStraining upon the start. The game's afoot:\nFollow your spirit, and upon this charge\nCry 'God for Harry, England, and Saint George!'",
@@ -721,9 +731,9 @@
           "id": "shakespeare:collection",
           "title": "Complete Collection · Sonnets & Soliloquies",
           "artist": "William Shakespeare",
-          "src": "audio/shakespeare/16-complete-collection.mp3",
-          "duration": 1182,
-          "meta": "William Shakespeare · 15 works · English original"
+          "src": "audio/shakespeare/17-complete-collection.mp3",
+          "duration": 1199,
+          "meta": "William Shakespeare · 16 works · English original"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:05:48+00:00",
+  "generated_at": "2026-12-21T15:09:13+00:00",
   "groups": [
     {
       "id": "daily",
@@ -661,10 +661,19 @@
       "artist": "William Shakespeare"
     },
     {
+      "id": "shakespeare:hamlet-good-bad",
+      "groupId": "shakespeare",
+      "title": "Hamlet · There is nothing either good or bad",
+      "src": "audio/shakespeare/08-hamlet-good-bad.mp3",
+      "duration": 16,
+      "meta": "William Shakespeare · Hamlet · Act II, Scene 2",
+      "artist": "William Shakespeare"
+    },
+    {
       "id": "shakespeare:romeo-juliet",
       "groupId": "shakespeare",
       "title": "Romeo and Juliet · But, soft! what light through yonder window breaks?",
-      "src": "audio/shakespeare/08-romeo-juliet.mp3",
+      "src": "audio/shakespeare/09-romeo-juliet.mp3",
       "duration": 95,
       "meta": "William Shakespeare · Romeo and Juliet · Act II, Scene 2",
       "artist": "William Shakespeare"
@@ -673,7 +682,7 @@
       "id": "shakespeare:as-you-like-it",
       "groupId": "shakespeare",
       "title": "As You Like It · All the world's a stage",
-      "src": "audio/shakespeare/09-as-you-like-it.mp3",
+      "src": "audio/shakespeare/10-as-you-like-it.mp3",
       "duration": 110,
       "meta": "William Shakespeare · As You Like It · Act II, Scene 7",
       "artist": "William Shakespeare"
@@ -682,7 +691,7 @@
       "id": "shakespeare:macbeth-tomorrow",
       "groupId": "shakespeare",
       "title": "Macbeth · To-morrow, and to-morrow, and to-morrow",
-      "src": "audio/shakespeare/10-macbeth-tomorrow.mp3",
+      "src": "audio/shakespeare/11-macbeth-tomorrow.mp3",
       "duration": 47,
       "meta": "William Shakespeare · Macbeth · Act V, Scene 5",
       "artist": "William Shakespeare"
@@ -691,7 +700,7 @@
       "id": "shakespeare:tempest-revels",
       "groupId": "shakespeare",
       "title": "The Tempest · Our revels now are ended",
-      "src": "audio/shakespeare/11-tempest-revels.mp3",
+      "src": "audio/shakespeare/12-tempest-revels.mp3",
       "duration": 73,
       "meta": "William Shakespeare · The Tempest · Act IV, Scene 1",
       "artist": "William Shakespeare"
@@ -700,7 +709,7 @@
       "id": "shakespeare:julius-caesar",
       "groupId": "shakespeare",
       "title": "Julius Caesar · Friends, Romans, countrymen",
-      "src": "audio/shakespeare/12-julius-caesar.mp3",
+      "src": "audio/shakespeare/13-julius-caesar.mp3",
       "duration": 124,
       "meta": "William Shakespeare · Julius Caesar · Act III, Scene 2",
       "artist": "William Shakespeare"
@@ -709,7 +718,7 @@
       "id": "shakespeare:merchant-mercy",
       "groupId": "shakespeare",
       "title": "The Merchant of Venice · The quality of mercy is not strain'd",
-      "src": "audio/shakespeare/13-merchant-mercy.mp3",
+      "src": "audio/shakespeare/14-merchant-mercy.mp3",
       "duration": 83,
       "meta": "William Shakespeare · The Merchant of Venice · Act IV, Scene 1",
       "artist": "William Shakespeare"
@@ -718,7 +727,7 @@
       "id": "shakespeare:twelfth-night-music",
       "groupId": "shakespeare",
       "title": "Twelfth Night · If music be the food of love",
-      "src": "audio/shakespeare/14-twelfth-night-music.mp3",
+      "src": "audio/shakespeare/15-twelfth-night-music.mp3",
       "duration": 59,
       "meta": "William Shakespeare · Twelfth Night · Act I, Scene 1",
       "artist": "William Shakespeare"
@@ -727,7 +736,7 @@
       "id": "shakespeare:henry-v-breach",
       "groupId": "shakespeare",
       "title": "Henry V · Once more unto the breach",
-      "src": "audio/shakespeare/15-henry-v-breach.mp3",
+      "src": "audio/shakespeare/16-henry-v-breach.mp3",
       "duration": 127,
       "meta": "William Shakespeare · Henry V · Act III, Scene 1",
       "artist": "William Shakespeare"
@@ -736,9 +745,9 @@
       "id": "shakespeare:collection",
       "groupId": "shakespeare",
       "title": "Complete Collection · Sonnets & Soliloquies",
-      "src": "audio/shakespeare/16-complete-collection.mp3",
-      "duration": 1182,
-      "meta": "William Shakespeare · 15 works · English original",
+      "src": "audio/shakespeare/17-complete-collection.mp3",
+      "duration": 1199,
+      "meta": "William Shakespeare · 16 works · English original",
       "artist": "William Shakespeare"
     },
     {
@@ -1355,5 +1364,5 @@
       "meta": "通勤音乐 · 2026-10-27"
     }
   ],
-  "updated_note": "2026-12-21 23:20: added Shakespeare album with 15 English-original works (6 sonnets + 9 speeches) + complete collection; total 146 tracks / 10 groups."
+  "updated_note": "2026-12-21 23:20: added Shakespeare album with 15 English-original works (6 sonnets + 9 speeches) + complete collection; total 147 tracks / 10 groups."
 }
