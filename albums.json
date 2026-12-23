@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T13:11:47+00:00",
+  "updatedAt": "2026-12-23T00:32:58+00:00",
   "player": {
     "name": "王天宇的通勤播放器",
     "brand": "TY"
@@ -14,6 +14,13 @@
       "accent": "#ffd075",
       "description": "每天 21:00 自动更新",
       "episodes": [
+        {
+          "id": "daily:2026-12-24",
+          "title": "2026-12-24 每日复习资料",
+          "src": "audio/daily/2026-12-24.mp3",
+          "duration": 1207,
+          "meta": "每日复习 · 2026-12-24"
+        },
         {
           "id": "daily:2026-12-23",
           "title": "2026-12-23 每日复习资料",
