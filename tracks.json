@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:12:17+00:00",
+  "generated_at": "2026-12-29T00:15:48+00:00",
   "groups": [
     {
       "id": "daily",
@@ -53,6 +53,14 @@
     }
   ],
   "tracks": [
+    {
+      "id": "daily:2026-12-30",
+      "groupId": "daily",
+      "title": "2026-12-30 每日复习资料",
+      "src": "audio/daily/2026-12-30.mp3",
+      "duration": 1203,
+      "meta": "每日复习 · 2026-12-30"
+    },
     {
       "id": "daily:2026-12-29",
       "groupId": "daily",
