@@ -21,7 +21,7 @@
     languageGrid: $('languageGrid'),
     statJobs: $('statJobs'), statJobsFull: $('statJobsFull'), statJobsCities: $('statJobsCities'),
     jobCityFilters: $('jobCityFilters'), jobTrackFilters: $('jobTrackFilters'), jobFullFilters: $('jobFullFilters'),
-    jobSearch: $('jobSearch'), jobMeta: $('jobMeta'), jobGrid: $('jobGrid'), emptyJobs: $('emptyJobs'), jobMore: $('jobMore'),
+    jobSearch: $('jobSearch'), jobMeta: $('jobMeta'), jobGrid: $('jobGrid'), emptyJobs: $('emptyJobs'), jobPagination: $('jobPagination'),
     toast: $('toast'), dock: $('dock'), playBtn: $('playBtn'), prevBtn: $('prevBtn'), nextBtn: $('nextBtn'),
     seek: $('seek'), curEl: $('cur'), durEl: $('dur'), nowTitle: $('nowTitle'), nowMeta: $('nowMeta'),
     downloadLink: $('downloadLink'), speedSelect: $('speedSelect'), installBtn: $('installBtn')
@@ -30,8 +30,8 @@
   let allVideos = [], allMusic = [], allJobs = [], allResources = [], active = null, pendingSeek = null;
   let filter = { lang: '全部', category: '全部', level: '全部', query: '' };
   let jobFilter = { city: '全部', track: '全部', full: '全部', query: '' };
-  let jobVisibleCount = 48;
-  const JOB_PAGE_SIZE = 48;
+  let jobPage = 1;
+  const JOB_PAGE_SIZE = 24;
   let musicFilter = { group: '全部', query: '' };
   let playIntent = false, switchingTrack = false, resumeTimer = 0;
   let toastTimer = 0, saveAt = 0, deferredInstallPrompt = null;
@@ -193,9 +193,9 @@
     const cityValues = ['全部', ...cities];
     const trackValues = ['全部', ...unique(allJobs.map((j) => j.track))];
     const fullValues = ['全部', '有完整 JD', '仅卡片'];
-    renderChips(els.jobCityFilters, cityValues, jobFilter.city, (v) => { jobFilter.city = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
-    renderChips(els.jobTrackFilters, trackValues, jobFilter.track, (v) => { jobFilter.track = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
-    renderChips(els.jobFullFilters, fullValues, jobFilter.full, (v) => { jobFilter.full = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
+    renderChips(els.jobCityFilters, cityValues, jobFilter.city, (v) => { jobFilter.city = v; jobPage = 1; renderJobsFilters(); renderJobs(); });
+    renderChips(els.jobTrackFilters, trackValues, jobFilter.track, (v) => { jobFilter.track = v; jobPage = 1; renderJobsFilters(); renderJobs(); });
+    renderChips(els.jobFullFilters, fullValues, jobFilter.full, (v) => { jobFilter.full = v; jobPage = 1; renderJobsFilters(); renderJobs(); });
   }
   function jobMatches(j) {
     if (jobFilter.city !== '全部' && cityMain(j.city) !== jobFilter.city) return false;
@@ -239,19 +239,57 @@
       <div class="job-foot"><span class="job-badge${j.hasFullJd ? ' is-full' : ''}">${j.hasFullJd ? '有完整 JD' : '仅搜索卡片'}</span>${url ? `<a class="job-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">BOSS <span>↗</span></a>` : ''}</div>
     </article>`;
   }
+  function paginationItems(totalPages, current) {
+    if (totalPages <= 1) return [];
+    const pages = new Set([1, totalPages, current - 1, current, current + 1]);
+    if (current <= 3) [2, 3, 4].forEach((p) => pages.add(p));
+    if (current >= totalPages - 2) [totalPages - 1, totalPages - 2, totalPages - 3].forEach((p) => pages.add(p));
+    const sorted = [...pages].filter((p) => p >= 1 && p <= totalPages).sort((a, b) => a - b);
+    const items = [];
+    let prev = 0;
+    sorted.forEach((p) => {
+      if (p - prev > 1) items.push('ellipsis');
+      items.push(p);
+      prev = p;
+    });
+    return items;
+  }
+  function jobPaginationHTML(totalPages) {
+    if (totalPages <= 1) return '';
+    const prev = `<button class="page-btn page-step" type="button" data-page="${jobPage - 1}" aria-label="上一页"${jobPage <= 1 ? ' disabled' : ''}>← 上一页</button>`;
+    const nums = paginationItems(totalPages, jobPage).map((item) => {
+      if (item === 'ellipsis') return '<span class="page-ellipsis" aria-hidden="true">…</span>';
+      if (item === jobPage) return `<span class="page-num is-current" aria-current="page" aria-label="第 ${item} 页，当前页">${item}</span>`;
+      return `<button class="page-num" type="button" data-page="${item}" aria-label="第 ${item} 页">${item}</button>`;
+    }).join('');
+    const next = `<button class="page-btn page-step" type="button" data-page="${jobPage + 1}" aria-label="下一页"${jobPage >= totalPages ? ' disabled' : ''}>下一页 →</button>`;
+    return prev + nums + next;
+  }
+  function scrollToJobsTop() {
+    const titleEl = $('jobsTitle');
+    if (!titleEl) return;
+    const top = titleEl.getBoundingClientRect().top + window.scrollY - 84;
+    window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+  }
   function renderJobs() {
     const list = allJobs.filter(jobMatches);
-    const shown = list.slice(0, jobVisibleCount);
+    const total = list.length;
+    const totalPages = Math.max(1, Math.ceil(total / JOB_PAGE_SIZE));
+    jobPage = Math.min(Math.max(1, jobPage), totalPages);
+    const start = (jobPage - 1) * JOB_PAGE_SIZE;
+    const shown = list.slice(start, start + JOB_PAGE_SIZE);
     const bits = [];
     if (jobFilter.city !== '全部') bits.push(jobFilter.city);
     if (jobFilter.track !== '全部') bits.push(jobFilter.track);
     if (jobFilter.full !== '全部') bits.push(jobFilter.full);
     if (jobFilter.query) bits.push(`“${els.jobSearch.value.trim()}”`);
     const detailedCount = allJobs.filter((j) => (j.requirementsKind || 'card_only') !== 'card_only').length;
-    els.jobMeta.textContent = `显示 ${shown.length} / ${list.length} 个岗位 · 全部 ${allJobs.length} 个 · ${detailedCount} 个有具体要求${bits.length ? ' · ' + bits.join(' / ') : ''}`;
+    const pageText = total ? `第 ${jobPage} / ${totalPages} 页 · 显示 ${start + 1}–${start + shown.length} / ${total} 个匹配` : '第 1 / 1 页 · 没有匹配';
+    els.jobMeta.textContent = `${pageText} · 全部 ${allJobs.length} 个 · ${detailedCount} 个有具体要求${bits.length ? ' · ' + bits.join(' / ') : ''}`;
     els.jobGrid.innerHTML = shown.map(jobCardHTML).join('');
     els.emptyJobs.hidden = list.length > 0;
-    els.jobMore.hidden = list.length <= jobVisibleCount;
+    els.jobPagination.innerHTML = jobPaginationHTML(totalPages);
+    els.jobPagination.hidden = total === 0 || totalPages <= 1;
   }
   function renderLanguageResources() {
     if (!allResources.length) {
@@ -546,8 +584,16 @@
   els.modeMusic.addEventListener('click', () => setView('music'));
   els.brandLink.addEventListener('click', () => setView('videos'));
   els.videoSearch.addEventListener('input', () => { filter.query = els.videoSearch.value.trim().toLowerCase(); renderVideos(); });
-  els.jobSearch.addEventListener('input', () => { jobFilter.query = els.jobSearch.value.trim().toLowerCase(); jobVisibleCount = JOB_PAGE_SIZE; renderJobs(); });
-  els.jobMore.addEventListener('click', () => { jobVisibleCount += JOB_PAGE_SIZE; renderJobs(); });
+  els.jobSearch.addEventListener('input', () => { jobFilter.query = els.jobSearch.value.trim().toLowerCase(); jobPage = 1; renderJobs(); });
+  els.jobPagination.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-page]');
+    if (!btn || btn.disabled) return;
+    const page = Number(btn.dataset.page);
+    if (!Number.isFinite(page) || page === jobPage) return;
+    jobPage = page;
+    renderJobs();
+    scrollToJobsTop();
+  });
   els.jobGrid.addEventListener('click', (e) => {
     const btn = e.target.closest('.job-req-toggle');
     if (!btn) return;

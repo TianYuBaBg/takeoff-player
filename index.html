@@ -233,7 +233,15 @@ body.is-playing .vinyl{animation-play-state:running}
 .job-badge.is-full{border-color:var(--green);color:var(--green)}
 .job-link{display:inline-flex;align-items:center;gap:5px;padding-bottom:1px;border-bottom:1.5px solid var(--red);color:var(--ink);font-size:10.5px;font-weight:800;text-decoration:none;white-space:nowrap}
 .job-link:hover{color:var(--red)}
-.jobs-more{display:flex;justify-content:center;margin:24px 0 0}
+.jobs-pagination{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px;margin:28px 0 0}
+.jobs-pagination[hidden]{display:none}
+.page-btn,.page-num{appearance:none;display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 7px;border:1px solid var(--hair);border-radius:2px;background:var(--card);color:var(--ink);font:inherit;font-size:11px;font-weight:800;letter-spacing:.02em;line-height:1}
+.page-btn{padding:0 11px;cursor:pointer}
+.page-num{cursor:pointer}
+.page-btn:hover:not(:disabled),.page-num:hover{border-color:var(--ink);background:var(--ink);color:var(--cream)}
+.page-btn:disabled{opacity:.36;cursor:not-allowed}
+.page-num.is-current{background:var(--red);border-color:var(--ink);color:var(--cream);cursor:default}
+.page-ellipsis{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:36px;color:var(--muted);font-size:12px;user-select:none}
 
 /* footer + toast + dock */
 .footer{margin:64px 0 0;background:var(--ink);color:#cbbfaf;padding:25px 0}
@@ -340,6 +348,8 @@ body.is-playing .disc{animation-play-state:running}
   .job-grid{grid-template-columns:1fr}
   .job-card{min-height:0}
   .resource-card{min-height:0}
+  .page-btn,.page-num{min-width:32px;height:34px;padding:0 6px;font-size:10.5px}
+  .page-btn{padding:0 9px}
   .manifesto{margin-top:44px;padding:27px 21px}
   .manifesto-copy h2{font-size:31px}
   .vinyl{width:min(240px,64vw);box-shadow:7px 7px 0 var(--ink)}
@@ -464,13 +474,13 @@ body.is-playing .disc{animation-play-state:running}
         <div class="filters" role="search">
           <div class="filter-row"><span class="filter-name">城市</span><div class="chips" id="jobCityFilters" role="group" aria-label="按城市筛选"></div></div>
           <div class="filter-row"><span class="filter-name">方向</span><div class="chips" id="jobTrackFilters" role="group" aria-label="按岗位方向筛选"></div></div>
-          <div class="filter-row"><span class="filter-name">完整度</span><div class="chips" id="jobFullFilters" role="group" aria-label="按是否已读完整JD筛选"></div></div>
+          <div class="filter-row"><span class="filter-name">完整度</span><div class="chips" id="jobFullFilters" role="group" aria-label="按是否有完整JD筛选"></div></div>
           <label class="search-box"><span>搜索</span><input id="jobSearch" type="search" placeholder="岗位、公司、技能、城市" autocomplete="off"></label>
         </div>
         <p class="result-meta" id="jobMeta" aria-live="polite"></p>
         <div class="job-grid" id="jobGrid"></div>
         <div class="empty" id="emptyJobs" hidden>没有匹配的岗位，换个筛选或清空搜索。</div>
-        <div class="jobs-more"><button class="btn btn-line" id="jobMore" type="button" hidden>加载更多岗位 <span>↓</span></button></div>
+        <nav class="jobs-pagination" id="jobPagination" aria-label="岗位分页" hidden></nav>
       </section>
     </div>
   </section>
@@ -547,6 +557,6 @@ body.is-playing .disc{animation-play-state:running}
   </div>
 </div>
 <audio id="audio" preload="metadata" playsinline></audio>
-<script src="app.js?v=20270101-job-requirements"></script>
+<script src="app.js?v=20270101-job-pagination"></script>
 </body>
 </html>
