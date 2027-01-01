@@ -121,6 +121,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .search-box input::placeholder{color:var(--muted);opacity:.62}
 .search-box input:focus{border-bottom-color:var(--red)}
 .result-meta{margin:0 0 15px;color:var(--muted);font-size:10.5px;font-weight:700;letter-spacing:.05em}
+.jobs-list-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;margin:0 0 15px}
+.jobs-list-bar .result-meta{margin:0}
+.page-size{display:inline-flex;align-items:center;gap:7px;color:var(--muted);font-size:10.5px;font-weight:700;letter-spacing:.04em;white-space:nowrap}
+.page-size select{border:1px solid var(--hair);border-radius:2px;background:var(--card);color:var(--ink);padding:4px 7px;font:inherit;font-size:11px;font-weight:800;cursor:pointer}
+.page-size select:hover,.page-size select:focus{border-color:var(--ink);outline:2px solid var(--red);outline-offset:2px}
 
 /* video grid cards */
 .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
@@ -477,7 +482,19 @@ body.is-playing .disc{animation-play-state:running}
           <div class="filter-row"><span class="filter-name">完整度</span><div class="chips" id="jobFullFilters" role="group" aria-label="按是否有完整JD筛选"></div></div>
           <label class="search-box"><span>搜索</span><input id="jobSearch" type="search" placeholder="岗位、公司、技能、城市" autocomplete="off"></label>
         </div>
-        <p class="result-meta" id="jobMeta" aria-live="polite"></p>
+        <div class="jobs-list-bar">
+          <p class="result-meta" id="jobMeta" aria-live="polite"></p>
+          <label class="page-size"><span>每页显示</span>
+            <select id="jobPageSize" aria-label="每页显示岗位数">
+              <option value="3" selected>3</option>
+              <option value="6">6</option>
+              <option value="12">12</option>
+              <option value="24">24</option>
+              <option value="48">48</option>
+            </select>
+            <span>个岗位</span>
+          </label>
+        </div>
         <div class="job-grid" id="jobGrid"></div>
         <div class="empty" id="emptyJobs" hidden>没有匹配的岗位，换个筛选或清空搜索。</div>
         <nav class="jobs-pagination" id="jobPagination" aria-label="岗位分页" hidden></nav>
@@ -557,6 +574,6 @@ body.is-playing .disc{animation-play-state:running}
   </div>
 </div>
 <audio id="audio" preload="metadata" playsinline></audio>
-<script src="app.js?v=20270102-job-requirements-fix"></script>
+<script src="app.js?v=20270102-job-page-size"></script>
 </body>
 </html>

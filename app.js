@@ -21,7 +21,7 @@
     languageGrid: $('languageGrid'),
     statJobs: $('statJobs'), statJobsFull: $('statJobsFull'), statJobsCities: $('statJobsCities'),
     jobCityFilters: $('jobCityFilters'), jobTrackFilters: $('jobTrackFilters'), jobFullFilters: $('jobFullFilters'),
-    jobSearch: $('jobSearch'), jobMeta: $('jobMeta'), jobGrid: $('jobGrid'), emptyJobs: $('emptyJobs'), jobPagination: $('jobPagination'),
+    jobSearch: $('jobSearch'), jobPageSize: $('jobPageSize'), jobMeta: $('jobMeta'), jobGrid: $('jobGrid'), emptyJobs: $('emptyJobs'), jobPagination: $('jobPagination'),
     toast: $('toast'), dock: $('dock'), playBtn: $('playBtn'), prevBtn: $('prevBtn'), nextBtn: $('nextBtn'),
     seek: $('seek'), curEl: $('cur'), durEl: $('dur'), nowTitle: $('nowTitle'), nowMeta: $('nowMeta'),
     downloadLink: $('downloadLink'), speedSelect: $('speedSelect'), installBtn: $('installBtn')
@@ -31,17 +31,20 @@
   let filter = { lang: '全部', category: '全部', level: '全部', query: '' };
   let jobFilter = { city: '全部', track: '全部', full: '全部', query: '' };
   let jobPage = 1;
-  const JOB_PAGE_SIZE = 24;
+  const JOB_PAGE_SIZES = [3, 6, 12, 24, 48];
+  let jobPageSize = 3;
   let musicFilter = { group: '全部', query: '' };
   let playIntent = false, switchingTrack = false, resumeTimer = 0;
   let toastTimer = 0, saveAt = 0, deferredInstallPrompt = null;
-  let state = { positions: {}, last: null, lastAlbum: null, speed: 1, view: 'videos' };
+  let state = { positions: {}, last: null, lastAlbum: null, speed: 1, view: 'videos', jobPageSize: 3 };
   try {
     const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
     state = { ...state, ...saved };
     if (!state.positions || typeof state.positions !== 'object') state.positions = {};
   } catch (e) {}
   if (!RATES.includes(Number(state.speed))) state.speed = 1;
+  if (!JOB_PAGE_SIZES.includes(Number(state.jobPageSize))) state.jobPageSize = 3;
+  jobPageSize = Number(state.jobPageSize);
 
   const LANG_COLORS = {
     English: { cls: 'lang-en', code: 'EN', label: 'English' },
@@ -274,10 +277,10 @@
   function renderJobs() {
     const list = allJobs.filter(jobMatches);
     const total = list.length;
-    const totalPages = Math.max(1, Math.ceil(total / JOB_PAGE_SIZE));
+    const totalPages = Math.max(1, Math.ceil(total / jobPageSize));
     jobPage = Math.min(Math.max(1, jobPage), totalPages);
-    const start = (jobPage - 1) * JOB_PAGE_SIZE;
-    const shown = list.slice(start, start + JOB_PAGE_SIZE);
+    const start = (jobPage - 1) * jobPageSize;
+    const shown = list.slice(start, start + jobPageSize);
     const bits = [];
     if (jobFilter.city !== '全部') bits.push(jobFilter.city);
     if (jobFilter.track !== '全部') bits.push(jobFilter.track);
@@ -585,6 +588,15 @@
   els.brandLink.addEventListener('click', () => setView('videos'));
   els.videoSearch.addEventListener('input', () => { filter.query = els.videoSearch.value.trim().toLowerCase(); renderVideos(); });
   els.jobSearch.addEventListener('input', () => { jobFilter.query = els.jobSearch.value.trim().toLowerCase(); jobPage = 1; renderJobs(); });
+  els.jobPageSize.addEventListener('change', () => {
+    const next = Number(els.jobPageSize.value);
+    if (!JOB_PAGE_SIZES.includes(next)) return;
+    jobPageSize = next;
+    jobPage = 1;
+    state.jobPageSize = next;
+    saveState();
+    renderJobs();
+  });
   els.jobPagination.addEventListener('click', (e) => {
     const btn = e.target.closest('button[data-page]');
     if (!btn || btn.disabled) return;
@@ -629,6 +641,7 @@
   }
 
   /* ---------- boot ---------- */
+  els.jobPageSize.value = String(jobPageSize);
   loadJobs();
   loadResources();
   fetch(DATA_URL, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((data) => {
