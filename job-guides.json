@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:16:41+08:00",
+  "updatedAt": "2027-01-02T01:28:50+08:00",
   "count": 1,
   "guides": [
     {
       "job_id": "47345819407d4ffa0nNy2NW5EltR",
       "title": "Java开发工程师零基础面试指南：读懂JD与学习路线",
-      "summary": "面向零基础读者拆解北京 Java 开发工程师 JD（35–45K·16薪，1–3年），讲清岗位职责、13 个核心概念、学习路线、20 道面试题，并配已核对的 B 站视频分P。本文是学习与准备指南，不保证录用。",
+      "summary": "面向零基础读者拆解北京 Java 开发工程师 JD（35–45K·16薪，1–3年），讲清岗位职责、13 个核心概念、学习路线和 20 道面试题，配已核对的概念视频、术语发音和讲解。本文是学习与准备指南，不保证录用。",
       "date": "2027-01-02",
       "url": "guides/47345819407d4ffa0nNy2NW5EltR.html",
-      "readingMinutes": 38,
+      "readingMinutes": 47,
       "company": "BOSS直聘",
       "role": "Java开发工程师",
       "city": "北京·朝阳区·太阳宫",
