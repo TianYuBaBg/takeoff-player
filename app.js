@@ -285,7 +285,7 @@
     if (jobFilter.query) bits.push(`“${els.jobSearch.value.trim()}”`);
     const detailedCount = allJobs.filter((j) => (j.requirementsKind || 'card_only') !== 'card_only').length;
     const pageText = total ? `第 ${jobPage} / ${totalPages} 页 · 显示 ${start + 1}–${start + shown.length} / ${total} 个匹配` : '第 1 / 1 页 · 没有匹配';
-    els.jobMeta.textContent = `${pageText} · 全部 ${allJobs.length} 个 · ${detailedCount} 个有具体要求${bits.length ? ' · ' + bits.join(' / ') : ''}`;
+    els.jobMeta.textContent = `${pageText} · 全部 ${allJobs.length} 个 · ${detailedCount} 个有完整 JD${bits.length ? ' · ' + bits.join(' / ') : ''}`;
     els.jobGrid.innerHTML = shown.map(jobCardHTML).join('');
     els.emptyJobs.hidden = list.length > 0;
     els.jobPagination.innerHTML = jobPaginationHTML(totalPages);

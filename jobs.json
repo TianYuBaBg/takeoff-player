@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T23:31:20+08:00",
+  "updatedAt": "2027-01-02T00:01:37+08:00",
   "count": 681,
   "fullJdCount": 143,
   "jobs": [
@@ -146,7 +146,7 @@
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/5528092e806cb2cb0n18296-GFNS.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "1.临床医学、药学、公共卫生、流行病学、生物统计等相关专业,本科及以上学历,硕士优先;\n2.3年以上医药行业、CRO、真实世界研究、医学数据或相关工作经验;高级医学经理建议5年以上相关经验;\n3.熟悉至少一种或多个专病领域的疾病诊疗路径、CRF设计、随访体系或临床研究流程;\n4.对真实世界数据、患者数据库、疾病队列或专病库建设有实际项目经验;\n5.能够理解药企医学、市场及商业化团队的数据需求,具备一定的数据洞察和商业敏感度;\n6.具备良好的客户沟通及方案表达能力,能够独立参与药企需求沟通、方案汇报及跨部门协作;\n7.具备较强的医学写作、PPT及数据解读能力,能够将医学数据转化为清晰的业务洞察;\n8.逻辑清晰,主动性强,能够在医学严谨性与业务需求之间做好平衡。\n优先考虑\n有药企医学事务、RWS、HEOR、市场医学或商业分析经验;\n有肿瘤、风湿免疫、慢病等专病数据库建设经验;\n有药企客户数据项目、患者洞察、市场洞察或商业化数据项目经验;\n有从0到1搭建CRF、疾病模型、随访体系或数据产品的经验;\n既做过医学研究,又参与过客户沟通、售前方案或商业合作项目者优先。"
+      "requirements": "1.临床医学、药学、公共卫生、流行病学、生物统计等相关专业,本科及以上学历,硕士优先;\n2.3年以上医药行业、CRO、真实世界研究、医学数据或相关工作经验;高级医学经理建议5年以上相关经验;\n3.熟悉至少一种或多个专病领域的疾病诊疗路径、CRF设计、随访体系或临床研究流程;\n4.对真实世界数据、患者数据库、疾病队列或专病库建设有实际项目经验;\n5.能够理解药企医学、市场及商业化团队的数据需求,具备一定的数据洞察和商业敏感度;\n6.具备良好的客户沟通及方案表达能力,能够独立参与药企需求沟通、方案汇报及跨部门协作;\n7.具备较强的医学写作、PPT及数据解读能力,能够将医学数据转化为清晰的业务洞察;\n8.逻辑清晰,主动性强,能够在医学严谨性与业务需求之间做好平衡。\n优先考虑\n• 有药企医学事务、RWS、HEOR、市场医学或商业分析经验;\n• 有肿瘤、风湿免疫、慢病等专病数据库建设经验;\n• 有药企客户数据项目、患者洞察、市场洞察或商业化数据项目经验;\n• 有从0到1搭建CRF、疾病模型、随访体系或数据产品的经验;\n• 既做过医学研究,又参与过客户沟通、售前方案或商业合作项目者优先。"
     },
     {
       "id": "7e1515ff73bb53b00n160ti1F1ZX",
@@ -225,8 +225,8 @@
       "hasFullJd": true,
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/8e20c9a9f888ee6703B639i0ElVS.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "要求实时数仓经验\nHive\nSpark\n要求有数仓开发经验\nFlink\n数据治理经验\nSQL\nHBase\n职\n责:\n* 负责数据治理项目相关\n的项目实施和项目管理,制定详细的实施方案,交付数据治\n理咨询交付件\n* 治理领域包括元\n数据、主数据、数据标准、数据质量、数据门户、数据目录、数据建模、数据溯源等内容\n* 在项目实施过程中为客户制定数据治理系统的功能需求,并进行数据治理各系统的实施建设\n* 进行数据治理相关的培训和变革管理\n* 行业侧重于钢铁、制造、金融等领域\n* 帮助公司与重点客户建立良好的伙伴关系,为客户提供高价值和高满意度的服务\n要求:\n* 本科及以上学历\n* 5年以上工作经验,3年以上数据治理项目实施经验,具有大型数据治理的项目实践经验者优先\n* 对数据治理领域有深入的理解,熟悉数据标准、数据质量和元数据等方面的规范化管理\n* 具有以下产品及咨询能力者优先,主数据咨询、数据指标体系、标签库管理、数据仓库、数据挖掘\n* 具有优秀的语言表达能力、逻辑能力、学习能力和创新能力\n* 具有很强的工作主动性、自我驱动力、抗压能力和团队工作意识\n* 熟悉阿里云数据中台产品的优先"
+      "requirementsKind": "jd_requirements",
+      "requirements": "* 本科及以上学历\n* 5年以上工作经验,3年以上数据治理项目实施经验,具有大型数据治理的项目实践经验者优先\n* 对数据治理领域有深入的理解,熟悉数据标准、数据质量和元数据等方面的规范化管理\n* 具有以下产品及咨询能力者优先,主数据咨询、数据指标体系、标签库管理、数据仓库、数据挖掘\n* 具有优秀的语言表达能力、逻辑能力、学习能力和创新能力\n* 具有很强的工作主动性、自我驱动力、抗压能力和团队工作意识\n* 熟悉阿里云数据中台产品的优先"
     },
     {
       "id": "b108c2a6aa8e28c70nx539-0FFNU",
@@ -338,7 +338,7 @@
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/106314ab40d090190nd439q_EFVW.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "(高级)\n1. 全日制大专或以上学历,计算机相关专业,有 2-3 年以上大型分布式项目 Java 开发经验\n2. 掌握 JAVA 基础,熟悉 JVM、微服务、并发编程、网络编程等基础知识;熟悉单元测试、WEB 开发、数据库等基础技术。\n3. 熟悉 Springboot、Mybatis 或其他主流开发框架;掌握常用数据结构、常见设计模式,拥有领域模型抽象能力。\n4. 熟悉分布式系统的设计和应用,熟悉分布式、多线程、缓存、消息等机制;能对分布式常用技术进行合理应用,解决问题;\n5. 熟悉多线程及高性能的设计与编码及性能调优;有高并发应用开发经验优先;\n资深及以上 可加此 5 条\n6. 熟悉 Linux 操作系统和大型数据库(MySql,OceanBase);对 sql 优化的经验;\n7. 熟悉接口测试工具(Apifox 工具),能通过自动化的方式来支持相关业务开发,保证开发质量,提高开发效率;\n8. 对图表,监控(比如 grafana+prometheus 或者 elk 等)有实践经验\n9. 有很强的分析问题和解决问题的能力,有很强的架构设计与优化能力;\n10. 具有电商、金融支付平台、分布式高并发、稳定性技术、性能优化经验的优先;"
+      "requirements": "1. 全日制大专或以上学历,计算机相关专业,有 2-3 年以上大型分布式项目 Java 开发经验\n2. 掌握 JAVA 基础,熟悉 JVM、微服务、并发编程、网络编程等基础知识;熟悉单元测试、WEB 开发、数据库等基础技术。\n3. 熟悉 Springboot、Mybatis 或其他主流开发框架;掌握常用数据结构、常见设计模式,拥有领域模型抽象能力。\n4. 熟悉分布式系统的设计和应用,熟悉分布式、多线程、缓存、消息等机制;能对分布式常用技术进行合理应用,解决问题;\n5. 熟悉多线程及高性能的设计与编码及性能调优;有高并发应用开发经验优先;\n资深及以上 可加此 5 条\n6. 熟悉 Linux 操作系统和大型数据库(MySql,OceanBase);对 sql 优化的经验;\n7. 熟悉接口测试工具(Apifox 工具),能通过自动化的方式来支持相关业务开发,保证开发质量,提高开发效率;\n8. 对图表,监控(比如 grafana+prometheus 或者 elk 等)有实践经验\n9. 有很强的分析问题和解决问题的能力,有很强的架构设计与优化能力;\n10. 具有电商、金融支付平台、分布式高并发、稳定性技术、性能优化经验的优先;"
     },
     {
       "id": "055bb71fefb506df0nx529m7GVVU",
@@ -369,8 +369,8 @@
       "hasFullJd": true,
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/870d2ff316071c6a0n183di5EFpW.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "Java\nDocker\nSpringCloud\nMySQL\n前端\n岗位职责: 负责 DevOps 平台测试能力的扩展与落地(接口测试、自动化测试、性能测试等),以及后续的日常运维,保障平台稳定运行。 参与 AI 原生 DevOps 平台的全栈开发,建设 AI Agent 相关核心能力。 以 AI Agent 为主要生产工具,完成从需求分析、方案设计、编码、测试到部署的研发闭环,并沉淀提示词、Skill 与协作规范,持续提升团队研发效率与代码质量。 任职要求: 本科学历,3 年以上开发经验,能独立借助 AI Agent 完成复杂项目的开发与落地。 熟悉 Java 技术栈(Spring Boot / Spring Cloud)、PostgreSQL、Redis、Kafka;熟悉 React 等前端技术,至少能借助 AI Agent 完成前后端全栈开发。 熟练使用 Cursor、Codex 等 coding agent;了解 Agent 开发与编排(工具调用、MCP / Skill、工作流、多 Agent 协作),掌握提示词优化与上下文工程,有长程任务实践;有用 AI 切实提升研发效率与代码质量的经验。 具备系统运维能力:熟悉 Linux 常用命令与 Shell 脚本,了解 Jenkins、GitLab、JMeter 等工具。 加分项: 有前沿模型(Claude 系列 / GPT 6 Astra等)的深度使用经验和 AI 编码规范落地经验 有 DevOps / CI/CD / 测试平台的建设或运维经验 了解 Docker / K8s、Python(FastAPI)、LangGraph"
+      "requirementsKind": "jd_requirements",
+      "requirements": "本科学历,3 年以上开发经验,能独立借助 AI Agent 完成复杂项目的开发与落地。 熟悉 Java 技术栈(Spring Boot / Spring Cloud)、PostgreSQL、Redis、Kafka;熟悉 React 等前端技术,至少能借助 AI Agent 完成前后端全栈开发。 熟练使用 Cursor、Codex 等 coding agent;了解 Agent 开发与编排(工具调用、MCP / Skill、工作流、多 Agent 协作),掌握提示词优化与上下文工程,有长程任务实践;有用 AI 切实提升研发效率与代码质量的经验。 具备系统运维能力:熟悉 Linux 常用命令与 Shell 脚本,了解 Jenkins、GitLab、JMeter 等工具。 加分项: 有前沿模型(Claude 系列 / GPT 6 Astra等)的深度使用经验和 AI 编码规范落地经验 有 DevOps / CI/CD / 测试平台的建设或运维经验 了解 Docker / K8s、Python(FastAPI)、LangGraph"
     },
     {
       "id": "88919cc44ec8b6580n1-2dq0E1NZ",
@@ -450,7 +450,7 @@
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/ce79301498310ff70nZ-29i8EltY.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "(核心硬性标准)\n1、经验要求\n• 3年以上金蝶项目全职实施+带队经验,精通金蝶云星空、星瀚财务共享、EAS任意两款,有完整独立从0到1落地政企、中大型企业项目经验。\n• 有国网、政府、大型制造国企项目交付经验者优先录用,熟悉国企项目驻场、验收、审计流程。\n• 有财务共享中心、集团合并报表、电子会计档案、固定资产全生命周期项目经验优先。\n2、专业能力要求\n• 熟悉企业财务、供应链、生产基础业务逻辑,懂总账、应收应付、预算、固定资产、存货核算等核心业务。\n• 熟练使用金蝶BOS平台,可独立做表单、流程、单据定制、简单插件配置,能独立排查接口报错、数据异常问题。\n• 熟悉金蝶与第三方系统集成对接,有飞书、商旅、ERP对接落地经验加分。\n• 具备独立编写SOW、需求规格说明书、实施方案、测试报告、验收文档的能力。\n3、综合素质要求\n• 具备极强的项目控场能力、风险预判能力,能独立处理客户需求变更、项目延期、对接纠纷等问题。\n• 沟通表达清晰,擅长政企客户层级沟通、项目汇报、现场培训。\n• 能接受短期客户现场驻场(京津冀为主),抗压能力强,结果导向,以项目回款、验收为核心目标。\n• 无频繁跳槽,稳定性优先,有代理商交付经验者优先。\n4、学历&证书\n• 大专及以上学历,计算机、财务、信息管理相关专业优先。\n• 持有金蝶高级实施顾问、金蝶认证项目经理证书优先。\n加分项(优先面试、优先高薪)\n1. 有大型制造企业金蝶项目交付案例;\n2. 精通星瀚财务共享、电子档案、集团合并报表专项模块;\n3. 熟悉政企招投标合规文案、国网禁用词、项目合规整改;\n4. 能带小团队,可统筹多个并行项目交付。\n加分项\n有以下行业经验:计算机软件"
+      "requirements": "1、经验要求\n• 3年以上金蝶项目全职实施+带队经验,精通金蝶云星空、星瀚财务共享、EAS任意两款,有完整独立从0到1落地政企、中大型企业项目经验。\n• 有国网、政府、大型制造国企项目交付经验者优先录用,熟悉国企项目驻场、验收、审计流程。\n• 有财务共享中心、集团合并报表、电子会计档案、固定资产全生命周期项目经验优先。\n2、专业能力要求\n• 熟悉企业财务、供应链、生产基础业务逻辑,懂总账、应收应付、预算、固定资产、存货核算等核心业务。\n• 熟练使用金蝶BOS平台,可独立做表单、流程、单据定制、简单插件配置,能独立排查接口报错、数据异常问题。\n• 熟悉金蝶与第三方系统集成对接,有飞书、商旅、ERP对接落地经验加分。\n• 具备独立编写SOW、需求规格说明书、实施方案、测试报告、验收文档的能力。\n3、综合素质要求\n• 具备极强的项目控场能力、风险预判能力,能独立处理客户需求变更、项目延期、对接纠纷等问题。\n• 沟通表达清晰,擅长政企客户层级沟通、项目汇报、现场培训。\n• 能接受短期客户现场驻场(京津冀为主),抗压能力强,结果导向,以项目回款、验收为核心目标。\n• 无频繁跳槽,稳定性优先,有代理商交付经验者优先。\n4、学历&证书\n• 大专及以上学历,计算机、财务、信息管理相关专业优先。\n• 持有金蝶高级实施顾问、金蝶认证项目经理证书优先。\n加分项(优先面试、优先高薪)\n1. 有大型制造企业金蝶项目交付案例;\n2. 精通星瀚财务共享、电子档案、集团合并报表专项模块;\n3. 熟悉政企招投标合规文案、国网禁用词、项目合规整改;\n4. 能带小团队,可统筹多个并行项目交付。\n加分项\n有以下行业经验:计算机软件"
     },
     {
       "id": "57b0c837959f907f0n193dS6E1ZY",
@@ -513,8 +513,8 @@
       "hasFullJd": true,
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/48c2d7c60874df7e0n1529u5GVJW.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "要求实时数仓经验\nJava\nScala\n数据建模经验\nMySQL/SQL Server\n非外包类\n计算机相关专业\nFlink\n数据治理经验\nSQL\nShell\nHive\nElasticsearch\nBI报表开发经验\nSpark\n要求有数仓开发经验\nPython\n数学/统计相关专业\n<岗位\n职责>\n1、体系\n搭建:完成公司知识库从 0 到 1\n建设\n2、内容采集与加工:组织各业务部门盘点存量知识,制定分批入库计划;对技术文档、项目复盘、客诉案例做结构化加工(摘要、标签、关联项),把\"存在硬盘里的\"变成\"搜得到的\"。\n3、数据治理:参与制定公司数据管理制度与数据标准,重点牵头主数据治理——客户、物料、BOM、供应商等核心编码体系的规则制定、清洗整合与新增审核,消除一物多码、多头维护。建立数据分类分级与访问权限规范,配合 IT 落实敏感数据管控要求。\n<任职要求>\n1、3 年以上知识管理、数据治理相关经验,有从 0 到 1 搭建经历者优先。\n2、工具能力:熟练使用 Excel(函数、透视表),掌握 SQL 基础查询;接触过任一类知识库平台或 BPM/OA 流程配置;\n3、理解制造业核心数据对象(物料、BOM、客户、订单)的基本逻辑,有 ERP/PLM/MES 实际使用经验。\n3、沟通推动力强,细致、有耐心、耐得住琐碎。"
+      "requirementsKind": "jd_requirements",
+      "requirements": "1、3 年以上知识管理、数据治理相关经验,有从 0 到 1 搭建经历者优先。\n2、工具能力:熟练使用 Excel(函数、透视表),掌握 SQL 基础查询;接触过任一类知识库平台或 BPM/OA 流程配置;\n3、理解制造业核心数据对象(物料、BOM、客户、订单)的基本逻辑,有 ERP/PLM/MES 实际使用经验。\n3、沟通推动力强,细致、有耐心、耐得住琐碎。"
     },
     {
       "id": "4e9a435756597b3c0nR72NW_FVpX",
@@ -546,7 +546,7 @@
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/ea253a45a86bfd910nJz3d64E1BT.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "1、行业经验:具备能源、化工、港口或大型制造业背景,熟悉该类企业生产、物流、计量、供应链等核心业务场景,能快速理解业务逻辑并转化为数据治理需求。\n2、专业能力:精通数据治理咨询方法论,熟悉DAMA、DCMM等体系框架;熟练掌握数据标准、数据目录、主数据管理、数据质量等核心领域的设计方法与实践。\n3、咨询与沟通技能:具备出色的业务访谈与需求挖掘能力,能与高层管理者及业务人员高效沟通,将复杂的业务语言转化为结构化、可执行的数据治理需求。\n4、团队管理经验:具备团队管理或项目管理经验,拥有强烈的责任心与统筹能力,能够合理分配任务、培养指导新人,带领团队高效完成咨询项目交付。\n5、证书要求:持有数据治理相关认证证书者优先,如DAMA(CDGA/CDGP)、数据管理专业人士认证(CDMP)或国内DCMM评估师等。"
+      "requirements": "1、行业经验:具备能源、化工、港口或大型制造业背景,熟悉该类企业生产、物流、计量、供应链等核心业务场景,能快速理解业务逻辑并转化为数据治理需求。\n2、专业能力:精通数据治理咨询方法论,熟悉DAMA、DCMM等体系框架;熟练掌握数据标准、数据目录、主数据管理、数据质量等核心领域的设计方法与实践。\n3、咨询与沟通技能:具备出色的业务访谈与需求挖掘能力,能与高层管理者及业务人员高效沟通,将复杂的业务语言转化为结构化、可执行的数据治理需求。\n4、团队管理经验:具备团队管理或项目管理经验,拥有强烈的责任心与统筹能力,能够合理分配任务、培养指导新人,带领团队高效完成咨询项目交付。\n5、证书要求:持有数据治理相关认证证书者优先,如DAMA(CDGA/CDGP)、数据管理专业人士认证(CDMP)或国内DCMM评估师等。\n6、工作地点:本项目为驻场咨询服务,需外派山东青岛,项目周期较长,不能接受外派者请勿投递。"
     },
     {
       "id": "ba24e4e7b1561b1f0n1z2dq5FVdQ",
@@ -690,7 +690,7 @@
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/3bf5906911493f410n1z2t21FFtQ.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "1.对接需求方沟通收集需求,将业务需求转化为数据需求、分析设计,输出高质量可落地方案;\n2.搭建指标体系、监控看板,负责并协同大数据开发岗、业务系统技术人员等开展数据溯源;\n3.设计原型图、UI图,对接需求方沟通、完善、确认;\n4.在数据分析项目中同步落地数据治理要求:指标口径、数据标准、质量规则、认责清单、入湖清单、数据服务目录等;\n5.管理数据分析项目全周期,跨部门推动协同落地"
+      "requirements": "(1)5年以上数据应用分析经验,其中至少3年以上数据治理相关落地经验;有数据治理咨询或集团级治理项\n目参与经验优先。\n(2)熟悉数据标\n准\n、指标管理、数据质量、主数据、数据认责、数据入湖、数据服务目录等。\n(3)能独立输出指标体系、指标卡片、数据溯源、质量规则、入湖清单、数据服务目录、认责清单、需求方案和原型。\n(4)能独立管理数据分析项目全周期,高效跨部门对接,推动业务部门确认指标口径和数据责任。\n(5)能快速理解业务,熟悉发电行业相关核心业务(如生产、营销、供应链等)。\n(6)熟悉阿里云大数据技术栈、数仓建模、ETL等优先。\n(7)持有CDGA、CDGP、CDMP等证书优先。\n(8)逻辑清晰、数据敏感、结果导向、善沟通;能接受“应用分析+治理协同”复合职责。"
     },
     {
       "id": "06a20a6c4b3744070nN50tm7E1NU",
@@ -833,8 +833,8 @@
       "hasFullJd": true,
       "date": "2027-01-01",
       "url": "https://www.zhipin.com/job_detail/bd08bb3077ec1beb0n193N-7FFRW.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "Java\n承保\n保险\nMySQL\nSpring\n岗位职责描述:\n1、有承保的规则引擎,安责险优先\n 2、保障续保管理系统功能实现与稳定运行,完成甲方交办的其他工作。 任职资格要求:\n 1、大专及以上学历,最少5年开发工作经验;\n2、熟悉续保业务流程,最少2年续保业务系统开发经验;\n3、精通Java语言、熟练掌握主流开源应用框架,如:Spring、SpringMVC、Hibernate、JSP/Servlet、JDBC、XML、多线程并发等技术架构;\n 4、熟练使用Oracle等主流数据库;\n5、负责续保管理系统整体架构设计、技术选型、并发与事务难点攻坚,统筹多模块开发;\n 6、精通后端开发规范、代码评审标准,具备协调数据库、运维、测试团队优化系统稳定性的能力;\n7、熟悉系统发布,对接疑难问题排查;\n8、2027年1月4日到岗。 加分项: 可以主导保险核心业务系统重构、分布式改造、国产化替代项目优先。"
+      "requirementsKind": "jd_requirements",
+      "requirements": "1、大专及以上学历,最少5年开发工作经验;\n2、熟悉续保业务流程,最少2年续保业务系统开发经验;\n3、精通Java语言、熟练掌握主流开源应用框架,如:Spring、SpringMVC、Hibernate、JSP/Servlet、JDBC、XML、多线程并发等技术架构;\n 4、熟练使用Oracle等主流数据库;\n5、负责续保管理系统整体架构设计、技术选型、并发与事务难点攻坚,统筹多模块开发;\n 6、精通后端开发规范、代码评审标准,具备协调数据库、运维、测试团队优化系统稳定性的能力;\n7、熟悉系统发布,对接疑难问题排查;\n8、2027年1月4日到岗。 加分项: 可以主导保险核心业务系统重构、分布式改造、国产化替代项目优先。"
     },
     {
       "id": "e6ad5f35eb712b400n143Ny-ElFT",
@@ -1272,7 +1272,7 @@
       "id": "fc1d41048cab09300n1y2N25EVdZ",
       "title": "高级数据工程师（数仓与数据治理方向）",
       "company": "中国科学院计算机网络信息中心",
-      "city": "中国科学院计算机网络信…北京·海淀区·五道口",
+      "city": "北京·海淀区·五道口",
       "salary": "22-30K",
       "salaryMinK": 22,
       "experience": "5-10年",
@@ -9602,7 +9602,7 @@
       "date": "2026-12-31",
       "url": "https://www.zhipin.com/job_detail/cad3f8abc5d458160n1y3N20EVBV.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "描述\n1. 熟练使用 Go、Java 等至少一种后端开发语言,能独立完成接口设计、编码、测试和上线。\n2. 熟悉 SQL、数据库事务和异步任务处理,能针对重复上报、数据延迟等情况设计去重、重试和对账机制。\n3. 能结合日志、监控和业务数据定位线上问题,并与上下游团队协作解决。有计量计费、账单或云平台开发经验者优先。"
+      "requirements": "1. 熟练使用 Go、Java 等至少一种后端开发语言,能独立完成接口设计、编码、测试和上线。\n2. 熟悉 SQL、数据库事务和异步任务处理,能针对重复上报、数据延迟等情况设计去重、重试和对账机制。\n3. 能结合日志、监控和业务数据定位线上问题,并与上下游团队协作解决。有计量计费、账单或云平台开发经验者优先。"
     },
     {
       "id": "97297d7efc1a5de40n1y3Ny_ElVT",
@@ -9633,8 +9633,8 @@
       "hasFullJd": true,
       "date": "2026-12-30",
       "url": "https://www.zhipin.com/job_detail/fb52e0b2d2d1a1780n153dq7EVBW.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "岗\n位职责:\n主要负责数据入\n湖、数据标准、数据字典、\n元数据、数据质量、主数据、资产目录及数据服务建设。\n要求:\n1、本科及以上学历。具有5年以上数据工程相关工作经验,其中2年以上数据治理实施经验;\n2、精通SQL,熟练使用Python开展数据清洗、质量校验及自动化处理,熟悉达梦、金仓、Oracle、MySQL、PostgreSQL等主流数据库,掌握ETL/ELT开发、数仓分层建模、数据集成及任务调度技术;\n3、熟悉Hadoop、Spark等大数据组件\n4、具备元数据采集、数据血缘分析、数据标准落地、质量规则配置、主数据管理及资产目录建设的实际项目经验,能够独立完成源系统分析、数据口径梳理、数据问题定位及治理方案编制。\n5、具有数据治理平台或数据资产管理平台建设经验,以及石油工程、工业制造行业数据治理经验者优先。"
+      "requirementsKind": "jd_requirements",
+      "requirements": "1、本科及以上学历。具有5年以上数据工程相关工作经验,其中2年以上数据治理实施经验;\n2、精通SQL,熟练使用Python开展数据清洗、质量校验及自动化处理,熟悉达梦、金仓、Oracle、MySQL、PostgreSQL等主流数据库,掌握ETL/ELT开发、数仓分层建模、数据集成及任务调度技术;\n3、熟悉Hadoop、Spark等大数据组件\n4、具备元数据采集、数据血缘分析、数据标准落地、质量规则配置、主数据管理及资产目录建设的实际项目经验,能够独立完成源系统分析、数据口径梳理、数据问题定位及治理方案编制。\n5、具有数据治理平台或数据资产管理平台建设经验,以及石油工程、工业制造行业数据治理经验者优先。"
     },
     {
       "id": "d9dcec2a77a2be540n192N2_GFZU",
@@ -9922,7 +9922,7 @@
       "date": "2026-12-27",
       "url": "https://www.zhipin.com/job_detail/42a2173db7e883b60n143tW-FVdU.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "•   教育背景:本科及以上学历,计算机科学、信息管理、工业工程、统计学或相关专业。\n•   核心经验:\n    ◦   5年以上数据治理、数据架构或大型数据平台(数据仓库/数据湖)建设项目经验。\n    ◦   拥有离散制造业(家居、汽车、电子等)或工业互联网领域数据治理项目成功落地经验者优先。\n    ◦   熟悉DAMA等数据管理框架,具备主数据管理(MDM)或元数据管理项目的实战经验。\n•   技术能力:\n    ◦   数据库与数仓:精通SQL,深刻理解MPP数据库原理。具备Apache Doris的实战经验者极具优势,包括但不限于:架构设计、多种数据导入方式、利用Flink构建实时数仓链路、性能调优及日常运维,了解并尝试运用其内置AI能力进行数据分析。\n    ◦   数据建模:熟练掌握维度建模、Data Vault等方法论,能熟练使用至少一种数据建模工具。\n    ◦   通用技能:熟悉大数据相关组件(如Hadoop, Spark, Flink)、数据集成工具及Linux操作。\n\n•   综合素质:\n    ◦   卓越的推动与协调能力:数据治理是“三分技术、七分管理”,必须具备强大的跨部门沟通、协调和变革推动能力,能够在阻力中达成共识。\n    ◦   敏锐的业务洞察力:能快速理解制造、供应链、零售等复杂业务流程,并准确识别其中的数据痛点与价值点。\n    ◦   结构化思维与抗压力:逻辑清晰,工作严谨,能在多任务并行和复杂环境下保持输出质量。\n\n岗位福利:\n•   全面薪酬:提供具有市场竞争力的薪资,年度绩效奖金,以及完整的五险一金。\n•   健康关怀:年度健康体检\n•   成长赋能:\n    ◦   参与公司级战略数据基座建设,成就个人职业里程碑。\n•   工作环境:开放、技术驱动的团队氛围,鼓励创新与专业深耕。"
+      "requirements": "•   教育背景:本科及以上学历,计算机科学、信息管理、工业工程、统计学或相关专业。\n•   核心经验:\n    ◦   5年以上数据治理、数据架构或大型数据平台(数据仓库/数据湖)建设项目经验。\n    ◦   拥有离散制造业(家居、汽车、电子等)或工业互联网领域数据治理项目成功落地经验者优先。\n    ◦   熟悉DAMA等数据管理框架,具备主数据管理(MDM)或元数据管理项目的实战经验。\n•   技术能力:\n    ◦   数据库与数仓:精通SQL,深刻理解MPP数据库原理。具备Apache Doris的实战经验者极具优势,包括但不限于:架构设计、多种数据导入方式、利用Flink构建实时数仓链路、性能调优及日常运维,了解并尝试运用其内置AI能力进行数据分析。\n    ◦   数据建模:熟练掌握维度建模、Data Vault等方法论,能熟练使用至少一种数据建模工具。\n    ◦   通用技能:熟悉大数据相关组件(如Hadoop, Spark, Flink)、数据集成工具及Linux操作。\n\n•   综合素质:\n    ◦   卓越的推动与协调能力:数据治理是“三分技术、七分管理”,必须具备强大的跨部门沟通、协调和变革推动能力,能够在阻力中达成共识。\n    ◦   敏锐的业务洞察力:能快速理解制造、供应链、零售等复杂业务流程,并准确识别其中的数据痛点与价值点。\n    ◦   结构化思维与抗压力:逻辑清晰,工作严谨,能在多任务并行和复杂环境下保持输出质量。"
     },
     {
       "id": "b621b1e0982a19af0n1-3tm5EFdT",
@@ -9986,7 +9986,7 @@
       "date": "2026-12-27",
       "url": "https://www.zhipin.com/job_detail/a7ee6d1986e4cb260nN_3tS-GVZU.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "基本条件\n1. 本科及以上学历,计算机、数学、统计学、数据科学或相关专业优先\n2. 1年及以上数据开发、数据处理、数据分析或数据治理相关工作经验,做事符合规范、不图捷径,优秀应届生亦可考虑\n3. 理解数据治理的基本理论和实践(数据质量、数据标准、元数据、数据血缘),有实际项目经验者优先\n技术能力\n1. 精通SQL,熟练使用ODPS/MaxCompute、Hive等大数据平台,能独立完成数据抽取与清洗转换\n2. 熟练使用至少一种主流BI工具(Tableau / Power BI / QuickBI / Looker),能独立完成看板建设\n3. 熟悉Python(Pandas、Matplotlib)或R进行数据分析者优先\n4. 了解数据仓库基本概念,理解维度建模、事实表/维度表的设计方法\n业务与软技能\n1. 具备优秀的逻辑思维能力和数据敏感度,能够独立完成复杂数据分析任务,能自己发现并解决常见数据问题\n2. 具备良好的横向沟通能力,理解一线痛点,快速响应数据需求,能够将技术语言转化为业务可理解的信息\n3. 具备跨部门协作能力,能与业务方、平台团队、内控团队有效协同\n4. 工作细致认真,对数据质量有责任心,具备文档编写能力\n加分项(Nice to Have)\n1. 有云计算、IDC、基础设施运维相关行业工作经验,熟悉项目交付流程、云产品调度/部署/架构经验者优先\n2. 有数据治理相关认证或培训经历,有在大型企业中参与过数据治理项目的经验\n3. Agent搭建、Website搭建经验\n4. 了解数据分级分类、数据安全合规相关知识\n5. 有阿里云DataWorks、MaxCompute等产品使用经验"
+      "requirements": "1. 本科及以上学历,计算机、数学、统计学、数据科学或相关专业优先\n2. 1年及以上数据开发、数据处理、数据分析或数据治理相关工作经验,做事符合规范、不图捷径,优秀应届生亦可考虑\n3. 理解数据治理的基本理论和实践(数据质量、数据标准、元数据、数据血缘),有实际项目经验者优先\n技术能力\n1. 精通SQL,熟练使用ODPS/MaxCompute、Hive等大数据平台,能独立完成数据抽取与清洗转换\n2. 熟练使用至少一种主流BI工具(Tableau / Power BI / QuickBI / Looker),能独立完成看板建设\n3. 熟悉Python(Pandas、Matplotlib)或R进行数据分析者优先\n4. 了解数据仓库基本概念,理解维度建模、事实表/维度表的设计方法\n业务与软技能\n1. 具备优秀的逻辑思维能力和数据敏感度,能够独立完成复杂数据分析任务,能自己发现并解决常见数据问题\n2. 具备良好的横向沟通能力,理解一线痛点,快速响应数据需求,能够将技术语言转化为业务可理解的信息\n3. 具备跨部门协作能力,能与业务方、平台团队、内控团队有效协同\n4. 工作细致认真,对数据质量有责任心,具备文档编写能力\n加分项(Nice to Have)\n1. 有云计算、IDC、基础设施运维相关行业工作经验,熟悉项目交付流程、云产品调度/部署/架构经验者优先\n2. 有数据治理相关认证或培训经历,有在大型企业中参与过数据治理项目的经验\n3. Agent搭建、Website搭建经验\n4. 了解数据分级分类、数据安全合规相关知识\n5. 有阿里云DataWorks、MaxCompute等产品使用经验"
     },
     {
       "id": "9b3df5de11164c460nF93969F1ZY",
@@ -10049,8 +10049,8 @@
       "hasFullJd": true,
       "date": "2026-12-27",
       "url": "https://www.zhipin.com/job_detail/03563ae36e7d31890n1509y8ElJR.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "Java\n分布式经验\n微服务经验\nMySQL\nSpring\n岗位职责\n1. 负责数字\n钥匙云平台的架构设计、开发与交付,连接手机OEM厂\n商(Apple、华为、MOV等)、车企TSP、KMS/PKI、TSM与车端设备。\n2. 参与并主导ICCOA、ICCE、CCC等主流数字钥匙协议的云端接口设计与实现,覆盖钥匙开通、分享、管理、解绑全生命周期。\n3. 负责车端与云端核心交互链路的设计开发,包括钥匙交易日志釆集与存储、车端指令补偿机制、OTA升级等。\n4. 参与PKI/KMS产品化建设,负责证书链模板抽象、密钥资产管理及生命周期管理。\n5、负责车联网人车关系业务开发与迭代,实现车辆、终端、SIM卡的绑定、解绑、过户、权限关联等核心业务流程。\n6、负责车联网SIM卡/eSIM卡全生命周期管理,涵盖开卡、激活、停机复机、销户、流量管控、卡资源调度、运营商平台对接等业务。\n7、负责车联网TSP平台、运营商系统等多系统集成对接,完成跨系统接口开发、适配改造与数据同步,保障业务闭环。\n8. 参与系统性能优化,包括高并发场景下的锁粒度优化、索引调优、异步解耦、接口性能调优等,保障千万级车辆接入的系统稳定性。\n9. 编写技术文档,配合测试人员完成模块测试,保障项目按质按期交付。任职要求\n1. 熟练掌握Java Core、集合、事务、常用设计模式,熟悉JVM及常见问题排查。\n2. 熟练掌握Spring全家桶(Spring Boot、Spring Cloud Alibaba等),具备微服务架构设计与落地经验。\n3. 熟练使用MySQL,掌握事务、索引、SQL调优。\n4. 熟练使用Redis,掌握数据结构、持久化、主从架构,具备分布式锁实践经验。\n5. 熟练使用RocketMQ、Kafka消息队列,具备异步解耦、削峰填槽、日志采集等实战经验。\n6. 熟悉ElasticSearch,具备数据检索与查询优化经验。\n7. 熟练使用Linux常用操作,掌握Docker、K8s基础使用及DevOps实践。\n8. 熟悉敏捷开发流程,熟练使用Git、CI/CD等工具。\n加分项\n1. 熟悉ICCOA、ICCE、CCC等数字钥匙协议标准,有相关项目交付经验。\n2. 熟悉PKI公钥基础设施与X.509证书规范,了解KMS密钥管理体系。\n3. 有蓝牙、NFC、UWB数字钥匙项目经验,熟悉MQTT协议。\n4. 有车联网或车企TSP对接经验,了解车端通信机制。\n5. 熟悉AI编程工具(Cursor、Codex),有AI辅助开发实践经验。\n6. 有高并发压测及性能优化经验,能独立完成复杂问题定位与优化。\n个人能力要求\n- 具备较强的线上问题定位与性能优化能力。\n- 具备良好的代码规范习惯和工程化思维。\n- 能够高效参与迭代计划、代码评审与版本发布。\n- 具备跨团队协作与沟通能力,能与车企、设备厂商等多方对接。\n- 有责任心,关注流程细节,具备持续优化和改进意识。"
+      "requirementsKind": "jd_requirements",
+      "requirements": "1. 熟练掌握Java Core、集合、事务、常用设计模式,熟悉JVM及常见问题排查。\n2. 熟练掌握Spring全家桶(Spring Boot、Spring Cloud Alibaba等),具备微服务架构设计与落地经验。\n3. 熟练使用MySQL,掌握事务、索引、SQL调优。\n4. 熟练使用Redis,掌握数据结构、持久化、主从架构,具备分布式锁实践经验。\n5. 熟练使用RocketMQ、Kafka消息队列,具备异步解耦、削峰填槽、日志采集等实战经验。\n6. 熟悉ElasticSearch,具备数据检索与查询优化经验。\n7. 熟练使用Linux常用操作,掌握Docker、K8s基础使用及DevOps实践。\n8. 熟悉敏捷开发流程,熟练使用Git、CI/CD等工具。\n加分项\n1. 熟悉ICCOA、ICCE、CCC等数字钥匙协议标准,有相关项目交付经验。\n2. 熟悉PKI公钥基础设施与X.509证书规范,了解KMS密钥管理体系。\n3. 有蓝牙、NFC、UWB数字钥匙项目经验,熟悉MQTT协议。\n4. 有车联网或车企TSP对接经验,了解车端通信机制。\n5. 熟悉AI编程工具(Cursor、Codex),有AI辅助开发实践经验。\n6. 有高并发压测及性能优化经验,能独立完成复杂问题定位与优化。\n个人能力要求\n- 具备较强的线上问题定位与性能优化能力。\n- 具备良好的代码规范习惯和工程化思维。\n- 能够高效参与迭代计划、代码评审与版本发布。\n- 具备跨团队协作与沟通能力,能与车企、设备厂商等多方对接。\n- 有责任心,关注流程细节,具备持续优化和改进意识。"
     },
     {
       "id": "51412ff8d8a8180e0nx839W4ElVV",
@@ -10113,8 +10113,8 @@
       "hasFullJd": true,
       "date": "2026-12-26",
       "url": "https://www.zhipin.com/job_detail/28449da95972909d0nBy2N2_EVVU.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "Java\nHive\n要求数据开发经验\n非外包类\n其他\nSpark\n数据平台开发经验\n数据仓库开发经验\nFlink\nHBase\n- 负责数据治理相关的标准体系搭建,标准规范、流程制\n度的编制。\n- 参与数据资\n产、数\n据标准、数据模型、主数据、元数据、数据质量等数据治理实施服务\n- 参与行业数据标准的研讨、编制与修订工作(优先有参编经验者),跟踪行业数据治理前沿动态、政策要求,将行业最佳实践融入公司数据标准与治理体系。\n- 完成上级交办的其他与数据标准、数据治理相关的工作任务。\n应聘资格要求:\n- 本科及以上学历,计算机、统计学、数据管理、信息管理等相关专业,3年及以上数据标准、数据治理相关工作经验。\n- 精通数据标准体系搭建方法,具备独立编写数据标准、数据治理规范、操作手册等文档的能力,有成熟的规范编写案例。\n- 熟悉数据治理全流程,精通DCMM,了解DCMM各等级评估要求及落地方法,能结合DCMM标准优化公司数据治理体系,具备较强的问题分析和解决能力。\n- 优先考虑有行业数据标准参编经历(如国家、行业协会、地方发布的数据相关标准编制经验),能独立参与标准研讨、内容撰写者。"
+      "requirementsKind": "jd_requirements",
+      "requirements": "本科及以上学历,计算机、统计学、数据管理、信息管理等相关专业,3年及以上数据标准、数据治理相关工作经验。\n- 精通数据标准体系搭建方法,具备独立编写数据标准、数据治理规范、操作手册等文档的能力,有成熟的规范编写案例。\n- 熟悉数据治理全流程,精通DCMM,了解DCMM各等级评估要求及落地方法,能结合DCMM标准优化公司数据治理体系,具备较强的问题分析和解决能力。\n- 优先考虑有行业数据标准参编经历(如国家、行业协会、地方发布的数据相关标准编制经验),能独立参与标准研讨、内容撰写者。"
     },
     {
       "id": "4fef36d5691efc5d0n1_2dW6E1RX",
@@ -10178,7 +10178,7 @@
       "date": "2026-12-25",
       "url": "https://www.zhipin.com/job_detail/f1bcaf38c75710800n173tq5E1JZ.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "/ 任职要求\nStrong experience in AI strategy, AI governance, digital transformation, technology consulting, or enterprise AI adoption. 具备AI战略、AI治理、数字化转型、技术咨询或企业级AI应用推广方面的相关经验。\nGood understanding of enterprise AI technologies and concepts, including LLMs, AI Agents, RAG, AI Workflows, and Knowledge Solutions. 对企业AI相关技术和概念有良好理解,包括大语言模型(LLM)、AI智能体(AI Agent)、RAG、AI工作流及知识解决方案等。\nExperience in assessing AI use cases from business value, feasibility, risk, compliance, and cost perspectives. 具备从业务价值、可行性、风险、合规及成本等维度评估AI应用场景的经验。\nExperience in developing AI governance frameworks, operating models, policies, or standards. 具备AI治理框架、运营模式、相关政策或标准制定经验。\nGood understanding of AI productivity measurement, ROI assessment, and cost management. 对AI生产力衡量、ROI评估及成本管理有良好理解。\nStrong analytical, stakeholder management, and cross-functional communication skills. 具备较强的分析能力、利益相关方管理能力及跨职能沟通协作能力。\nAbility to translate business requirements into practical AI initiatives and implementation plans. 能够将业务需求转化为切实可行的AI项目及实施方案。\nFamiliarity with enterprise security, data privacy, risk, and compliance requirements. 熟悉企业信息安全、数据隐私、风险及合规相关要求。\nGood written and spoken English. 具备良好的英语书面及口头沟通能力。\n\nPreferred Qualifications / 优先条件\nExperience supporting enterprise-scale AI transformation or GenAI programs is preferred. 具有企业级AI转型或生成式AI(GenAI)项目经验者优先。\nExperience working with R&D or technology organizations is preferred. 具有研发或技术型组织工作经验者优先。\nConsulting experience in AI strategy, governance, or digital transformation is preferred. 具有AI战略、治理或数字化转型相关咨询经验者优先。\nExperience with AI adoption and organizational change management is a plus. 具有AI应用推广及组织变革管理经验者优先。"
+      "requirements": "Strong experience in AI strategy, AI governance, digital transformation, technology consulting, or enterprise AI adoption. 具备AI战略、AI治理、数字化转型、技术咨询或企业级AI应用推广方面的相关经验。\nGood understanding of enterprise AI technologies and concepts, including LLMs, AI Agents, RAG, AI Workflows, and Knowledge Solutions. 对企业AI相关技术和概念有良好理解,包括大语言模型(LLM)、AI智能体(AI Agent)、RAG、AI工作流及知识解决方案等。\nExperience in assessing AI use cases from business value, feasibility, risk, compliance, and cost perspectives. 具备从业务价值、可行性、风险、合规及成本等维度评估AI应用场景的经验。\nExperience in developing AI governance frameworks, operating models, policies, or standards. 具备AI治理框架、运营模式、相关政策或标准制定经验。\nGood understanding of AI productivity measurement, ROI assessment, and cost management. 对AI生产力衡量、ROI评估及成本管理有良好理解。\nStrong analytical, stakeholder management, and cross-functional communication skills. 具备较强的分析能力、利益相关方管理能力及跨职能沟通协作能力。\nAbility to translate business requirements into practical AI initiatives and implementation plans. 能够将业务需求转化为切实可行的AI项目及实施方案。\nFamiliarity with enterprise security, data privacy, risk, and compliance requirements. 熟悉企业信息安全、数据隐私、风险及合规相关要求。\nGood written and spoken English. 具备良好的英语书面及口头沟通能力。\n\nPreferred Qualifications / 优先条件\nExperience supporting enterprise-scale AI transformation or GenAI programs is preferred. 具有企业级AI转型或生成式AI(GenAI)项目经验者优先。\nExperience working with R&D or technology organizations is preferred. 具有研发或技术型组织工作经验者优先。\nConsulting experience in AI strategy, governance, or digital transformation is preferred. 具有AI战略、治理或数字化转型相关咨询经验者优先。\nExperience with AI adoption and organizational change management is a plus. 具有AI应用推广及组织变革管理经验者优先。"
     },
     {
       "id": "7f2d3c384b71e06803x_2tq1GVZS",
@@ -10290,7 +10290,7 @@
       "date": "2026-12-25",
       "url": "https://www.zhipin.com/job_detail/916a21e1c9fe1cd40nJz3d-6F1VS.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "1、行业经验:具备能源、化工、港口或大型制造业背景,熟悉该类企业生产、物流、计量、供应链等核心业务场景,能快速理解业务逻辑并转化为数据治理需求。\n2、专业能力:精通数据治理咨询方法论,熟悉DAMA、DCMM等体系框架;熟练掌握数据标准、数据目录、主数据管理、数据质量等核心领域的设计方法与实践。\n3、咨询与沟通技能:具备出色的业务访谈与需求挖掘能力,能与高层管理者及业务人员高效沟通,将复杂的业务语言转化为结构化、可执行的数据治理需求。\n4、团队管理经验:具备团队管理或项目管理经验,拥有强烈的责任心与统筹能力,能够合理分配任务、培养指导新人,带领团队高效完成咨询项目交付。\n5、证书要求:持有数据治理相关认证证书者优先,如DAMA(CDGA/CDGP)、数据管理专业人士认证(CDMP)或国内DCMM评估师等。"
+      "requirements": "1、行业经验:具备能源、化工、港口或大型制造业背景,熟悉该类企业生产、物流、计量、供应链等核心业务场景,能快速理解业务逻辑并转化为数据治理需求。\n2、专业能力:精通数据治理咨询方法论,熟悉DAMA、DCMM等体系框架;熟练掌握数据标准、数据目录、主数据管理、数据质量等核心领域的设计方法与实践。\n3、咨询与沟通技能:具备出色的业务访谈与需求挖掘能力,能与高层管理者及业务人员高效沟通,将复杂的业务语言转化为结构化、可执行的数据治理需求。\n4、团队管理经验:具备团队管理或项目管理经验,拥有强烈的责任心与统筹能力,能够合理分配任务、培养指导新人,带领团队高效完成咨询项目交付。\n5、证书要求:持有数据治理相关认证证书者优先,如DAMA(CDGA/CDGP)、数据管理专业人士认证(CDMP)或国内DCMM评估师等。\n6、工作地点:本项目为驻场咨询服务,需外派山东青岛,项目周期较长,不能接受外派者请勿投递。"
     },
     {
       "id": "bd18cf2984c002850nJ92di8FlJV",
@@ -10306,7 +10306,7 @@
       "date": "2026-12-25",
       "url": "https://www.zhipin.com/job_detail/bd18cf2984c002850nJ92di8FlJV.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "(硬技能)\n1.3 年以上 Java 后端开发经验,Java 基础扎实:面向对象、异常处理、集合框架、Stream 流处理、并发基础。\n2.熟练掌握 Spring Boot(日常开发基座),理解自动配置、依赖注入、生命周期、配置管理;了解 Spring MVC。\n3.熟悉关系型数据库(MySQL / PostgreSQL 任一),能编写与阅读较复杂的 SQL;熟悉 Redis 缓存基本使用与典型场景。\n4.熟悉消息队列 Kafka 的核心概念与生产/消费流程。\n5.熟悉 Linux 常用命令;熟练使用 Git,理解分支管理、合并与冲突解决。\n6.熟练编写单元测试与集成测试(JUnit + Mockito),具备质量与可测试性意识。\n7.具备良好的编码习惯、文档意识与团队协作能力,能独立推进中小型需求8.从设计到上线。\n\n加分项(优先考虑)\n1.有平台型 / SDK 型二次开发经验者:如 Dynamics CRM、Salesforce、ServiceNow、用友 / 金蝶 ERP 二开、钉钉 / 企业微信 / 飞书开放平台应用开发等(最核心加分项,迁移成本最低)。\n2.有第三方系统集成经验:对接过即时通讯开放平台、BPM/工作流引擎、SAP(RFC/WebService)、iPaas 等,熟悉签名鉴权(RSA 验签、AccessToken、Token 刷新机制)。\n3.了解 Spring Cloud Alibaba(尤其 Nacos 配置中心 / 注册中心)。\n4.了解 XXL-Job 等分布式定时任务调度。\n5.熟悉 Vue 2,能进行简单的前后端联调与二开页面修改(非全栈要求)。\n6.有 JUnit 5 集成测试、JaCoCo 覆盖率实践经验。"
+      "requirements": "1.3 年以上 Java 后端开发经验,Java 基础扎实:面向对象、异常处理、集合框架、Stream 流处理、并发基础。\n2.熟练掌握 Spring Boot(日常开发基座),理解自动配置、依赖注入、生命周期、配置管理;了解 Spring MVC。\n3.熟悉关系型数据库(MySQL / PostgreSQL 任一),能编写与阅读较复杂的 SQL;熟悉 Redis 缓存基本使用与典型场景。\n4.熟悉消息队列 Kafka 的核心概念与生产/消费流程。\n5.熟悉 Linux 常用命令;熟练使用 Git,理解分支管理、合并与冲突解决。\n6.熟练编写单元测试与集成测试(JUnit + Mockito),具备质量与可测试性意识。\n7.具备良好的编码习惯、文档意识与团队协作能力,能独立推进中小型需求8.从设计到上线。\n\n加分项(优先考虑)\n1.有平台型 / SDK 型二次开发经验者:如 Dynamics CRM、Salesforce、ServiceNow、用友 / 金蝶 ERP 二开、钉钉 / 企业微信 / 飞书开放平台应用开发等(最核心加分项,迁移成本最低)。\n2.有第三方系统集成经验:对接过即时通讯开放平台、BPM/工作流引擎、SAP(RFC/WebService)、iPaas 等,熟悉签名鉴权(RSA 验签、AccessToken、Token 刷新机制)。\n3.了解 Spring Cloud Alibaba(尤其 Nacos 配置中心 / 注册中心)。\n4.了解 XXL-Job 等分布式定时任务调度。\n5.熟悉 Vue 2,能进行简单的前后端联调与二开页面修改(非全栈要求)。\n6.有 JUnit 5 集成测试、JaCoCo 覆盖率实践经验。"
     },
     {
       "id": "e07f9fa0567e19940n1929q1GVNW",
@@ -10337,8 +10337,8 @@
       "hasFullJd": true,
       "date": "2026-12-24",
       "url": "https://www.zhipin.com/job_detail/8e5f9d4e3d5fda9a0n153N-_EldV.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "主要负责数据入湖、数据标准、数据字典、元数据、数据\n质量、主数据、资产目录及数据服务建设。\n要求:\n1、本科及以上学历,全国排名前100名内。具有5年以上数据工程相关工作经验,其中2年以上数据治理实施经验;\n2、精通SQL,熟练使用Python开展数据清洗、质量校验及自动化处理,熟悉达梦、金仓、Oracle、MySQL、PostgreSQL等主流数据库,掌握ETL/ELT开发、数仓分层建模、数据集成及任务调度技术;\n3、熟悉Hadoop、Spark等大数据组件\n4、具备元数据采集、数据血缘分析、数据标准落地、质量规则配置、主数据管理及资产目录建设的实际项目经验,能够独立完成源系统分析、数据口径梳理、数据问题定位及治理方案编制。\n5、具有数据治理平台或数据资产管理平台建设经验,以及石油工程、工业制造行业数据治理经验者优先。"
+      "requirementsKind": "jd_requirements",
+      "requirements": "1、本科及以上学历,全国排名前100名内。具有5年以上数据工程相关工作经验,其中2年以上数据治理实施经验;\n2、精通SQL,熟练使用Python开展数据清洗、质量校验及自动化处理,熟悉达梦、金仓、Oracle、MySQL、PostgreSQL等主流数据库,掌握ETL/ELT开发、数仓分层建模、数据集成及任务调度技术;\n3、熟悉Hadoop、Spark等大数据组件\n4、具备元数据采集、数据血缘分析、数据标准落地、质量规则配置、主数据管理及资产目录建设的实际项目经验,能够独立完成源系统分析、数据口径梳理、数据问题定位及治理方案编制。\n5、具有数据治理平台或数据资产管理平台建设经验,以及石油工程、工业制造行业数据治理经验者优先。"
     },
     {
       "id": "6e5744396c5cf9890n1-39S5FlVZ",
@@ -10658,7 +10658,7 @@
       "date": "2026-12-22",
       "url": "https://www.zhipin.com/job_detail/bbd2a8be2b7f6ba90nJ42tS5E1BW.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "1. 计算机、软件工程、统计学、数学或相关专业,本科及以上学历。\n2. 具备扎实的 SQL 能力,能够独立完成复杂查询、数据核对、性能分析和指标开发。熟练使用窗口函数、CTE、执行计划分析。\n3. 熟练使用 Python,能够完成数据清洗、分析、自动化任务及接口开发。\n4. 熟悉 MySQL、PostgreSQL、Doris等至少一种数据存储或分析引擎。了解其索引原理与查询优化策略。\n5. 理解数据仓库、维度建模、指标体系、主数据管理和数据质量治理的基本方法。能根据业务场景选择星型/雪花模型。\n6. 具备基本的后端开发能力,熟悉 Java/Spring Boot、Python/FastAPI 等至少一种技术体系。能独立设计 RESTful API。\n7. 具备基本的前端开发能力,能够使用 Vue 或 React 完成业务页面和数据可视化。了解 ECharts/AntV 等可视化库的基本使用。\n8. 使用过主流大模型 API,理解 Prompt、RAG、Embedding、上下文管理及结构化输出。了解向量检索的基本原理与常见召回优化手段。\n9. 有良好的沟通和文档能力,能够把模糊业务问题转化为可验证的数据方案。能用清晰的数据故事线向非技术方汇报分析结论。\n\n加分项\n1. 有客户数据平台、CRM、销售分析、录音分析或房地产数字化经验。\n2. 有数据治理、指标平台、元数据、数据血缘或数据质量平台建设经验。\n3. 熟悉 Airflow、DataX、Flink、Spark、dbt 等数据开发工具。或具备其中任一工具的实战项目经验。\n4. 有自然语言问数、Text-to-SQL、RAG、Agent 或 AI 工作流项目经验。能描述技术选型、优化过程和效果数据。\n5. 熟悉 Superset、Metabase、FineBI、Power BI 等 BI 工具。\n\n四、【薪酬福利】\n基础保障: 五险一金 + 法定节假日 + 带薪年假 + 带薪病假\n薪资回报: 基础薪资 + 年度年终奖(根据公司业绩与个人表现发放)+ 核心员工股权激励机会\n日常福利: 不定期团建 + 节日礼品 + 生日福利 + 下午茶\n成长福利: 内部技能分享 + 晋升通道清晰(高级测试工程师→测试专家/测试架构师)\n特色福利: 年度体检 + 员工家属福利 + 办公环境舒适+ 技术设备补贴 + AI工具补贴"
+      "requirements": "1. 计算机、软件工程、统计学、数学或相关专业,本科及以上学历。\n2. 具备扎实的 SQL 能力,能够独立完成复杂查询、数据核对、性能分析和指标开发。熟练使用窗口函数、CTE、执行计划分析。\n3. 熟练使用 Python,能够完成数据清洗、分析、自动化任务及接口开发。\n4. 熟悉 MySQL、PostgreSQL、Doris等至少一种数据存储或分析引擎。了解其索引原理与查询优化策略。\n5. 理解数据仓库、维度建模、指标体系、主数据管理和数据质量治理的基本方法。能根据业务场景选择星型/雪花模型。\n6. 具备基本的后端开发能力,熟悉 Java/Spring Boot、Python/FastAPI 等至少一种技术体系。能独立设计 RESTful API。\n7. 具备基本的前端开发能力,能够使用 Vue 或 React 完成业务页面和数据可视化。了解 ECharts/AntV 等可视化库的基本使用。\n8. 使用过主流大模型 API,理解 Prompt、RAG、Embedding、上下文管理及结构化输出。了解向量检索的基本原理与常见召回优化手段。\n9. 有良好的沟通和文档能力,能够把模糊业务问题转化为可验证的数据方案。能用清晰的数据故事线向非技术方汇报分析结论。\n\n加分项\n1. 有客户数据平台、CRM、销售分析、录音分析或房地产数字化经验。\n2. 有数据治理、指标平台、元数据、数据血缘或数据质量平台建设经验。\n3. 熟悉 Airflow、DataX、Flink、Spark、dbt 等数据开发工具。或具备其中任一工具的实战项目经验。\n4. 有自然语言问数、Text-to-SQL、RAG、Agent 或 AI 工作流项目经验。能描述技术选型、优化过程和效果数据。\n5. 熟悉 Superset、Metabase、FineBI、Power BI 等 BI 工具。"
     },
     {
       "id": "60902e4ecfcbc0380nJz3Nu9ElNT",
@@ -10690,7 +10690,7 @@
       "date": "2026-12-22",
       "url": "https://www.zhipin.com/job_detail/4485b4b13700e1f80nN_2Nq-GVRU.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "1.统招本科及以上学历,计算机、数学、统计学或大数据相关专业优先;拥有企业级数据治理项目实战经验,主导或深度参与过至少2个数据治理/数据中台项目,具备数据架构、数据标准、主数据、元数据、数据质量或数据安全等专项领域经验。\n‌2.深刻理解DAMA、DCMM等主流数据治理方法论;CDGA、CDGP等认证者优先。\n‌3.熟悉SQL、Python等语言,掌握ETL流程、数据清洗工具及常用的大数据平台,有数据框架(如Spark、Hadoop)使用或数据开发经验更佳。\n4.责任心强、勤奋敬业,有团结合作精神,善于分享经验和知识,工作积极主动,良好的沟通表达能力,‌善于撰写专业文档。‌\n5.认同公司文化,服从管理,遵守公司规章制度。"
+      "requirements": "1.统招本科及以上学历,计算机、数学、统计学或大数据相关专业优先;拥有企业级数据治理项目实战经验,主导或深度参与过至少2个数据治理/数据中台项目,具备数据架构、数据标准、主数据、元数据、数据质量或数据安全等专项领域经验。\n2.深刻理解DAMA、DCMM等主流数据治理方法论;CDGA、CDGP等认证者优先。\n3.熟悉SQL、Python等语言,掌握ETL流程、数据清洗工具及常用的大数据平台,有数据框架(如Spark、Hadoop)使用或数据开发经验更佳。\n4.责任心强、勤奋敬业,有团结合作精神,善于分享经验和知识,工作积极主动,良好的沟通表达能力,善于撰写专业文档。\n5.认同公司文化,服从管理,遵守公司规章制度。"
     },
     {
       "id": "3602d7fbb3675c520n180tu0ElpS",
@@ -10722,7 +10722,7 @@
       "date": "2026-12-22",
       "url": "https://www.zhipin.com/job_detail/174526f2ce839b930nF90tm0EldY.html",
       "requirementsKind": "jd_requirements",
-      "requirements": "基本条件\n1.一本及以上学历,计算机、数据科学、信息管理、统计学或相关专业;\n2.3-5年数据开发或数据治理相关工作经验。\n\n专业技能\n1.熟悉数据治理全流程(数据标准、数据质量、数据安全、元数据管理等),对数据治理方法论有深入理解;\n2.熟练掌握 Python 编程语言,能够自主编写数据处理脚本;\n3.熟悉 MySQL、MongoDB、Elasticsearch、HBase 等至少一种以上数据库;\n4.熟悉 Hadoop生态,了解Spark等分布式计算框架者优先;\n5.熟悉基础数据清洗流程,有多语种环境下的数据清洗经验者优先;\n6.熟悉数据分析、数据挖掘、机器学习等常用算法原理、适用场景及开源工具。\n\n综合素质\n1.具备良好的沟通能力和责任心,严谨踏实、条理清晰;\n2.具备独立完成单项业务数据支撑任务的能力;\n3.有团队管理经验者优先;\n4.有产业大数据、智慧城市、金融科技等相关领域数据治理经验者优先。"
+      "requirements": "1.一本及以上学历,计算机、数据科学、信息管理、统计学或相关专业;\n2.3-5年数据开发或数据治理相关工作经验。\n\n专业技能\n1.熟悉数据治理全流程(数据标准、数据质量、数据安全、元数据管理等),对数据治理方法论有深入理解;\n2.熟练掌握 Python 编程语言,能够自主编写数据处理脚本;\n3.熟悉 MySQL、MongoDB、Elasticsearch、HBase 等至少一种以上数据库;\n4.熟悉 Hadoop生态,了解Spark等分布式计算框架者优先;\n5.熟悉基础数据清洗流程,有多语种环境下的数据清洗经验者优先;\n6.熟悉数据分析、数据挖掘、机器学习等常用算法原理、适用场景及开源工具。\n\n综合素质\n1.具备良好的沟通能力和责任心,严谨踏实、条理清晰;\n2.具备独立完成单项业务数据支撑任务的能力;\n3.有团队管理经验者优先;\n4.有产业大数据、智慧城市、金融科技等相关领域数据治理经验者优先。"
     },
     {
       "id": "aa557fe5481e5ec10n162dq8FVZQ",
@@ -10897,8 +10897,8 @@
       "hasFullJd": true,
       "date": "2026-12-21",
       "url": "https://www.zhipin.com/job_detail/34d85541d5012f340n192du1GVdS.html",
-      "requirementsKind": "jd_excerpt",
-      "requirements": "Java\n分布式经验\n微服务经验\nPostgreSQL\nSpringCloud\nMySQL\nKafka\nRedis\n架构设计经验\n1. 参与后端服务大规模高并发系统的设计优\n化和开发工作;\n2.\n负责重要项目的需求分析架构设计核心代码的编写\n;\n3. 持续\n的技术研究,以达到优化代\n码,提高系统性能和稳定性的目的;\n4. 严格遵守开发流程,编写满足企业级质量标准的代码;\n5. 主动与团队分享技术知识,提高团队整体技术能力;\n6. 能够与产品经理、前端开发和设计师沟通协作,共同完成产品迭代。\\t任职要求:\n1. 计算机相关专业专科以上学历,5年以上Java后端开发经验;\n2. 扎实的Java编程技术基础,熟悉设计模式数据结构和算法;\n3. 熟悉Java语言和spring cloud开发框架等服务器端开发技术和框架;\n4. 熟悉分布式及微服务架构,具有实战经验者优先;\n5.熟悉rocketmq,rabbitmq、kafka等各种中间件使用;\n6. 熟练掌握SQL语言,对Redis、MySQL、PgSql等数据库性能优化有丰富经验;\n7. 了解AI编程,能熟练使用Cursor、Codex、Trae、Claude Code等主流AI编程工具者优先;\n8. 学习能力强,善于适应和学习新的技术或工作模式,有餐饮行业工作经验优先;\n9.对于Agent开发有经验或有实际企业级AI场景落地者优先。"
+      "requirementsKind": "jd_requirements",
+      "requirements": "1. 计算机相关专业专科以上学历,5年以上Java后端开发经验;\n2. 扎实的Java编程技术基础,熟悉设计模式数据结构和算法;\n3. 熟悉Java语言和spring cloud开发框架等服务器端开发技术和框架;\n4. 熟悉分布式及微服务架构,具有实战经验者优先;\n5.熟悉rocketmq,rabbitmq、kafka等各种中间件使用;\n6. 熟练掌握SQL语言,对Redis、MySQL、PgSql等数据库性能优化有丰富经验;\n7. 了解AI编程,能熟练使用Cursor、Codex、Trae、Claude Code等主流AI编程工具者优先;\n8. 学习能力强,善于适应和学习新的技术或工作模式,有餐饮行业工作经验优先;\n9.对于Agent开发有经验或有实际企业级AI场景落地者优先。"
     }
   ]
 }
