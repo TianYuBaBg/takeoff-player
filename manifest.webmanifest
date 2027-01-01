@@ -1,25 +1,25 @@
 {
-  "name": "王天宇的通勤播放器",
-  "short_name": "王天宇播放器",
-  "description": "王天宇的个人通勤音频站：每日复习、技术与面试、技术快报、音乐、播客和读书。",
+  "name": "TAKEOFF · 技术视频推荐",
+  "short_name": "TAKEOFF",
+  "description": "多语言技术视频推荐与发现网站，附音乐库。",
   "start_url": "/takeoff-player/",
   "scope": "/takeoff-player/",
   "display": "standalone",
-  "background_color": "#0b1220",
-  "theme_color": "#0b1220",
+  "background_color": "#f2ede2",
+  "theme_color": "#f2ede2",
   "icons": [
     {
-      "src": "/takeoff-player/icons/icon-192.png",
+      "src": "/takeoff-player/icons/icon-192-v2.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/takeoff-player/icons/icon-512.png",
+      "src": "/takeoff-player/icons/icon-512-v2.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "/takeoff-player/icons/icon-512.png",
+      "src": "/takeoff-player/icons/icon-maskable-512-v2.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

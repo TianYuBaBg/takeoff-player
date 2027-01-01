@@ -5,131 +5,38 @@
     "name": "王天宇的通勤播放器",
     "brand": "TY"
   },
-  "defaultAlbumId": "daily",
+  "defaultAlbumId": "videos",
   "albums": [
-    {
-      "id": "daily",
-      "title": "每日复习",
-      "icon": "📖",
-      "accent": "#ffd075",
-      "description": "每天 21:00 自动更新",
-      "episodes": [
-        {
-          "id": "daily:2027-01-02",
-          "title": "2027-01-02 每日复习资料",
-          "src": "audio/daily/2027-01-02.mp3",
-          "duration": 1310,
-          "meta": "每日复习 · 2027-01-02"
-        },
-        {
-          "id": "daily:2027-01-01",
-          "title": "2027-01-01 每日复习资料",
-          "src": "audio/daily/2027-01-01.mp3",
-          "duration": 1200,
-          "meta": "每日复习 · 2027-01-01"
-        },
-        {
-          "id": "daily:2026-12-31",
-          "title": "2026-12-31 每日复习资料",
-          "src": "audio/daily/2026-12-31.mp3",
-          "duration": 1201,
-          "meta": "每日复习 · 2026-12-31"
-        },
-        {
-          "id": "daily:2026-12-30",
-          "title": "2026-12-30 每日复习资料",
-          "src": "audio/daily/2026-12-30.mp3",
-          "duration": 1203,
-          "meta": "每日复习 · 2026-12-30"
-        },
-        {
-          "id": "daily:2026-12-29",
-          "title": "2026-12-29 每日复习资料",
-          "src": "audio/daily/2026-12-29.mp3",
-          "duration": 1202,
-          "meta": "每日复习 · 2026-12-29"
-        },
-        {
-          "id": "daily:2026-12-28",
-          "title": "2026-12-28 每日复习资料",
-          "src": "audio/daily/2026-12-28.mp3",
-          "duration": 1201,
-          "meta": "每日复习 · 2026-12-28"
-        },
-        {
-          "id": "daily:2026-12-27",
-          "title": "2026-12-27 每日复习资料",
-          "src": "audio/daily/2026-12-27.mp3",
-          "duration": 1202,
-          "meta": "每日复习 · 2026-12-27"
-        },
-        {
-          "id": "daily:2026-12-26",
-          "title": "2026-12-26 每日复习资料",
-          "src": "audio/daily/2026-12-26.mp3",
-          "duration": 1239,
-          "meta": "每日复习 · 2026-12-26"
-        },
-        {
-          "id": "daily:2026-12-25",
-          "title": "2026-12-25 每日复习资料",
-          "src": "audio/daily/2026-12-25.mp3",
-          "duration": 1331,
-          "meta": "每日复习 · 2026-12-25"
-        },
-        {
-          "id": "daily:2026-12-24",
-          "title": "2026-12-24 每日复习资料",
-          "src": "audio/daily/2026-12-24.mp3",
-          "duration": 1207,
-          "meta": "每日复习 · 2026-12-24"
-        },
-        {
-          "id": "daily:2026-12-23",
-          "title": "2026-12-23 每日复习资料",
-          "src": "audio/daily/2026-12-23.mp3",
-          "duration": 1222,
-          "meta": "每日复习 · 2026-12-23"
-        },
-        {
-          "id": "daily:2026-12-22",
-          "title": "2026-12-22 每日复习资料",
-          "src": "audio/daily/2026-12-22.mp3",
-          "duration": 1308,
-          "meta": "每日复习 · 2026-12-22"
-        },
-        {
-          "id": "daily:2026-12-21",
-          "title": "2026-12-21 每日复习资料",
-          "src": "audio/daily/2026-12-21.mp3",
-          "duration": 811,
-          "meta": "每日复习 · 2026-12-21"
-        }
-      ]
-    },
     {
       "id": "videos",
       "title": "技术视频",
       "icon": "🎬",
-      "accent": "#7de7ea",
-      "description": "多语言技术视频推荐（2027-01-02 起）· 点击条目打开 YouTube、IBM、Bilibili 等外部页面；本站不托管视频",
+      "accent": "#df4a2d",
+      "description": "多语言技术视频 · 外部观看入口，点击片名去原站；本站不下载、不托管视频",
       "episodes": [
         {
           "id": "video:d154e1b83f58",
-          "title": "【English】Data Governance Explained in 5 Minutes",
+          "title": "Data Governance Explained in 5 Minutes",
           "artist": "IBM Technology",
           "src": null,
           "duration": 0,
-          "meta": "2027-01-02 · English · 数据治理 · 约5分钟",
+          "meta": "2027-01-02 · English · 数据治理入门 · 约5分钟",
           "linkOnly": true,
           "external": true,
           "externalUrl": "https://www.ibm.com/think/videos/data-governance-explained-in-5-minutes",
           "source": "IBM Technology",
-          "language": "English"
+          "language": "English",
+          "date": "2027-01-02",
+          "topic": "数据治理入门",
+          "category": "数据治理",
+          "level": "入门/中级",
+          "durationLabel": "约5分钟",
+          "platform": "IBM Think",
+          "reason": "5分钟理清数据治理的发现、分类、策略、元数据四个动作。"
         },
         {
           "id": "video:14570f408ca1",
-          "title": "【English】Spring Tips: Making the Joyful Jump to Java 21",
+          "title": "Spring Tips: Making the Joyful Jump to Java 21",
           "artist": "SpringDeveloper",
           "src": null,
           "duration": 0,
@@ -138,11 +45,18 @@
           "external": true,
           "externalUrl": "https://www.youtube.com/watch?v=8VJ_dSdV3pY",
           "source": "SpringDeveloper",
-          "language": "English"
+          "language": "English",
+          "date": "2027-01-02",
+          "topic": "Java 21 / 虚拟线程 / Spring",
+          "category": "Java / Spring",
+          "level": "中级到高级",
+          "durationLabel": "以页面为准",
+          "platform": "YouTube",
+          "reason": "Java 21 虚拟线程和 Spring Boot 集成，对应后端并发面试。"
         },
         {
           "id": "video:179a659ab85d",
-          "title": "【日本語】まもなくリリース! Spring Boot 4（JJUG CCC 2025 Fall）",
+          "title": "まもなくリリース! Spring Boot 4（JJUG CCC 2025 Fall）",
           "artist": "Toshiaki Maki",
           "src": null,
           "duration": 0,
@@ -151,11 +65,18 @@
           "external": true,
           "externalUrl": "https://www.youtube.com/watch?v=UKJ0vw1D2t4",
           "source": "Toshiaki Maki",
-          "language": "日本語"
+          "language": "日本語",
+          "date": "2027-01-02",
+          "topic": "Spring Boot 4",
+          "category": "Java / Spring",
+          "level": "中级到高级",
+          "durationLabel": "以页面为准",
+          "platform": "YouTube",
+          "reason": "日本 Java 用户组的 Spring Boot 4 分享，也顺便接触日语技术表达。"
         },
         {
           "id": "video:5a2a9a4e7566",
-          "title": "【Español】Bloques anonimos | Curso PL/SQL #1",
+          "title": "Bloques anonimos | Curso PL/SQL #1",
           "artist": "DiscoDurodeRoer",
           "src": null,
           "duration": 0,
@@ -164,11 +85,18 @@
           "external": true,
           "externalUrl": "https://www.youtube.com/watch?v=5SKqXKk8DN4",
           "source": "DiscoDurodeRoer",
-          "language": "Español"
+          "language": "Español",
+          "date": "2027-01-02",
+          "topic": "Oracle PL/SQL",
+          "category": "数据库",
+          "level": "入门",
+          "durationLabel": "以页面为准",
+          "platform": "YouTube",
+          "reason": "Oracle PL/SQL 匿名块第 1 讲，对应 Oracle 数据库与存储过程方向。"
         },
         {
           "id": "video:b2f5da6e1371",
-          "title": "【中文】MySQL 性能调优完整版（索引到高级优化）",
+          "title": "MySQL 性能调优完整版（索引到高级优化）",
           "artist": "Bilibili",
           "src": null,
           "duration": 0,
@@ -177,764 +105,14 @@
           "external": true,
           "externalUrl": "https://www.bilibili.com/video/BV1FJoFYJE4Y/",
           "source": "Bilibili",
-          "language": "中文"
-        }
-      ]
-    },
-    {
-      "id": "tech",
-      "title": "技术与面试",
-      "icon": "🛠",
-      "accent": "#6ee8c0",
-      "description": "16 讲高频考点 + 项目 + HR",
-      "episodes": [
-        {
-          "id": "tech:collection",
-          "title": "16 讲合集（一次听完）",
-          "src": "audio/tech/%E5%90%88%E9%9B%86-16%E8%AE%B2.mp3",
-          "duration": 855,
-          "meta": "技术与面试 · 约 14.3 分钟"
-        },
-        {
-          "id": "tech:01",
-          "title": "线程池：7 个参数 + 为什么不用 Executors",
-          "src": "audio/tech/01-%E7%BA%BF%E7%A8%8B%E6%B1%A0.mp3",
-          "duration": 64,
-          "meta": "技术与面试 · 01"
-        },
-        {
-          "id": "tech:02",
-          "title": "并发与锁：volatile / synchronized / CAS / AQS",
-          "src": "audio/tech/02-%E5%B9%B6%E5%8F%91%E4%B8%8E%E9%94%81.mp3",
-          "duration": 56,
-          "meta": "技术与面试 · 02"
-        },
-        {
-          "id": "tech:03",
-          "title": "JVM：内存区域 + CPU 100% / OOM 怎么查",
-          "src": "audio/tech/03-JVM.mp3",
-          "duration": 56,
-          "meta": "技术与面试 · 03"
-        },
-        {
-          "id": "tech:04",
-          "title": "Spring：IoC、AOP 和事务失效",
-          "src": "audio/tech/04-Spring.mp3",
-          "duration": 49,
-          "meta": "技术与面试 · 04"
-        },
-        {
-          "id": "tech:05",
-          "title": "MySQL 索引与慢 SQL 优化",
-          "src": "audio/tech/05-MySQL%E7%B4%A2%E5%BC%95%E4%B8%8E%E6%85%A2SQL%E4%BC%98%E5%8C%96.mp3",
-          "duration": 54,
-          "meta": "技术与面试 · 05"
-        },
-        {
-          "id": "tech:06",
-          "title": "MySQL 事务隔离与 MVCC",
-          "src": "audio/tech/06-MySQL%E4%BA%8B%E5%8A%A1%E9%9A%94%E7%A6%BB%E4%B8%8EMVCC.mp3",
-          "duration": 49,
-          "meta": "技术与面试 · 06"
-        },
-        {
-          "id": "tech:07",
-          "title": "Redis 缓存三问与分布式锁",
-          "src": "audio/tech/07-Redis%E7%BC%93%E5%AD%98%E4%B8%89%E9%97%AE%E4%B8%8E%E5%88%86%E5%B8%83%E5%BC%8F%E9%94%81.mp3",
-          "duration": 71,
-          "meta": "技术与面试 · 07"
-        },
-        {
-          "id": "tech:08",
-          "title": "Kafka / RabbitMQ 消息队列",
-          "src": "audio/tech/08-Kafka-RabbitMQ%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97.mp3",
-          "duration": 73,
-          "meta": "技术与面试 · 08"
-        },
-        {
-          "id": "tech:09",
-          "title": "分布式事务、Nacos 和 K8s",
-          "src": "audio/tech/09-%E5%88%86%E5%B8%83%E5%BC%8F%E4%BA%8B%E5%8A%A1%E3%80%81Nacos%E5%92%8CK8s.mp3",
-          "duration": 71,
-          "meta": "技术与面试 · 09"
-        },
-        {
-          "id": "tech:10",
-          "title": "AI 辅助开发、RAG 和 Agent",
-          "src": "audio/tech/10-AI%E8%BE%85%E5%8A%A9%E5%BC%80%E5%8F%91%E3%80%81RAG%E5%92%8CAgent.mp3",
-          "duration": 55,
-          "meta": "技术与面试 · 10"
-        },
-        {
-          "id": "tech:11",
-          "title": "项目讲述 1：新奥城燃数字化平台",
-          "src": "audio/tech/11-%E9%A1%B9%E7%9B%AE1.mp3",
-          "duration": 55,
-          "meta": "技术与面试 · 11"
-        },
-        {
-          "id": "tech:12",
-          "title": "项目讲述 2：订单综合管理系统",
-          "src": "audio/tech/12-%E9%A1%B9%E7%9B%AE2.mp3",
-          "duration": 34,
-          "meta": "技术与面试 · 12"
-        },
-        {
-          "id": "tech:13",
-          "title": "项目讲述 3：当前电力项目",
-          "src": "audio/tech/13-%E9%A1%B9%E7%9B%AE3.mp3",
-          "duration": 32,
-          "meta": "技术与面试 · 13"
-        },
-        {
-          "id": "tech:14",
-          "title": "HR 追问与红线",
-          "src": "audio/tech/14-HR.mp3",
-          "duration": 33,
-          "meta": "技术与面试 · 14"
-        },
-        {
-          "id": "tech:15",
-          "title": "30 秒自我介绍",
-          "src": "audio/tech/15-%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D.mp3",
-          "duration": 46,
-          "meta": "技术与面试 · 15"
-        },
-        {
-          "id": "tech:16",
-          "title": "非研发岗位：售前 / 项目经理 / 数据治理怎么讲",
-          "src": "audio/tech/16-%E9%9D%9E%E7%A0%94%E5%8F%91%E8%BF%81%E7%A7%BB.mp3",
-          "duration": 56,
-          "meta": "技术与面试 · 16"
-        }
-      ]
-    },
-    {
-      "id": "technews",
-      "title": "技术快报",
-      "icon": "📰",
-      "accent": "#7fc0ff",
-      "description": "美团技术团队 / InfoQ 最新技术文章中文音频摘要",
-      "episodes": [
-        {
-          "id": "technews:collection",
-          "title": "技术快报合集（6 条一次听完）",
-          "artist": "美团技术团队 / InfoQ 中文站",
-          "src": "audio/technews/%E5%90%88%E9%9B%86-%E6%8A%80%E6%9C%AF%E5%BF%AB%E6%8A%A56%E6%9D%A1.mp3",
-          "duration": 308,
-          "meta": "美团技术团队 + InfoQ 中文站 · 中文摘要",
-          "external": false,
-          "sourceUrl": null
-        },
-        {
-          "id": "technews:mt-ontology",
-          "title": "美团：让 Agent 看懂业务数据，本体在搜索运营中的探索与实践",
-          "artist": "美团技术团队",
-          "src": "audio/technews/01-mt-ontology.mp3",
-          "duration": 59,
-          "meta": "美团技术团队 · 2026-12-10 · 中文摘要",
-          "external": true,
-          "sourceUrl": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
-          "externalUrl": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html"
-        },
-        {
-          "id": "technews:mt-aide",
-          "title": "美团：从代码生成到可信交付，AIDE 数据研发 Agent 实践",
-          "artist": "美团技术团队",
-          "src": "audio/technews/02-mt-aide.mp3",
-          "duration": 57,
-          "meta": "美团技术团队 · 2026-12-03 · 中文摘要",
-          "external": true,
-          "sourceUrl": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
-          "externalUrl": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html"
-        },
-        {
-          "id": "technews:mt-rsr",
-          "title": "美团：从模仿到自我纠错，Keeta 客服模型的 RSI 实践",
-          "artist": "美团技术团队",
-          "src": "audio/technews/03-mt-rsr.mp3",
-          "duration": 44,
-          "meta": "美团技术团队 · 2026-11-26 · 中文摘要",
-          "external": true,
-          "sourceUrl": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
-          "externalUrl": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html"
-        },
-        {
-          "id": "technews:iq-aicon",
-          "title": "InfoQ：AICon 2026 北京站落幕，AI Agent 规模化落地与工程边界",
-          "artist": "InfoQ 中文站",
-          "src": "audio/technews/04-iq-aicon.mp3",
-          "duration": 47,
-          "meta": "InfoQ 中文站 · 2026-12-20 · 中文摘要",
-          "external": true,
-          "sourceUrl": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
-          "externalUrl": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ"
-        },
-        {
-          "id": "technews:iq-uber-ads",
-          "title": "InfoQ：Uber 通过模块化架构和隔离式集群重构广告市场",
-          "artist": "InfoQ 中文站",
-          "src": "audio/technews/05-iq-uber-ads.mp3",
-          "duration": 52,
-          "meta": "InfoQ 中文站 · 2026-12-20 · 中文摘要",
-          "external": true,
-          "sourceUrl": "https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW",
-          "externalUrl": "https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW"
-        },
-        {
-          "id": "technews:iq-e2e",
-          "title": "InfoQ：e2e 代理式测试框架 0.23，经 ACP 运行代理测试步骤",
-          "artist": "InfoQ 中文站",
-          "src": "audio/technews/06-iq-e2e.mp3",
-          "duration": 50,
-          "meta": "InfoQ 中文站 · 2026-12-20 · 中文摘要",
-          "external": true,
-          "sourceUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
-          "externalUrl": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r"
-        }
-      ]
-    },
-    {
-      "id": "ai",
-      "title": "AI 前沿",
-      "icon": "✨",
-      "accent": "#b5a0ff",
-      "description": "OpenAI 官方博客 / GitHub Blog 最新文章中文摘要",
-      "episodes": [
-        {
-          "id": "ai:collection",
-          "title": "AI 前沿合集（6 条一次听完）",
-          "artist": "OpenAI / GitHub Blog",
-          "src": "audio/ai/%E5%90%88%E9%9B%86-AI%E5%89%8D%E6%B2%BF6%E6%9D%A1.mp3",
-          "duration": 212,
-          "meta": "OpenAI 官方博客 + GitHub Blog · 中文摘要",
-          "external": false
-        },
-        {
-          "id": "ai:openai-oversight",
-          "title": "OpenAI：测量人类对 Agent 主导 AI 研究的监督",
-          "artist": "OpenAI News",
-          "src": "audio/ai/01-openai-oversight.mp3",
-          "duration": 38,
-          "meta": "OpenAI News · 2026-12-18 · 中文摘要",
-          "external": true,
-          "externalUrl": "https://openai.com/index/human-oversight-of-ai-research"
-        },
-        {
-          "id": "ai:openai-gptlive",
-          "title": "OpenAI：GPT-Live-1.2 带来全双工视频",
-          "artist": "OpenAI News",
-          "src": "audio/ai/02-openai-gptlive.mp3",
-          "duration": 33,
-          "meta": "OpenAI News · 2026-12-18 · 中文摘要",
-          "external": true,
-          "externalUrl": "https://openai.com/index/introducing-gpt-live-1-2"
-        },
-        {
-          "id": "ai:openai-qodo",
-          "title": "OpenAI：Qodo 用 AI 做代码审查，1.5 倍速度、少 50% token",
-          "artist": "OpenAI 客户案例",
-          "src": "audio/ai/03-openai-qodo.mp3",
-          "duration": 38,
-          "meta": "OpenAI 客户案例 · 2026-12-18 · 中文摘要",
-          "external": true,
-          "externalUrl": "https://openai.com/business/customer-stories/qodo"
-        },
-        {
-          "id": "ai:github-copilot-fusion",
-          "title": "GitHub：Copilot Fusion 怎么选模型？Copilot Day 问答",
-          "artist": "GitHub Blog",
-          "src": "audio/ai/04-github-copilot-fusion.mp3",
-          "duration": 36,
-          "meta": "GitHub Blog · 2026-12-17 · 中文摘要",
-          "external": true,
-          "externalUrl": "https://github.blog/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
-        },
-        {
-          "id": "ai:github-evals",
-          "title": "GitHub：怎么用 evals 让 Copilot 更有效",
-          "artist": "GitHub Blog",
-          "src": "audio/ai/05-github-evals.mp3",
-          "duration": 36,
-          "meta": "GitHub Blog · 2026-12-16 · 中文摘要",
-          "external": true,
-          "externalUrl": "https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
-        },
-        {
-          "id": "ai:github-copilot-energy",
-          "title": "GitHub：Copilot Fusion 如何节省编码代理的能耗",
-          "artist": "GitHub Blog",
-          "src": "audio/ai/06-github-copilot-energy.mp3",
-          "duration": 31,
-          "meta": "GitHub Blog · 2026-12-15 · 中文摘要",
-          "external": true,
-          "externalUrl": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
-        }
-      ]
-    },
-    {
-      "id": "free",
-      "title": "自由音乐",
-      "icon": "🎧",
-      "accent": "#c7a1ff",
-      "description": "Free Music Archive · CC BY/BY-SA · 完整曲目",
-      "episodes": [
-        {
-          "id": "free:180443",
-          "title": "Take it when it comes (Driving busy city streets daytime guitar) — Lorenzo's Music",
-          "artist": "Lorenzo's Music",
-          "src": "audio/free/fma-180443.mp3",
-          "duration": 130,
-          "meta": "Free Music Archive · CC BY-SA · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/Lorenzos_Music/Rom-Comm_Mixtape/13_Take_it_when_it_comes_Driving_busy_city_streets_daytime_guitar/",
-          "license": "CC BY-SA",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/"
-        },
-        {
-          "id": "free:163193",
-          "title": "Chill Breeze — Evan Schaeffer",
-          "artist": "Evan Schaeffer",
-          "src": "audio/free/fma-163193.mp3",
-          "duration": 207,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/Evan_Schaeffer/Glow_1216/Evan_Schaeffer_-_14_-_Chill_Breeze_1474/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        },
-        {
-          "id": "free:263154",
-          "title": "Chill Out — 1000 Handz",
-          "artist": "1000 Handz",
-          "src": "audio/free/fma-263154.mp3",
-          "duration": 183,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/chill-out-1/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        },
-        {
-          "id": "free:222870",
-          "title": "Chill Down — Mr Smith",
-          "artist": "Mr Smith",
-          "src": "audio/free/fma-222870.mp3",
-          "duration": 207,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/mr-smith/fever-dreams-1/chill-down/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        },
-        {
-          "id": "free:280245",
-          "title": "Chill Groovin — Joseph Sacco",
-          "artist": "Joseph Sacco",
-          "src": "audio/free/fma-280245.mp3",
-          "duration": 184,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/joseph-sacco/walk-in-the-park/chill-groovin/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        },
-        {
-          "id": "free:215195",
-          "title": "Constance Chill — Mr Smith",
-          "artist": "Mr Smith",
-          "src": "audio/free/fma-215195.mp3",
-          "duration": 89,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/mr-smith/fever-dreams-1/constance-chill/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        },
-        {
-          "id": "free:270712",
-          "title": "Chill Factor — Geoff Harvey - Purple Planet Music",
-          "artist": "Geoff Harvey - Purple Planet Music",
-          "src": "audio/free/fma-270712.mp3",
-          "duration": 125,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/beach-life/chill-factor/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        },
-        {
-          "id": "free:209050",
-          "title": "After Chill — Squire Tuck",
-          "artist": "Squire Tuck",
-          "src": "audio/free/fma-209050.mp3",
-          "duration": 244,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/squire-tuck/ambient-sounds/after-chill/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        },
-        {
-          "id": "free:185973",
-          "title": "Away — Meydän",
-          "artist": "Meydän",
-          "src": "audio/free/fma-185973.mp3",
-          "duration": 200,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/Meydan/Ambient_1860/Away_1569/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        },
-        {
-          "id": "free:263765",
-          "title": "Electronic Inspirational — Music for Creators",
-          "artist": "Music for Creators",
-          "src": "audio/free/fma-263765.mp3",
-          "duration": 143,
-          "meta": "Free Music Archive · CC BY · 完整曲目",
-          "external": false,
-          "sourceUrl": "https://freemusicarchive.org/music/fretbound/electronic-background-music/electronic-inspirational/",
-          "license": "CC BY",
-          "licenseUrl": "https://creativecommons.org/licenses/by/"
-        }
-      ]
-    },
-    {
-      "id": "javapod",
-      "title": "Java 播客",
-      "icon": "🎙",
-      "accent": "#ffa985",
-      "description": "Oracle Inside Java 官方播客 · 最新 5 期（英文）",
-      "episodes": [
-        {
-          "id": "insidejava:e4ef4691-003d-4143-a5af-1be57cfddf8c",
-          "title": "\"AI Transformation Strategies\" [I/O]",
-          "artist": "Oracle Inside Java",
-          "src": "https://traffic.libsyn.com/secure/insidejava/ijp-78.mp3?dest-id=2318780",
-          "duration": 1112,
-          "meta": "Inside Java 官方播客 · 2026-12-17",
-          "external": true,
-          "externalUrl": "https://inside.java/podcast/78/"
-        },
-        {
-          "id": "insidejava:427f1632-9cd6-43be-9148-e8096537f40a",
-          "title": "\"Everything Great in JDK 28\" [IJN]",
-          "artist": "Oracle Inside Java",
-          "src": "https://traffic.libsyn.com/secure/insidejava/2026-12-inside-java-news-118.mp3?dest-id=2318780",
-          "duration": 878,
-          "meta": "Inside Java 官方播客 · 2026-12-05",
-          "external": true,
-          "externalUrl": "https://inside.java/newscast/118"
-        },
-        {
-          "id": "insidejava:86a1c354-2845-4773-8e53-be5849b5b7ff",
-          "title": "\"Java in the Age of AI\" [AtA]",
-          "artist": "Oracle Inside Java",
-          "src": "https://traffic.libsyn.com/secure/insidejava/ijp-76.mp3?dest-id=2318780",
-          "duration": 1442,
-          "meta": "Inside Java 官方播客 · 2026-11-26",
-          "external": true,
-          "externalUrl": "https://inside.java/podcast/76"
-        },
-        {
-          "id": "insidejava:162fb263-0544-4c82-8404-9233676252a1",
-          "title": "\"Adaptive Heap Sizing + Numeric Conversion + Primitive Patterns\" [IJN]",
-          "artist": "Oracle Inside Java",
-          "src": "https://traffic.libsyn.com/secure/insidejava/2026-11-inside-java-news-117--podcast.mp3?dest-id=2318780",
-          "duration": 553,
-          "meta": "Inside Java 官方播客 · 2026-11-14",
-          "external": true,
-          "externalUrl": "https://inside.java/newscast/117/"
-        },
-        {
-          "id": "insidejava:46375157-f81a-47f2-a4fc-a7ffe53511cb",
-          "title": "\"Valhalla? AI? Better Modules? String Templates?\" [AtA]",
-          "artist": "Oracle Inside Java",
-          "src": "https://traffic.libsyn.com/secure/insidejava/ijp-74.mp3?dest-id=2318780",
-          "duration": 2750,
-          "meta": "Inside Java 官方播客 · 2026-11-05",
-          "external": true,
-          "externalUrl": "https://inside.java/2026/11/04/podcast-074/"
-        }
-      ]
-    },
-    {
-      "id": "book",
-      "title": "读书充电",
-      "icon": "📚",
-      "accent": "#ffd075",
-      "description": "《国富论》有声书（6 集）",
-      "episodes": [
-        {
-          "id": "book:2025-10/带你读懂《国富论》（完结）/00 导读：历史作为显影剂.mp3",
-          "title": "00 导读：历史作为显影剂",
-          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/00%20%E5%AF%BC%E8%AF%BB%EF%BC%9A%E5%8E%86%E5%8F%B2%E4%BD%9C%E4%B8%BA%E6%98%BE%E5%BD%B1%E5%89%82.mp3",
-          "duration": 632,
-          "meta": "《国富论》· 有声书"
-        },
-        {
-          "id": "book:2025-10/带你读懂《国富论》（完结）/01 国家的财富是什么？.mp3",
-          "title": "01 国家的财富是什么？",
-          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/01%20%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B4%A2%E5%AF%8C%E6%98%AF%E4%BB%80%E4%B9%88%EF%BC%9F.mp3",
-          "duration": 745,
-          "meta": "《国富论》· 有声书"
-        },
-        {
-          "id": "book:2025-10/带你读懂《国富论》（完结）/02 国家的财富如何增长.mp3",
-          "title": "02 国家的财富如何增长",
-          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/02%20%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B4%A2%E5%AF%8C%E5%A6%82%E4%BD%95%E5%A2%9E%E9%95%BF.mp3",
-          "duration": 732,
-          "meta": "《国富论》· 有声书"
-        },
-        {
-          "id": "book:2025-10/带你读懂《国富论》（完结）/03 “看不见的手”如何发挥作用？.mp3",
-          "title": "03 “看不见的手”如何发挥作用？",
-          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/03%20%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%89%8B%E2%80%9D%E5%A6%82%E4%BD%95%E5%8F%91%E6%8C%A5%E4%BD%9C%E7%94%A8%EF%BC%9F.mp3",
-          "duration": 658,
-          "meta": "《国富论》· 有声书"
-        },
-        {
-          "id": "book:2025-10/带你读懂《国富论》（完结）/04 人在经济生活里扮演什么角色？.MP3",
-          "title": "04 人在经济生活里扮演什么角色？",
-          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/04%20%E4%BA%BA%E5%9C%A8%E7%BB%8F%E6%B5%8E%E7%94%9F%E6%B4%BB%E9%87%8C%E6%89%AE%E6%BC%94%E4%BB%80%E4%B9%88%E8%A7%92%E8%89%B2%EF%BC%9F.MP3",
-          "duration": 867,
-          "meta": "《国富论》· 有声书"
-        },
-        {
-          "id": "book:2025-10/带你读懂《国富论》（完结）/05 国家要承担哪些责任？.mp3",
-          "title": "05 国家要承担哪些责任？",
-          "src": "audio/music/2025-10/%E5%B8%A6%E4%BD%A0%E8%AF%BB%E6%87%82%E3%80%8A%E5%9B%BD%E5%AF%8C%E8%AE%BA%E3%80%8B%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89/05%20%E5%9B%BD%E5%AE%B6%E8%A6%81%E6%89%BF%E6%8B%85%E5%93%AA%E4%BA%9B%E8%B4%A3%E4%BB%BB%EF%BC%9F.mp3",
-          "duration": 925,
-          "meta": "《国富论》· 有声书"
-        }
-      ]
-    },
-    {
-      "id": "shakespeare",
-      "title": "莎士比亚",
-      "icon": "🎭",
-      "accent": "#f4c97a",
-      "description": "英文原版 · 十四行诗与戏剧独白 · Edge TTS 英文朗读",
-      "episodes": [
-        {
-          "id": "shakespeare:sonnet-18",
-          "title": "Sonnet 18 · Shall I compare thee to a summer's day?",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/01-sonnet-18.mp3",
-          "duration": 52,
-          "meta": "William Shakespeare · Sonnet 18",
-          "text": "Shall I compare thee to a summer's day?\nThou art more lovely and more temperate:\nRough winds do shake the darling buds of May,\nAnd summer's lease hath all too short a date:\nSometime too hot the eye of heaven shines,\nAnd often is his gold complexion dimm'd;\nAnd every fair from fair sometime declines,\nBy chance or nature's changing course untrimm'd;\nBut thy eternal summer shall not fade\nNor lose possession of that fair thou owest;\nNor shall Death brag thou wander'st in his shade,\nWhen in eternal lines to time thou growest:\nSo long as men can breathe or eyes can see,\nSo long lives this and this gives life to thee.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=18"
-        },
-        {
-          "id": "shakespeare:sonnet-29",
-          "title": "Sonnet 29 · When, in disgrace with fortune and men's eyes",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/02-sonnet-29.mp3",
-          "duration": 54,
-          "meta": "William Shakespeare · Sonnet 29",
-          "text": "When, in disgrace with fortune and men's eyes,\nI all alone beweep my outcast state\nAnd trouble deaf heaven with my bootless cries\nAnd look upon myself and curse my fate,\nWishing me like to one more rich in hope,\nFeatured like him, like him with friends possess'd,\nDesiring this man's art and that man's scope,\nWith what I most enjoy contented least;\nYet in these thoughts myself almost despising,\nHaply I think on thee, and then my state,\nLike to the lark at break of day arising\nFrom sullen earth, sings hymns at heaven's gate;\nFor thy sweet love remember'd such wealth brings\nThat then I scorn to change my state with kings.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=29"
-        },
-        {
-          "id": "shakespeare:sonnet-65",
-          "title": "Sonnet 65 · Since brass, nor stone, nor earth, nor boundless sea",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/03-sonnet-65.mp3",
-          "duration": 57,
-          "meta": "William Shakespeare · Sonnet 65",
-          "text": "Since brass, nor stone, nor earth, nor boundless sea,\nBut sad mortality o'er-sways their power,\nHow with this rage shall beauty hold a plea,\nWhose action is no stronger than a flower?\nO, how shall summer's honey breath hold out\nAgainst the wreckful siege of battering days,\nWhen rocks impregnable are not so stout,\nNor gates of steel so strong, but Time decays?\nO fearful meditation! where, alack,\nShall Time's best jewel from Time's chest lie hid?\nOr what strong hand can hold his swift foot back?\nOr who his spoil of beauty can forbid?\nO, none, unless this miracle have might,\nThat in black ink my love may still shine bright.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=65"
-        },
-        {
-          "id": "shakespeare:sonnet-73",
-          "title": "Sonnet 73 · That time of year thou mayst in me behold",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/04-sonnet-73.mp3",
-          "duration": 55,
-          "meta": "William Shakespeare · Sonnet 73",
-          "text": "That time of year thou mayst in me behold\nWhen yellow leaves, or none, or few, do hang\nUpon those boughs which shake against the cold,\nBare ruin'd choirs, where late the sweet birds sang.\nIn me thou seest the twilight of such day\nAs after sunset fadeth in the west,\nWhich by and by black night doth take away,\nDeath's second self, that seals up all in rest.\nIn me thou see'st the glowing of such fire\nThat on the ashes of his youth doth lie,\nAs the death-bed whereon it must expire\nConsumed with that which it was nourish'd by.\nThis thou perceivest, which makes thy love more strong,\nTo love that well which thou must leave ere long.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=73"
-        },
-        {
-          "id": "shakespeare:sonnet-116",
-          "title": "Sonnet 116 · Let me not to the marriage of true minds",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/05-sonnet-116.mp3",
-          "duration": 54,
-          "meta": "William Shakespeare · Sonnet 116",
-          "text": "Let me not to the marriage of true minds\nAdmit impediments. Love is not love\nWhich alters when it alteration finds,\nOr bends with the remover to remove:\nO no! it is an ever-fixed mark\nThat looks on tempests and is never shaken;\nIt is the star to every wandering bark,\nWhose worth's unknown, although his height be taken.\nLove's not Time's fool, though rosy lips and cheeks\nWithin his bending sickle's compass come:\nLove alters not with his brief hours and weeks,\nBut bears it out even to the edge of doom.\nIf this be error and upon me proved,\nI never writ, nor no man ever loved.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=116"
-        },
-        {
-          "id": "shakespeare:sonnet-130",
-          "title": "Sonnet 130 · My mistress' eyes are nothing like the sun",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/06-sonnet-130.mp3",
-          "duration": 54,
-          "meta": "William Shakespeare · Sonnet 130",
-          "text": "My mistress' eyes are nothing like the sun;\nCoral is far more red than her lips' red;\nIf snow be white, why then her breasts are dun;\nIf hairs be wires, black wires grow on her head.\nI have seen roses damask'd, red and white,\nBut no such roses see I in her cheeks;\nAnd in some perfumes is there more delight\nThan in the breath that from my mistress reeks.\nI love to hear her speak, yet well I know\nThat music hath a far more pleasing sound;\nI grant I never saw a goddess go;\nMy mistress, when she walks, treads on the ground:\nAnd yet, by heaven, I think my love as rare\nAs any she belied with false compare.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/sonnets/sonnet_view.php?Sonnet=130"
-        },
-        {
-          "id": "shakespeare:hamlet-to-be",
-          "title": "Hamlet · To be, or not to be",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/07-hamlet-to-be.mp3",
-          "duration": 132,
-          "meta": "William Shakespeare · Hamlet · Act III, Scene 1",
-          "text": "To be, or not to be—that is the question:\nWhether 'tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune\nOr to take arms against a sea of troubles,\nAnd by opposing end them. To die—to sleep—\nNo more; and by a sleep to say we end\nThe heartache, and the thousand natural shocks\nThat flesh is heir to. 'Tis a consummation\nDevoutly to be wish'd. To die—to sleep.\nTo sleep—perchance to dream: ay, there's the rub!\nFor in that sleep of death what dreams may come\nWhen we have shuffled off this mortal coil,\nMust give us pause. There's the respect\nThat makes calamity of so long life.\nFor who would bear the whips and scorns of time,\nTh' oppressor's wrong, the proud man's contumely,\nThe pangs of despis'd love, the law's delay,\nThe insolence of office, and the spurns\nThat patient merit of th' unworthy takes,\nWhen he himself might his quietus make\nWith a bare bodkin? Who would these fardels bear,\nTo grunt and sweat under a weary life,\nBut that the dread of something after death—\nThe undiscover'd country, from whose bourn\nNo traveller returns—puzzles the will,\nAnd makes us rather bear those ills we have\nThan fly to others that we know not of?\nThus conscience does make cowards of us all,\nAnd thus the native hue of resolution\nIs sicklied o'er with the pale cast of thought,\nAnd enterprises of great pith and moment\nWith this regard their currents turn awry\nAnd lose the name of action.—Soft you now!\nThe fair Ophelia!—Nymph, in thy orisons\nBe all my sins rememb'red.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=hamlet&Act=3&Scene=1&Scope=scene"
-        },
-        {
-          "id": "shakespeare:hamlet-good-bad",
-          "title": "Hamlet · There is nothing either good or bad",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/08-hamlet-good-bad.mp3",
-          "duration": 16,
-          "meta": "William Shakespeare · Hamlet · Act II, Scene 2",
-          "text": "Why, then 'tis none to you; for there is nothing either good\nor bad but thinking makes it so. To me it is a prison.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=hamlet&Act=2&Scene=2&Scope=scene"
-        },
-        {
-          "id": "shakespeare:romeo-juliet",
-          "title": "Romeo and Juliet · But, soft! what light through yonder window breaks?",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/09-romeo-juliet.mp3",
-          "duration": 95,
-          "meta": "William Shakespeare · Romeo and Juliet · Act II, Scene 2",
-          "text": "He jests at scars that never felt a wound.\nBut, soft! what light through yonder window breaks?\nIt is the east, and Juliet is the sun.\nArise, fair sun, and kill the envious moon,\nWho is already sick and pale with grief,\nThat thou her maid art far more fair than she:\nBe not her maid, since she is envious;\nHer vestal livery is but sick and green\nAnd none but fools do wear it; cast it off.\nIt is my lady, O, it is my love!\nO, that she knew she were!\nShe speaks yet she says nothing: what of that?\nHer eye discourses; I will answer it.\nI am too bold, 'tis not to me she speaks:\nTwo of the fairest stars in all the heaven,\nHaving some business, do entreat her eyes\nTo twinkle in their spheres till they return.\nWhat if her eyes were there, they in her head?\nThe brightness of her cheek would shame those stars,\nAs daylight doth a lamp; her eyes in heaven\nWould through the airy region stream so bright\nThat birds would sing and think it were not night.\nSee, how she leans her cheek upon her hand!\nO, that I were a glove upon that hand,\nThat I might touch that cheek!",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=romeojuliet&Act=2&Scene=2&Scope=scene"
-        },
-        {
-          "id": "shakespeare:as-you-like-it",
-          "title": "As You Like It · All the world's a stage",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/10-as-you-like-it.mp3",
-          "duration": 110,
-          "meta": "William Shakespeare · As You Like It · Act II, Scene 7",
-          "text": "All the world's a stage,\nAnd all the men and women merely players;\nThey have their exits and their entrances;\nAnd one man in his time plays many parts,\nHis acts being seven ages. At first the infant,\nMewling and puking in the nurse's arms;\nThen the whining school-boy, with his satchel\nAnd shining morning face, creeping like snail\nUnwillingly to school. And then the lover,\nSighing like furnace, with a woeful ballad\nMade to his mistress' eyebrow. Then a soldier,\nFull of strange oaths, and bearded like the pard,\nJealous in honour, sudden and quick in quarrel,\nSeeking the bubble reputation\nEven in the cannon's mouth. And then the justice,\nIn fair round belly with good capon lin'd,\nWith eyes severe and beard of formal cut,\nFull of wise saws and modern instances;\nAnd so he plays his part. The sixth age shifts\nInto the lean and slipper'd pantaloon,\nWith spectacles on nose and pouch on side,\nHis youthful hose, well sav'd, a world too wide\nFor his shrunk shank; and his big manly voice,\nTurning again toward childish treble, pipes\nAnd whistles in his sound. Last scene of all,\nThat ends this strange eventful history,\nIs second childishness and mere oblivion;\nSans teeth, sans eyes, sans taste, sans every thing.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=asyoulikeit&Act=2&Scene=7&Scope=scene"
-        },
-        {
-          "id": "shakespeare:macbeth-tomorrow",
-          "title": "Macbeth · To-morrow, and to-morrow, and to-morrow",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/11-macbeth-tomorrow.mp3",
-          "duration": 47,
-          "meta": "William Shakespeare · Macbeth · Act V, Scene 5",
-          "text": "She should have died hereafter;\nThere would have been a time for such a word.\nTo-morrow, and to-morrow, and to-morrow,\nCreeps in this petty pace from day to day\nTo the last syllable of recorded time,\nAnd all our yesterdays have lighted fools\nThe way to dusty death. Out, out, brief candle!\nLife's but a walking shadow, a poor player\nThat struts and frets his hour upon the stage\nAnd then is heard no more: it is a tale\nTold by an idiot, full of sound and fury,\nSignifying nothing.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=macbeth&Act=5&Scene=5&Scope=scene"
-        },
-        {
-          "id": "shakespeare:tempest-revels",
-          "title": "The Tempest · Our revels now are ended",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/12-tempest-revels.mp3",
-          "duration": 73,
-          "meta": "William Shakespeare · The Tempest · Act IV, Scene 1",
-          "text": "You do look, my son, in a moved sort,\nAs if you were dismay'd: be cheerful, sir.\nOur revels now are ended. These our actors,\nAs I foretold you, were all spirits and\nAre melted into air, into thin air:\nAnd, like the baseless fabric of this vision,\nThe cloud-capp'd towers, the gorgeous palaces,\nThe solemn temples, the great globe itself,\nYe all which it inherit, shall dissolve\nAnd, like this insubstantial pageant faded,\nLeave not a rack behind. We are such stuff\nAs dreams are made on, and our little life\nIs rounded with a sleep. Sir, I am vex'd;\nBear with my weakness; my brain is troubled:\nBe not disturb'd with my infirmity:\nIf you be pleased, retire into my cell\nAnd there repose: a turn or two I'll walk,\nTo still my beating mind.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=tempest&Act=4&Scene=1&Scope=scene"
-        },
-        {
-          "id": "shakespeare:julius-caesar",
-          "title": "Julius Caesar · Friends, Romans, countrymen",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/13-julius-caesar.mp3",
-          "duration": 124,
-          "meta": "William Shakespeare · Julius Caesar · Act III, Scene 2",
-          "text": "Friends, Romans, countrymen, lend me your ears;\nI come to bury Caesar, not to praise him.\nThe evil that men do lives after them;\nThe good is oft interred with their bones;\nSo let it be with Caesar. The noble Brutus\nHath told you Caesar was ambitious:\nIf it were so, it was a grievous fault,\nAnd grievously hath Caesar answer'd it.\nHere, under leave of Brutus and the rest—\nFor Brutus is an honourable man;\nSo are they all, all honourable men—\nCome I to speak in Caesar's funeral.\nHe was my friend, faithful and just to me:\nBut Brutus says he was ambitious;\nAnd Brutus is an honourable man.\nHe hath brought many captives home to Rome\nWhose ransoms did the general coffers fill:\nDid this in Caesar seem ambitious?\nWhen that the poor have cried, Caesar hath wept:\nAmbition should be made of sterner stuff:\nYet Brutus says he was ambitious;\nAnd Brutus is an honourable man.\nYou all did see that on the Lupercal\nI thrice presented him a kingly crown,\nWhich he did thrice refuse: was this ambition?\nYet Brutus says he was ambitious;\nAnd, sure, he is an honourable man.\nI speak not to disprove what Brutus spoke,\nBut here I am to speak what I do know.\nYou all did love him once, not without cause:\nWhat cause withholds you then, to mourn for him?\nO judgment! thou art fled to brutish beasts,\nAnd men have lost their reason. Bear with me;\nMy heart is in the coffin there with Caesar,\nAnd I must pause till it come back to me.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=juliuscaesar&Act=3&Scene=2&Scope=scene"
-        },
-        {
-          "id": "shakespeare:merchant-mercy",
-          "title": "The Merchant of Venice · The quality of mercy is not strain'd",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/14-merchant-mercy.mp3",
-          "duration": 83,
-          "meta": "William Shakespeare · The Merchant of Venice · Act IV, Scene 1",
-          "text": "The quality of mercy is not strain'd,\nIt droppeth as the gentle rain from heaven\nUpon the place beneath: it is twice blest;\nIt blesseth him that gives and him that takes:\n'Tis mightiest in the mightiest: it becomes\nThe throned monarch better than his crown;\nHis sceptre shows the force of temporal power,\nThe attribute to awe and majesty,\nWherein doth sit the dread and fear of kings;\nBut mercy is above this sceptred sway;\nIt is enthroned in the hearts of kings,\nIt is an attribute to God himself;\nAnd earthly power doth then show likest God's\nWhen mercy seasons justice. Therefore, Jew,\nThough justice be thy plea, consider this,\nThat, in the course of justice, none of us\nShould see salvation: we do pray for mercy;\nAnd that same prayer doth teach us all to render\nThe deeds of mercy. I have spoke thus much\nTo mitigate the justice of thy plea;\nWhich if thou follow, this strict court of Venice\nMust needs give sentence 'gainst the merchant there.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=merchantvenice&Act=4&Scene=1&Scope=scene"
-        },
-        {
-          "id": "shakespeare:twelfth-night-music",
-          "title": "Twelfth Night · If music be the food of love",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/15-twelfth-night-music.mp3",
-          "duration": 59,
-          "meta": "William Shakespeare · Twelfth Night · Act I, Scene 1",
-          "text": "If music be the food of love, play on;\nGive me excess of it, that, surfeiting,\nThe appetite may sicken, and so die.\nThat strain again! it had a dying fall:\nO, it came o'er my ear like the sweet sound,\nThat breathes upon a bank of violets,\nStealing and giving odour! Enough; no more:\n'Tis not so sweet now as it was before.\nO spirit of love! how quick and fresh art thou,\nThat, notwithstanding thy capacity\nReceiveth as the sea, nought enters there,\nOf what validity and pitch soe'er,\nBut falls into abatement and low price,\nEven in a minute: so full of shapes is fancy\nThat it alone is high fantastical.",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=12night&Act=1&Scene=1&Scope=scene"
-        },
-        {
-          "id": "shakespeare:henry-v-breach",
-          "title": "Henry V · Once more unto the breach",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/16-henry-v-breach.mp3",
-          "duration": 127,
-          "meta": "William Shakespeare · Henry V · Act III, Scene 1",
-          "text": "Once more unto the breach, dear friends, once more;\nOr close the wall up with our English dead.\nIn peace there's nothing so becomes a man\nAs modest stillness and humility:\nBut when the blast of war blows in our ears,\nThen imitate the action of the tiger;\nStiffen the sinews, summon up the blood,\nDisguise fair nature with hard-favour'd rage;\nThen lend the eye a terrible aspect;\nLet pry through the portage of the head\nLike the brass cannon; let the brow o'erwhelm it\nAs fearfully as doth a galled rock\nO'erhang and jutty his confounded base,\nSwill'd with the wild and wasteful ocean.\nNow set the teeth and stretch the nostril wide,\nHold hard the breath and bend up every spirit\nTo his full height. On, on, you noblest English.\nWhose blood is fet from fathers of war-proof!\nFathers that, like so many Alexanders,\nHave in these parts from morn till even fought\nAnd sheathed their swords for lack of argument:\nDishonour not your mothers; now attest\nThat those whom you call'd fathers did beget you.\nBe copy now to men of grosser blood,\nAnd teach them how to war. And you, good yeoman,\nWhose limbs were made in England, show us here\nThe mettle of your pasture; let us swear\nThat you are worth your breeding; which I doubt not;\nFor there is none of you so mean and base,\nThat hath not noble lustre in your eyes.\nI see you stand like greyhounds in the slips,\nStraining upon the start. The game's afoot:\nFollow your spirit, and upon this charge\nCry 'God for Harry, England, and Saint George!'",
-          "sourceUrl": "https://www.opensourceshakespeare.org/views/plays/play_view.php?WorkID=henry5&Act=3&Scene=1&Scope=scene"
-        },
-        {
-          "id": "shakespeare:collection",
-          "title": "Complete Collection · Sonnets & Soliloquies",
-          "artist": "William Shakespeare",
-          "src": "audio/shakespeare/17-complete-collection.mp3",
-          "duration": 1199,
-          "meta": "William Shakespeare · 16 works · English original"
-        }
-      ]
-    },
-    {
-      "id": "novel",
-      "title": "小说",
-      "icon": "📕",
-      "accent": "#ff9ec9",
-      "description": "《凡人修仙传》外链播放入口 · 用户指定链接 · 本站不托管音频",
-      "episodes": [
-        {
-          "id": "novel:fanren-xiuxian",
-          "title": "凡人修仙传 · 姜广涛配音多播版",
-          "artist": "忘语 / 光合积木",
-          "src": null,
-          "duration": 0,
-          "meta": "《凡人修仙传》有声小说 · 点击打开外部播放页（本站不托管音频）",
-          "linkOnly": true,
-          "external": true,
-          "externalUrl": "http://www.yuetingba.cn/book/ting/3a154a16-c6fe-8a0c-0005-72020e3d44b8",
-          "source": "悦听吧"
-        }
-      ]
-    },
-    {
-      "id": "demo",
-      "title": "公开测试专辑（占位）",
-      "icon": "🧪",
-      "accent": "#ffd075",
-      "description": "2 条公开测试音频 · 验证专辑目录切换、断点续播、0.75–2 倍速",
-      "episodes": [
-        {
-          "id": "demo:song-1",
-          "title": "公开测试音频 1 · SoundHelix Song 1",
-          "artist": "SoundHelix",
-          "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
-          "duration": 373,
-          "meta": "公开测试链接 · SoundHelix Song 1",
-          "external": true,
-          "externalUrl": "https://www.soundhelix.com/audio-examples"
-        },
-        {
-          "id": "demo:song-2",
-          "title": "公开测试音频 2 · SoundHelix Song 2",
-          "artist": "SoundHelix",
-          "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
-          "duration": 426,
-          "meta": "公开测试链接 · SoundHelix Song 2",
-          "external": true,
-          "externalUrl": "https://www.soundhelix.com/audio-examples"
+          "language": "中文",
+          "date": "2027-01-02",
+          "topic": "MySQL 索引 / EXPLAIN / 慢SQL",
+          "category": "数据库",
+          "level": "入门到高级",
+          "durationLabel": "约6小时58分（59集，按章节选看）",
+          "platform": "Bilibili",
+          "reason": "索引、EXPLAIN、慢 SQL 的中文长课，按章节选看即可。"
         }
       ]
     },
@@ -1469,6 +647,135 @@
           "src": "audio/music/2026-10-27/%E8%BF%99%E4%B8%AA%E5%B9%B4%E7%BA%AA-%E9%BD%90%E4%B8%80%231PeCd.mp3",
           "duration": 285,
           "meta": "通勤音乐 · 2026-10-27"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "title": "自由音乐",
+      "icon": "🎧",
+      "accent": "#c7a1ff",
+      "description": "Free Music Archive · CC BY/BY-SA · 完整曲目",
+      "episodes": [
+        {
+          "id": "free:180443",
+          "title": "Take it when it comes (Driving busy city streets daytime guitar) — Lorenzo's Music",
+          "artist": "Lorenzo's Music",
+          "src": "audio/free/fma-180443.mp3",
+          "duration": 130,
+          "meta": "Free Music Archive · CC BY-SA · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/Lorenzos_Music/Rom-Comm_Mixtape/13_Take_it_when_it_comes_Driving_busy_city_streets_daytime_guitar/",
+          "license": "CC BY-SA",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/"
+        },
+        {
+          "id": "free:163193",
+          "title": "Chill Breeze — Evan Schaeffer",
+          "artist": "Evan Schaeffer",
+          "src": "audio/free/fma-163193.mp3",
+          "duration": 207,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/Evan_Schaeffer/Glow_1216/Evan_Schaeffer_-_14_-_Chill_Breeze_1474/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:263154",
+          "title": "Chill Out — 1000 Handz",
+          "artist": "1000 Handz",
+          "src": "audio/free/fma-263154.mp3",
+          "duration": 183,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-chillstudylounge-instrumentals/chill-out-1/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:222870",
+          "title": "Chill Down — Mr Smith",
+          "artist": "Mr Smith",
+          "src": "audio/free/fma-222870.mp3",
+          "duration": 207,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/mr-smith/fever-dreams-1/chill-down/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:280245",
+          "title": "Chill Groovin — Joseph Sacco",
+          "artist": "Joseph Sacco",
+          "src": "audio/free/fma-280245.mp3",
+          "duration": 184,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/joseph-sacco/walk-in-the-park/chill-groovin/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:215195",
+          "title": "Constance Chill — Mr Smith",
+          "artist": "Mr Smith",
+          "src": "audio/free/fma-215195.mp3",
+          "duration": 89,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/mr-smith/fever-dreams-1/constance-chill/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:270712",
+          "title": "Chill Factor — Geoff Harvey - Purple Planet Music",
+          "artist": "Geoff Harvey - Purple Planet Music",
+          "src": "audio/free/fma-270712.mp3",
+          "duration": 125,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/geoff-harvey-purple-planet-music/beach-life/chill-factor/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:209050",
+          "title": "After Chill — Squire Tuck",
+          "artist": "Squire Tuck",
+          "src": "audio/free/fma-209050.mp3",
+          "duration": 244,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/squire-tuck/ambient-sounds/after-chill/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:185973",
+          "title": "Away — Meydän",
+          "artist": "Meydän",
+          "src": "audio/free/fma-185973.mp3",
+          "duration": 200,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/Meydan/Ambient_1860/Away_1569/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
+        },
+        {
+          "id": "free:263765",
+          "title": "Electronic Inspirational — Music for Creators",
+          "artist": "Music for Creators",
+          "src": "audio/free/fma-263765.mp3",
+          "duration": 143,
+          "meta": "Free Music Archive · CC BY · 完整曲目",
+          "external": false,
+          "sourceUrl": "https://freemusicarchive.org/music/fretbound/electronic-background-music/electronic-inspirational/",
+          "license": "CC BY",
+          "licenseUrl": "https://creativecommons.org/licenses/by/"
         }
       ]
     }
