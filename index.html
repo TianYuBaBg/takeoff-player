@@ -9,11 +9,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="TAKEOFF">
-<meta name="description" content="TAKEOFF：多语言技术视频推荐、看过的岗位卡片与小白岗位拆解、长期岗位方向研究、每日创业观察、音乐库。">
+<meta name="description" content="TAKEOFF：多语言技术视频推荐、看过的岗位卡片与小白岗位拆解、长期岗位方向研究、每日创业观察、终身培养与音乐库。">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192-v2.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-v2.png">
-<title>TAKEOFF · 视频、岗位、音乐、方向与创业</title>
+<title>TAKEOFF · 视频、岗位、音乐、方向、创业与终身</title>
 <style>
 :root{
   --paper:#f2ede2;--card:#fbf8f1;--ink:#151610;--ink-soft:#2d2f26;--muted:#6e6b5e;
@@ -324,8 +324,8 @@ body.is-playing .disc{animation-play-state:running}
   .brand-mark{width:31px;height:31px;font-size:22px}
   .brand-name{font-size:19px}
   .brand-sub{display:none}
-  .modes{margin-left:auto}
-  .mode{padding:7px 8px;font-size:11.5px;letter-spacing:.03em}
+  .modes{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+  .mode{padding:7px 6px;font-size:11.5px;letter-spacing:.02em}
   .install{order:3;width:100%}
   .wrap{width:calc(100% - 32px)}
   .hero{padding:36px 0 46px}
@@ -385,7 +385,7 @@ body.is-playing .disc{animation-play-state:running}
 <header class="topbar">
   <button class="brand" id="brandLink" type="button" aria-label="返回发现">
     <span class="brand-mark" aria-hidden="true">T</span>
-    <span><span class="brand-name">TAKEOFF</span><span class="brand-sub">视频 · 岗位 · 音乐 · 方向 · 创业</span></span>
+    <span><span class="brand-name">TAKEOFF</span><span class="brand-sub">视频 · 岗位 · 音乐 · 方向 · 创业 · 终身</span></span>
   </button>
   <nav class="modes" role="tablist" aria-label="频道">
     <button class="mode" id="modeVideos" type="button" role="tab" data-view="videos" aria-selected="true">发现</button>
@@ -393,6 +393,7 @@ body.is-playing .disc{animation-play-state:running}
     <button class="mode" id="modeMusic" type="button" role="tab" data-view="music" aria-selected="false">音乐</button>
     <a class="mode" href="direction.html" aria-label="岗位方向研究栏目">方向</a>
     <a class="mode" href="startups.html" aria-label="创业观察栏目">创业</a>
+    <a class="mode" href="lifelong.html" aria-label="终身培养栏目">终身</a>
   </nav>
   <span class="topbar-note">CURATED FOR DEVELOPERS</span>
   <button class="install" id="installBtn" type="button" hidden>安装到桌面</button>

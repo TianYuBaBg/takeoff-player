@@ -1,7 +1,7 @@
 {
-  "name": "TAKEOFF · 视频、岗位、音乐、方向与创业",
+  "name": "TAKEOFF · 视频、岗位、音乐、方向、创业与终身",
   "short_name": "TAKEOFF",
-  "description": "多语言技术视频推荐、看过的岗位卡片与小白岗位拆解、岗位方向研究、每日创业观察、音乐库。",
+  "description": "多语言技术视频推荐、看过的岗位卡片与小白岗位拆解、岗位方向研究、每日创业观察、终身培养、音乐库。",
   "start_url": "/takeoff-player/",
   "scope": "/takeoff-player/",
   "display": "standalone",
