@@ -108,6 +108,80 @@
       ]
     },
     {
+      "id": "videos",
+      "title": "技术视频",
+      "icon": "🎬",
+      "accent": "#7de7ea",
+      "description": "多语言技术视频推荐（2027-01-02 起）· 点击条目打开 YouTube、IBM、Bilibili 等外部页面；本站不托管视频",
+      "episodes": [
+        {
+          "id": "video:d154e1b83f58",
+          "title": "【English】Data Governance Explained in 5 Minutes",
+          "artist": "IBM Technology",
+          "src": null,
+          "duration": 0,
+          "meta": "2027-01-02 · English · 数据治理 · 约5分钟",
+          "linkOnly": true,
+          "external": true,
+          "externalUrl": "https://www.ibm.com/think/videos/data-governance-explained-in-5-minutes",
+          "source": "IBM Technology",
+          "language": "English"
+        },
+        {
+          "id": "video:14570f408ca1",
+          "title": "【English】Spring Tips: Making the Joyful Jump to Java 21",
+          "artist": "SpringDeveloper",
+          "src": null,
+          "duration": 0,
+          "meta": "2027-01-02 · English · Java 21 / 虚拟线程 / Spring · 以页面为准",
+          "linkOnly": true,
+          "external": true,
+          "externalUrl": "https://www.youtube.com/watch?v=8VJ_dSdV3pY",
+          "source": "SpringDeveloper",
+          "language": "English"
+        },
+        {
+          "id": "video:179a659ab85d",
+          "title": "【日本語】まもなくリリース! Spring Boot 4（JJUG CCC 2025 Fall）",
+          "artist": "Toshiaki Maki",
+          "src": null,
+          "duration": 0,
+          "meta": "2027-01-02 · 日本語 · Spring Boot 4 · 以页面为准",
+          "linkOnly": true,
+          "external": true,
+          "externalUrl": "https://www.youtube.com/watch?v=UKJ0vw1D2t4",
+          "source": "Toshiaki Maki",
+          "language": "日本語"
+        },
+        {
+          "id": "video:5a2a9a4e7566",
+          "title": "【Español】Bloques anonimos | Curso PL/SQL #1",
+          "artist": "DiscoDurodeRoer",
+          "src": null,
+          "duration": 0,
+          "meta": "2027-01-02 · Español · Oracle PL/SQL · 以页面为准",
+          "linkOnly": true,
+          "external": true,
+          "externalUrl": "https://www.youtube.com/watch?v=5SKqXKk8DN4",
+          "source": "DiscoDurodeRoer",
+          "language": "Español"
+        },
+        {
+          "id": "video:b2f5da6e1371",
+          "title": "【中文】MySQL 性能调优完整版（索引到高级优化）",
+          "artist": "Bilibili",
+          "src": null,
+          "duration": 0,
+          "meta": "2027-01-02 · 中文 · MySQL 索引 / EXPLAIN / 慢SQL · 约6小时58分（59集，按章节选看）",
+          "linkOnly": true,
+          "external": true,
+          "externalUrl": "https://www.bilibili.com/video/BV1FJoFYJE4Y/",
+          "source": "Bilibili",
+          "language": "中文"
+        }
+      ]
+    },
+    {
       "id": "tech",
       "title": "技术与面试",
       "icon": "🛠",
