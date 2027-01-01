@@ -9,11 +9,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="TAKEOFF">
-<meta name="description" content="TAKEOFF 技术视频推荐：多语言技术视频策展，附音乐库。">
+<meta name="description" content="TAKEOFF：多语言技术视频推荐、看过的岗位卡片档案与音乐库。">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192-v2.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-v2.png">
-<title>TAKEOFF · 技术视频推荐</title>
+<title>TAKEOFF · 视频、岗位与音乐</title>
 <style>
 :root{
   --paper:#f2ede2;--card:#fbf8f1;--ink:#151610;--ink-soft:#2d2f26;--muted:#6e6b5e;
@@ -55,8 +55,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:end;padding:clamp(44px,7vw,92px) 0 68px}
 .issue{display:flex;align-items:center;flex-wrap:wrap;gap:11px;margin:0 0 24px;color:var(--muted);font-size:10.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
 .issue i{display:inline-block;width:36px;height:1px;background:var(--red)}
-.hero h1,.music-copy h1{margin:0 0 26px;font-family:var(--serif);font-size:clamp(52px,8vw,112px);font-weight:900;line-height:1;letter-spacing:-.045em}
-.hero h1 em,.music-copy h1 em{font-family:var(--display);font-style:italic;font-weight:600;letter-spacing:-.02em;color:var(--red)}
+.hero h1,.music-copy h1,.jobs-copy h1{margin:0 0 26px;font-family:var(--serif);font-size:clamp(52px,8vw,112px);font-weight:900;line-height:1;letter-spacing:-.045em}
+.hero h1 em,.music-copy h1 em,.jobs-copy h1 em{font-family:var(--display);font-style:italic;font-weight:600;letter-spacing:-.02em;color:var(--red)}
 .hero-lede{max-width:570px;margin:0 0 28px;color:var(--muted);font-size:clamp(15px,1.5vw,19px);line-height:1.85}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:11px;margin-bottom:34px}
 .btn{appearance:none;display:inline-flex;align-items:center;gap:10px;padding:12px 17px;border:1px solid var(--ink);border-radius:2px;font-size:12.5px;font-weight:800;letter-spacing:.05em;text-decoration:none;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease,color .16s ease}
@@ -161,6 +161,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .music-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(230px,.9fr);align-items:center;gap:30px;padding:clamp(42px,6vw,80px) 0 54px}
 .music-copy .hero-lede{max-width:620px}
 .music-facts{max-width:510px;border-top:1px solid var(--ink);padding-top:15px;color:var(--muted);font-size:12px;line-height:1.75}
+.music-source{margin:10px 0 0;color:var(--muted);font-size:11.5px;line-height:1.7}
+.music-source a{color:var(--ink);font-weight:750;text-decoration:none;border-bottom:1px solid var(--red);padding-bottom:1px}
+.music-source a:hover{color:var(--red)}
 .vinyl-wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
 .vinyl{position:relative;width:min(330px,72vw);aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle at center,#191914 0 2px,#2e2e25 3px 4px);box-shadow:10px 10px 0 var(--ink);animation:spin 24s linear infinite;animation-play-state:paused}
 body.is-playing .vinyl{animation-play-state:running}
@@ -182,6 +185,45 @@ body.is-playing .vinyl{animation-play-state:running}
 .music-row.is-active .music-sub{color:#c7bdae}
 .music-duration{color:var(--muted);font-size:10.5px;font-variant-numeric:tabular-nums}
 .music-row.is-active .music-duration{color:#d6ccbd}
+
+/* language resources + jobs */
+.language-lab{padding-bottom:8px}
+.language-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.resource-card{--accent:var(--blue);--accent-ink:var(--cream);display:flex;flex-direction:column;gap:9px;min-height:218px;padding:18px 18px 16px;background:var(--card);border:1px solid var(--hair);border-left:4px solid var(--accent);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.resource-card:hover{transform:translate(-2px,-2px);border-color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.resource-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.resource-top .tag{max-width:72%}
+.resource-lang{color:var(--accent);font-size:9.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.resource-card h3{margin:0;font-family:var(--serif);font-size:23px;line-height:1.3;font-weight:800;letter-spacing:-.015em}
+.resource-level{margin:0;color:var(--muted);font-size:11px;line-height:1.5}
+.resource-reason{margin:0;color:var(--muted);font-size:12px;line-height:1.7}
+.resource-card .watch{margin-top:auto;align-self:flex-start}
+.jobs-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(260px,.75fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(42px,6vw,78px) 0 48px}
+.jobs-poster{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:330px;padding:23px;background:var(--red);color:var(--cream);border:1px solid var(--ink);box-shadow:12px 12px 0 var(--ink);overflow:hidden;isolation:isolate}
+.jobs-poster::before{content:"";position:absolute;z-index:-1;right:-80px;bottom:-100px;width:300px;height:300px;border:1px solid currentColor;border-radius:50%;opacity:.25}
+.jobs-poster::after{content:"";position:absolute;z-index:-1;right:-125px;bottom:-145px;width:390px;height:390px;border:1px solid currentColor;border-radius:50%;opacity:.15}
+.jobs-poster-kicker,.jobs-poster-caption{font-size:9.5px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.jobs-poster-caption{opacity:.8}
+.jobs-poster-mark{align-self:center;font-family:var(--serif);font-size:clamp(160px,19vw,240px);font-weight:900;line-height:.85;letter-spacing:-.04em}
+.jobs-library{padding-bottom:10px}
+.job-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.job-card{--job:var(--blue);display:flex;flex-direction:column;gap:7px;min-height:204px;padding:15px 16px 13px;background:var(--card);border:1px solid var(--hair);border-top:3px solid var(--job);overflow-wrap:anywhere;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.job-card:hover{transform:translate(-2px,-2px);border-color:var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.job-card.track-dev{--job:var(--blue)}
+.job-card.track-data{--job:var(--green)}
+.job-card.track-support{--job:var(--ochre)}
+.job-card.track-other{--job:var(--muted)}
+.job-top{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:9.5px;font-weight:800;letter-spacing:.11em;text-transform:uppercase}
+.job-track{color:var(--job)}
+.job-card h3{margin:2px 0 0;font-family:var(--serif);font-size:20px;font-weight:800;line-height:1.35;letter-spacing:-.015em}
+.job-company{margin:0;color:var(--ink-soft);font-size:12.5px;line-height:1.5;font-weight:650}
+.job-meta{margin:0;color:var(--muted);font-size:11.5px;line-height:1.55}
+.job-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:9px;border-top:1px solid var(--hair)}
+.job-badge{display:inline-block;border:1px solid var(--hair);border-radius:1px;padding:3px 6px;color:var(--muted);font-size:9.5px;line-height:1.3}
+.job-badge.is-full{border-color:var(--green);color:var(--green)}
+.job-link{display:inline-flex;align-items:center;gap:5px;padding-bottom:1px;border-bottom:1.5px solid var(--red);color:var(--ink);font-size:10.5px;font-weight:800;text-decoration:none;white-space:nowrap}
+.job-link:hover{color:var(--red)}
+.jobs-more{display:flex;justify-content:center;margin:24px 0 0}
 
 /* footer + toast + dock */
 .footer{margin:64px 0 0;background:var(--ink);color:#cbbfaf;padding:25px 0}
@@ -222,7 +264,7 @@ body.is-playing .disc{animation-play-state:running}
 
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.hero-copy{animation:rise .55s ease both}
+.hero-copy,.jobs-copy{animation:rise .55s ease both}
 .hero-card{animation:rise .65s .08s ease both}
 .music-copy,.vinyl-wrap{animation:rise .55s ease both}
 
@@ -230,11 +272,15 @@ body.is-playing .disc{animation-play-state:running}
   .topbar-note{display:none}
   .hero{grid-template-columns:1fr;gap:34px;padding:42px 0 54px}
   .hero-card{max-width:660px}
+  .jobs-hero{grid-template-columns:1fr;gap:26px;padding:42px 0 42px}
+  .jobs-poster{display:none}
   .music-hero{grid-template-columns:1fr;gap:24px;padding:42px 0 48px}
   .vinyl-wrap{order:-1}
   .section-head{grid-template-columns:52px minmax(0,1fr);gap:10px 16px}
   .section-desc{grid-column:2;max-width:620px;text-align:left}
   .video-grid{grid-template-columns:1fr}
+  .language-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .job-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .manifesto{grid-template-columns:1fr;gap:24px;margin-top:56px}
   .manifesto-media{display:none}
   .track-list{grid-template-columns:1fr}
@@ -253,6 +299,8 @@ body.is-playing .disc{animation-play-state:running}
   .wrap{width:calc(100% - 32px)}
   .hero{padding:36px 0 46px}
   .hero h1,.music-copy h1{font-size:clamp(44px,12vw,70px);letter-spacing:-.05em}
+  .jobs-copy h1{font-size:clamp(44px,12vw,70px);letter-spacing:-.05em}
+  .jobs-hero{padding:36px 0 38px}
   .hero-lede{font-size:15px;line-height:1.8}
   .hero-facts{gap:24px}
   .feature-card{box-shadow:7px 7px 0 var(--ink)}
@@ -277,6 +325,10 @@ body.is-playing .disc{animation-play-state:running}
   .video-body{padding:14px 13px 13px;gap:7px}
   .video-card h3{font-size:19px}
   .video-card .reason{font-size:11.5px;line-height:1.6}
+  .language-grid{grid-template-columns:1fr}
+  .job-grid{grid-template-columns:1fr}
+  .job-card{min-height:0}
+  .resource-card{min-height:0}
   .manifesto{margin-top:44px;padding:27px 21px}
   .manifesto-copy h2{font-size:31px}
   .vinyl{width:min(240px,64vw);box-shadow:7px 7px 0 var(--ink)}
@@ -300,10 +352,11 @@ body.is-playing .disc{animation-play-state:running}
 <header class="topbar">
   <button class="brand" id="brandLink" type="button" aria-label="返回发现">
     <span class="brand-mark" aria-hidden="true">T</span>
-    <span><span class="brand-name">TAKEOFF</span><span class="brand-sub">技术视频推荐</span></span>
+    <span><span class="brand-name">TAKEOFF</span><span class="brand-sub">视频 · 岗位 · 音乐</span></span>
   </button>
   <nav class="modes" role="tablist" aria-label="频道">
     <button class="mode" id="modeVideos" type="button" role="tab" data-view="videos" aria-selected="true">发现</button>
+    <button class="mode" id="modeJobs" type="button" role="tab" data-view="jobs" aria-selected="false">岗位</button>
     <button class="mode" id="modeMusic" type="button" role="tab" data-view="music" aria-selected="false">音乐</button>
   </nav>
   <span class="topbar-note">CURATED FOR DEVELOPERS</span>
@@ -348,6 +401,15 @@ body.is-playing .disc{animation-play-state:running}
         <div class="empty" id="emptyVideos" hidden>没有匹配的片目，换个筛选或清空搜索。</div>
       </section>
 
+      <section class="language-lab" id="language" aria-labelledby="languageTitle">
+        <header class="section-head">
+          <span class="section-no" aria-hidden="true">02</span>
+          <div><p class="kicker">Language Lab</p><h2 id="languageTitle">外语入门</h2></div>
+          <p class="section-desc">免费、能直接开始的外语入门资料。英语是当前主线；日语等只作声音接触，不同时开课，也不替代每天的 1 小时英语。</p>
+        </header>
+        <div class="language-grid" id="languageGrid"></div>
+      </section>
+
       <section class="manifesto" aria-label="策展原则">
         <div class="manifesto-media" aria-hidden="true"><span class="manifesto-orbit"></span><span class="manifesto-mark">T</span></div>
         <div class="manifesto-copy">
@@ -363,6 +425,45 @@ body.is-playing .disc{animation-play-state:running}
     </div>
   </section>
 
+  <section class="view" id="viewJobs" aria-label="看过的岗位" hidden>
+    <div class="wrap">
+      <section class="jobs-hero">
+        <div class="jobs-copy">
+          <p class="issue"><span>Open Roles</span><i></i><span>看过的岗位 · 卡片档案</span></p>
+          <h1>看过的岗位，<br><em>摊开来比。</em></h1>
+          <p class="hero-lede">从 BOSS 直聘看过的岗位都留在这里：公司、城市、薪资、经验和门槛一一摊开。不是投递清单，是一份可以反复比较的岗位观察。</p>
+          <div class="hero-facts" aria-label="岗位统计">
+            <div><strong id="statJobs">—</strong><span>个岗位</span></div>
+            <div><strong id="statJobsFull">—</strong><span>份完整 JD</span></div>
+            <div><strong id="statJobsCities">—</strong><span>个城市</span></div>
+          </div>
+        </div>
+        <div class="jobs-poster" aria-hidden="true">
+          <span class="jobs-poster-kicker">FIELD NOTES / BOSS</span>
+          <span class="jobs-poster-mark">岗</span>
+          <span class="jobs-poster-caption">WATCHED · NOTED · COMPARED</span>
+        </div>
+      </section>
+      <section class="jobs-library" aria-labelledby="jobsTitle">
+        <header class="section-head">
+          <span class="section-no" aria-hidden="true">01</span>
+          <div><p class="kicker">Job Index</p><h2 id="jobsTitle">岗位卡片</h2></div>
+          <p class="section-desc">数据来自 BOSS 上我们看过的岗位卡片与完整 JD；不包含投递状态或私人评估。点「BOSS」打开原岗位。</p>
+        </header>
+        <div class="filters" role="search">
+          <div class="filter-row"><span class="filter-name">城市</span><div class="chips" id="jobCityFilters" role="group" aria-label="按城市筛选"></div></div>
+          <div class="filter-row"><span class="filter-name">方向</span><div class="chips" id="jobTrackFilters" role="group" aria-label="按岗位方向筛选"></div></div>
+          <div class="filter-row"><span class="filter-name">完整度</span><div class="chips" id="jobFullFilters" role="group" aria-label="按是否已读完整JD筛选"></div></div>
+          <label class="search-box"><span>搜索</span><input id="jobSearch" type="search" placeholder="岗位、公司、技能、城市" autocomplete="off"></label>
+        </div>
+        <p class="result-meta" id="jobMeta" aria-live="polite"></p>
+        <div class="job-grid" id="jobGrid"></div>
+        <div class="empty" id="emptyJobs" hidden>没有匹配的岗位，换个筛选或清空搜索。</div>
+        <div class="jobs-more"><button class="btn btn-line" id="jobMore" type="button" hidden>加载更多岗位 <span>↓</span></button></div>
+      </section>
+    </div>
+  </section>
+
   <section class="view" id="viewMusic" aria-label="音乐库" hidden>
     <div class="wrap">
       <section class="music-hero">
@@ -371,6 +472,7 @@ body.is-playing .disc{animation-play-state:running}
           <h1>写代码之外，<br><em>听点好的。</em></h1>
           <p class="hero-lede">这里只保留音乐。技术音频、每日复习和播客都已下线；看完视频，切过来换个频率。</p>
           <div class="music-facts" id="statMusic">正在加载音乐库…</div>
+          <p class="music-source">找歌与来源：<a href="https://www.gequbao.com/" target="_blank" rel="noopener noreferrer">歌谱网 gequbao.com ↗</a></p>
         </div>
         <div class="vinyl-wrap" aria-hidden="true">
           <div class="vinyl"><div class="vinyl-label"><span>TAKEOFF</span><small>33⅓ RPM</small></div></div>
@@ -397,7 +499,7 @@ body.is-playing .disc{animation-play-state:running}
   <footer class="footer">
     <div class="wrap footer-inner">
       <span><strong>TAKEOFF</strong> · 技术视频推荐</span>
-      <span>视频为外部链接 · 音乐来自个人收藏与 CC BY/BY-SA</span>
+      <span>视频为外部链接 · 音乐来自个人收藏、歌谱网与 CC BY/BY-SA</span>
       <span>每日复习 / 技术音频已下线，只保留音乐</span>
     </div>
   </footer>
@@ -434,6 +536,6 @@ body.is-playing .disc{animation-play-state:running}
   </div>
 </div>
 <audio id="audio" preload="metadata" playsinline></audio>
-<script src="app.js?v=20270101-video-site"></script>
+<script src="app.js?v=20270101-three-views"></script>
 </body>
 </html>

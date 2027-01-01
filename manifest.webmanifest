@@ -1,7 +1,7 @@
 {
-  "name": "TAKEOFF · 技术视频推荐",
+  "name": "TAKEOFF · 视频、岗位与音乐",
   "short_name": "TAKEOFF",
-  "description": "多语言技术视频推荐与发现网站，附音乐库。",
+  "description": "多语言技术视频推荐、看过的岗位卡片与音乐库。",
   "start_url": "/takeoff-player/",
   "scope": "/takeoff-player/",
   "display": "standalone",

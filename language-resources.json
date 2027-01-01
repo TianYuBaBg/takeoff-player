@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01T22:40:00+08:00",
+  "resources": [
+    {
+      "id": "lang-bbc",
+      "title": "BBC Learning English",
+      "platform": "BBC",
+      "url": "https://www.bbc.co.uk/learningenglish/",
+      "language": "English",
+      "level": "A1–C1（零基础可入门）",
+      "type": "免费课程网站",
+      "fee": "免费",
+      "reason": "发音、基础语法到新闻听力都有；零基础先找 Beginner/Basic 课程，每天挑 30 分钟。",
+      "verified": true
+    },
+    {
+      "id": "lang-voa",
+      "title": "VOA Learning English",
+      "platform": "VOA",
+      "url": "https://learningenglish.voanews.com/",
+      "language": "English",
+      "level": "初级",
+      "type": "慢速新闻 + 听力",
+      "fee": "免费",
+      "reason": "慢速美语新闻与英语教学，适合练听力；从 Beginning 级开始，先听短新闻。",
+      "verified": true
+    },
+    {
+      "id": "lang-nhk-easy-japanese",
+      "title": "NHK Easy Japanese",
+      "platform": "NHK WORLD-JAPAN",
+      "url": "https://www.nhk.or.jp/lesson/en/",
+      "language": "日本語",
+      "level": "零基础",
+      "type": "入门课程 + 音频",
+      "fee": "免费",
+      "reason": "NHK 免费日语入门课，短音频和基础句型；只作为第二语言接触，不占当前英语主线。",
+      "verified": true
+    }
+  ]
+}

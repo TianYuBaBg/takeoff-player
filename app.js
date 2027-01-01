@@ -3,26 +3,35 @@
   const $ = (id) => document.getElementById(id);
   const params = new URLSearchParams(location.search);
   const DATA_URL = params.get('data') || 'albums.json';
+  const JOBS_URL = 'jobs.json';
+  const RESOURCES_URL = 'language-resources.json';
   const STORAGE_KEY = 'takeoff-player-state-v2';
   const RATES = [0.75, 1, 1.25, 1.5, 1.75, 2];
   const audio = $('audio');
 
   const els = {
-    viewVideos: $('viewVideos'), viewMusic: $('viewMusic'),
-    modeVideos: $('modeVideos'), modeMusic: $('modeMusic'), brandLink: $('brandLink'),
+    viewVideos: $('viewVideos'), viewJobs: $('viewJobs'), viewMusic: $('viewMusic'),
+    modeVideos: $('modeVideos'), modeJobs: $('modeJobs'), modeMusic: $('modeMusic'), brandLink: $('brandLink'),
     issueDate: $('issueDate'), statVideos: $('statVideos'), statLangs: $('statLangs'), statSources: $('statSources'),
     heroCard: $('heroCard'), randomPick: $('randomPick'), library: $('library'),
     langFilters: $('langFilters'), topicFilters: $('topicFilters'), levelFilters: $('levelFilters'),
     videoSearch: $('videoSearch'), resultMeta: $('resultMeta'), videoGrid: $('videoGrid'), emptyVideos: $('emptyVideos'),
     statMusic: $('statMusic'), musicGroupFilters: $('musicGroupFilters'), musicSearch: $('musicSearch'),
     musicMeta: $('musicMeta'), trackList: $('trackList'), emptyMusic: $('emptyMusic'),
+    languageGrid: $('languageGrid'),
+    statJobs: $('statJobs'), statJobsFull: $('statJobsFull'), statJobsCities: $('statJobsCities'),
+    jobCityFilters: $('jobCityFilters'), jobTrackFilters: $('jobTrackFilters'), jobFullFilters: $('jobFullFilters'),
+    jobSearch: $('jobSearch'), jobMeta: $('jobMeta'), jobGrid: $('jobGrid'), emptyJobs: $('emptyJobs'), jobMore: $('jobMore'),
     toast: $('toast'), dock: $('dock'), playBtn: $('playBtn'), prevBtn: $('prevBtn'), nextBtn: $('nextBtn'),
     seek: $('seek'), curEl: $('cur'), durEl: $('dur'), nowTitle: $('nowTitle'), nowMeta: $('nowMeta'),
     downloadLink: $('downloadLink'), speedSelect: $('speedSelect'), installBtn: $('installBtn')
   };
 
-  let allVideos = [], allMusic = [], active = null, pendingSeek = null;
+  let allVideos = [], allMusic = [], allJobs = [], allResources = [], active = null, pendingSeek = null;
   let filter = { lang: '全部', category: '全部', level: '全部', query: '' };
+  let jobFilter = { city: '全部', track: '全部', full: '全部', query: '' };
+  let jobVisibleCount = 48;
+  const JOB_PAGE_SIZE = 48;
   let musicFilter = { group: '全部', query: '' };
   let playIntent = false, switchingTrack = false, resumeTimer = 0;
   let toastTimer = 0, saveAt = 0, deferredInstallPrompt = null;
@@ -169,6 +178,100 @@
     const [feature, ...rest] = list;
     els.heroCard.innerHTML = featureHTML(feature);
     els.videoGrid.innerHTML = rest.map(videoCardHTML).join('');
+  }
+  function cityMain(city) { return String(city || '').split('·')[0].trim() || '未知'; }
+  function trackClass(track) {
+    if (track === '研发') return 'track-dev';
+    if (track === '数据') return 'track-data';
+    if (track === '实施/支持') return 'track-support';
+    return 'track-other';
+  }
+  function renderJobsFilters() {
+    const counts = new Map();
+    allJobs.forEach((j) => { const c = cityMain(j.city); counts.set(c, (counts.get(c) || 0) + 1); });
+    const cities = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh')).map((x) => x[0]);
+    const cityValues = ['全部', ...cities];
+    const trackValues = ['全部', ...unique(allJobs.map((j) => j.track))];
+    const fullValues = ['全部', '已读完整JD', '仅卡片'];
+    renderChips(els.jobCityFilters, cityValues, jobFilter.city, (v) => { jobFilter.city = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
+    renderChips(els.jobTrackFilters, trackValues, jobFilter.track, (v) => { jobFilter.track = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
+    renderChips(els.jobFullFilters, fullValues, jobFilter.full, (v) => { jobFilter.full = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
+  }
+  function jobMatches(j) {
+    if (jobFilter.city !== '全部' && cityMain(j.city) !== jobFilter.city) return false;
+    if (jobFilter.track !== '全部' && j.track !== jobFilter.track) return false;
+    if (jobFilter.full === '已读完整JD' && !j.hasFullJd) return false;
+    if (jobFilter.full === '仅卡片' && j.hasFullJd) return false;
+    if (jobFilter.query) {
+      const hay = [j.title, j.company, j.city, j.salary, j.experience, j.education, j.track].join(' ').toLowerCase();
+      if (!hay.includes(jobFilter.query)) return false;
+    }
+    return true;
+  }
+  function jobCardHTML(j) {
+    const url = safeUrl(j.url);
+    const req = [j.experience, j.education].filter(Boolean).join(' · ');
+    return `<article class="job-card ${trackClass(j.track)}">
+      <div class="job-top"><span class="job-track">${esc(j.track || '其他')}</span><span>${esc(j.date || '')}</span></div>
+      <h3>${esc(j.title || '未命名岗位')}</h3>
+      <p class="job-company">${esc(j.company || '')}</p>
+      <p class="job-meta">${esc(j.city || '城市未标注')}${j.salary ? ' · ' + esc(j.salary) : ''}</p>
+      <p class="job-meta">${esc(req || '经验学历未标注')}</p>
+      <div class="job-foot"><span class="job-badge${j.hasFullJd ? ' is-full' : ''}">${j.hasFullJd ? '已读完整 JD' : '仅搜索卡片'}</span>${url ? `<a class="job-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">BOSS <span>↗</span></a>` : ''}</div>
+    </article>`;
+  }
+  function renderJobs() {
+    const list = allJobs.filter(jobMatches);
+    const shown = list.slice(0, jobVisibleCount);
+    const bits = [];
+    if (jobFilter.city !== '全部') bits.push(jobFilter.city);
+    if (jobFilter.track !== '全部') bits.push(jobFilter.track);
+    if (jobFilter.full !== '全部') bits.push(jobFilter.full);
+    if (jobFilter.query) bits.push(`“${els.jobSearch.value.trim()}”`);
+    els.jobMeta.textContent = `显示 ${shown.length} / ${list.length} 个岗位 · 全部 ${allJobs.length} 个${bits.length ? ' · ' + bits.join(' / ') : ''}`;
+    els.jobGrid.innerHTML = shown.map(jobCardHTML).join('');
+    els.emptyJobs.hidden = list.length > 0;
+    els.jobMore.hidden = list.length <= jobVisibleCount;
+  }
+  function renderLanguageResources() {
+    if (!allResources.length) {
+      els.languageGrid.innerHTML = '<div class="empty">外语学习资料暂时不可用。</div>';
+      return;
+    }
+    els.languageGrid.innerHTML = allResources.map((r) => {
+      const lm = langMeta(r.language);
+      const url = safeUrl(r.url);
+      return `<article class="resource-card ${lm.cls}">
+        <div class="resource-top"><span class="tag">${esc(r.type || '学习资料')}</span><span class="resource-lang">${esc(lm.label)}</span></div>
+        <h3>${esc(r.title)}</h3>
+        <p class="resource-level">${esc(r.level || '')}${r.platform ? ' · ' + esc(r.platform) : ''}${r.fee ? ' · ' + esc(r.fee) : ''}</p>
+        <p class="resource-reason">${esc(r.reason || '')}</p>
+        ${url ? `<a class="watch" href="${esc(url)}" target="_blank" rel="noopener noreferrer">开始学习 <span>↗</span></a>` : ''}
+      </article>`;
+    }).join('');
+  }
+  function loadJobs() {
+    fetch(JOBS_URL, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((data) => {
+      allJobs = Array.isArray(data.jobs) ? data.jobs : [];
+      els.statJobs.textContent = String(allJobs.length);
+      els.statJobsFull.textContent = String(allJobs.filter((j) => j.hasFullJd).length);
+      els.statJobsCities.textContent = String(unique(allJobs.map((j) => cityMain(j.city))).length);
+      renderJobsFilters();
+      renderJobs();
+    }).catch((e) => {
+      els.jobMeta.textContent = '岗位数据加载失败';
+      els.jobGrid.innerHTML = '';
+      els.emptyJobs.hidden = false;
+      els.emptyJobs.textContent = '岗位卡片加载失败：' + (e.message || e);
+    });
+  }
+  function loadResources() {
+    fetch(RESOURCES_URL, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((data) => {
+      allResources = Array.isArray(data.resources) ? data.resources : [];
+      renderLanguageResources();
+    }).catch((e) => {
+      els.languageGrid.innerHTML = `<div class="empty">外语学习资料加载失败：${esc(e.message || e)}</div>`;
+    });
   }
   function updateIssueAndStats() {
     const latest = allVideos.map((v) => v.date || '').sort().pop() || '';
@@ -408,18 +511,23 @@
 
   /* ---------- views, search, filters, install ---------- */
   function setView(view) {
-    const isMusic = view === 'music';
-    els.viewVideos.hidden = isMusic;
-    els.viewMusic.hidden = !isMusic;
-    els.modeVideos.setAttribute('aria-selected', String(!isMusic));
-    els.modeMusic.setAttribute('aria-selected', String(isMusic));
+    if (view !== 'jobs' && view !== 'music') view = 'videos';
+    els.viewVideos.hidden = view !== 'videos';
+    els.viewJobs.hidden = view !== 'jobs';
+    els.viewMusic.hidden = view !== 'music';
+    els.modeVideos.setAttribute('aria-selected', String(view === 'videos'));
+    els.modeJobs.setAttribute('aria-selected', String(view === 'jobs'));
+    els.modeMusic.setAttribute('aria-selected', String(view === 'music'));
     state.view = view; saveState();
     window.scrollTo({ top: 0, behavior: 'auto' });
   }
   els.modeVideos.addEventListener('click', () => setView('videos'));
+  els.modeJobs.addEventListener('click', () => setView('jobs'));
   els.modeMusic.addEventListener('click', () => setView('music'));
   els.brandLink.addEventListener('click', () => setView('videos'));
   els.videoSearch.addEventListener('input', () => { filter.query = els.videoSearch.value.trim().toLowerCase(); renderVideos(); });
+  els.jobSearch.addEventListener('input', () => { jobFilter.query = els.jobSearch.value.trim().toLowerCase(); jobVisibleCount = JOB_PAGE_SIZE; renderJobs(); });
+  els.jobMore.addEventListener('click', () => { jobVisibleCount += JOB_PAGE_SIZE; renderJobs(); });
   els.musicSearch.addEventListener('input', () => { musicFilter.query = els.musicSearch.value.trim().toLowerCase(); renderMusic(); });
   els.randomPick.addEventListener('click', () => {
     const list = filteredVideos();
@@ -446,6 +554,8 @@
   }
 
   /* ---------- boot ---------- */
+  loadJobs();
+  loadResources();
   fetch(DATA_URL, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((data) => {
     const albums = Array.isArray(data.albums) ? data.albums : [];
     const base = new URL(DATA_URL, location.href);
@@ -488,7 +598,7 @@
       setActiveUI();
     }
     const wantedView = params.get('view') || params.get('album') || '';
-    setView(wantedView === 'music' ? 'music' : 'videos');
+    setView(wantedView === 'music' ? 'music' : wantedView === 'jobs' ? 'jobs' : 'videos');
   }).catch((e) => {
     if (els.heroCard) els.heroCard.innerHTML = `<article class="feature-card lang-other"><div class="feature-body"><div class="card-kicker"><span>OFFLINE</span><span>—</span></div><h3>片单加载失败</h3><p class="reason">${esc(e.message || e)}，请刷新重试。</p></div></article>`;
     if (els.resultMeta) els.resultMeta.textContent = '无法读取 albums.json';
