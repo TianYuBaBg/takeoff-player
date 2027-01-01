@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:49:11+00:00",
+  "generated_at": "2027-01-01T13:13:16+00:00",
   "groups": [
     {
       "id": "daily",
@@ -53,6 +53,14 @@
     }
   ],
   "tracks": [
+    {
+      "id": "daily:2027-01-02",
+      "groupId": "daily",
+      "title": "2027-01-02 每日复习资料",
+      "src": "audio/daily/2027-01-02.mp3",
+      "duration": 1310,
+      "meta": "每日复习 · 2027-01-02"
+    },
     {
       "id": "daily:2027-01-01",
       "groupId": "daily",
