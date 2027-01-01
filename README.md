@@ -7,7 +7,7 @@
 ## 三个频道
 
 - **发现**：`Today's Pick` 今日首推 + 视频片库。可按语言、主题、难度筛选，支持关键词搜索；每张卡片有语言、主题、难度、来源、建议时长、推荐理由和「去观看」外链。下方是「外语入门」免费学习资料，以及策展原则。
-- **岗位**：把在 BOSS 直聘上看过的岗位摊成卡片档案，可按城市、方向（研发/数据/实施·支持）、完整度筛选和搜索；每张卡显示岗位、公司、城市、薪资、经验学历、看完的是完整 JD 还是只看到搜索卡片，以及原岗位链接。当前为 681 个岗位、118 份完整 JD、22 个城市。这里只保存看过的公开岗位信息，不含投递状态和私人评估。
+- **岗位**：把在 BOSS 直聘上看过的岗位摊成卡片档案，可按城市、方向（研发/数据/实施·支持）、完整度筛选和搜索；每张卡显示岗位、公司、城市、薪资、经验学历、**岗位要求**以及原岗位链接。当前为 681 个岗位、**143 份完整 JD**、22 个城市。其中 143 个岗位展示真正的任职要求原文或完整 JD 摘要（可展开全部）；另 538 个只保存了搜索卡片，展示已记录的经验、学历门槛，并明确标注「未读取完整 JD」，不编造职责或技能要求。这里只保存公开岗位信息，不含投递状态和私人评估。
 - **音乐**：独立频道，只保留音乐。当前 85 首（通勤音乐 75 首 + 自由音乐 10 首）；播放后切到其他 App 可继续后台播放，有进度、上一首/下一首、倍速和锁屏/通知栏媒体控制。播放器以底部悬浮 dock 形式出现，选过音乐后才显示。
 - **PWA**：可添加到手机桌面；安装入口在右上角（浏览器支持时出现），也可以用 Chrome 菜单「添加到主屏幕」。
 
@@ -23,7 +23,7 @@
 - `albums.json`：
   - `videos`：外部技术视频；每个条目有 `title`、`artist`（频道）、`platform`、`externalUrl`、`language`、`date`、`topic`、`category`、`level`、`durationLabel`、`reason`，以及 `linkOnly: true`、`external: true`。点击卡片直接在新标签打开原站。
   - `music`、`free`：音乐音频（相对路径 `src`），保留原有歌单元数据与 Free Music Archive 许可信息。
-- `jobs.json`：岗位卡片数据，只含 `id/title/company/city/salary/salaryMinK/experience/education/track/hasFullJd/date/url`。看岗存档更新后由发布脚本重建。
+- `jobs.json`：岗位卡片数据，含 `id/title/company/city/salary/salaryMinK/experience/education/track/hasFullJd/date/url/requirementsKind/requirements`。`requirements` 是从完整 JD 提取的任职要求（无单独要求段落时为完整 JD 摘要），`requirementsKind` 标明 `jd_requirements`、`jd_excerpt` 或 `card_only`。看岗存档更新后由发布脚本重建。
 - `language-resources.json`：外语入门资料，含 `title/platform/url/language/level/type/fee/reason/verified`。
 - 视频与外语资料由外部推荐流程发布，不会改动音乐、岗位或页面版式。
 

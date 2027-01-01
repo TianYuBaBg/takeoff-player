@@ -192,7 +192,7 @@
     const cities = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'zh')).map((x) => x[0]);
     const cityValues = ['全部', ...cities];
     const trackValues = ['全部', ...unique(allJobs.map((j) => j.track))];
-    const fullValues = ['全部', '已读完整JD', '仅卡片'];
+    const fullValues = ['全部', '有完整 JD', '仅卡片'];
     renderChips(els.jobCityFilters, cityValues, jobFilter.city, (v) => { jobFilter.city = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
     renderChips(els.jobTrackFilters, trackValues, jobFilter.track, (v) => { jobFilter.track = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
     renderChips(els.jobFullFilters, fullValues, jobFilter.full, (v) => { jobFilter.full = v; jobVisibleCount = JOB_PAGE_SIZE; renderJobsFilters(); renderJobs(); });
@@ -200,24 +200,43 @@
   function jobMatches(j) {
     if (jobFilter.city !== '全部' && cityMain(j.city) !== jobFilter.city) return false;
     if (jobFilter.track !== '全部' && j.track !== jobFilter.track) return false;
-    if (jobFilter.full === '已读完整JD' && !j.hasFullJd) return false;
+    if (jobFilter.full === '有完整 JD' && !j.hasFullJd) return false;
     if (jobFilter.full === '仅卡片' && j.hasFullJd) return false;
     if (jobFilter.query) {
-      const hay = [j.title, j.company, j.city, j.salary, j.experience, j.education, j.track].join(' ').toLowerCase();
+      const hay = [j.title, j.company, j.city, j.salary, j.experience, j.education, j.track, j.requirements].join(' ').toLowerCase();
       if (!hay.includes(jobFilter.query)) return false;
     }
     return true;
   }
+  function jobReqHTML(j) {
+    const kind = j.requirementsKind || 'card_only';
+    const detail = kind !== 'card_only' && j.requirements;
+    const facts = [j.experience ? `经验 ${j.experience}` : '', j.education ? `学历 ${j.education}` : ''].filter(Boolean).join(' · ') || '经验与学历未标注';
+    if (!detail) {
+      return `<div class="job-req is-brief">
+        <div class="job-req-head"><span class="job-req-label">岗位要求</span><span class="job-req-src">仅搜索卡片</span></div>
+        <p class="job-req-facts">${esc(facts)}</p>
+        <p class="job-req-text">未读取完整 JD，具体职责与技能要求暂缺；点右下角 BOSS 查看原岗位。</p>
+      </div>`;
+    }
+    const source = kind === 'jd_requirements' ? '完整 JD · 任职要求' : '完整 JD · 原文摘要';
+    const expandable = j.requirements.length > 220;
+    return `<div class="job-req${expandable ? ' is-clamp' : ''}">
+      <div class="job-req-head"><span class="job-req-label">岗位要求</span><span class="job-req-src">${source}</span></div>
+      <p class="job-req-facts">${esc(facts)}</p>
+      <p class="job-req-text">${esc(j.requirements)}</p>
+      ${expandable ? '<button class="job-req-toggle" type="button" aria-expanded="false">展开全部要求</button>' : ''}
+    </div>`;
+  }
   function jobCardHTML(j) {
     const url = safeUrl(j.url);
-    const req = [j.experience, j.education].filter(Boolean).join(' · ');
     return `<article class="job-card ${trackClass(j.track)}">
       <div class="job-top"><span class="job-track">${esc(j.track || '其他')}</span><span>${esc(j.date || '')}</span></div>
       <h3>${esc(j.title || '未命名岗位')}</h3>
       <p class="job-company">${esc(j.company || '')}</p>
       <p class="job-meta">${esc(j.city || '城市未标注')}${j.salary ? ' · ' + esc(j.salary) : ''}</p>
-      <p class="job-meta">${esc(req || '经验学历未标注')}</p>
-      <div class="job-foot"><span class="job-badge${j.hasFullJd ? ' is-full' : ''}">${j.hasFullJd ? '已读完整 JD' : '仅搜索卡片'}</span>${url ? `<a class="job-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">BOSS <span>↗</span></a>` : ''}</div>
+      ${jobReqHTML(j)}
+      <div class="job-foot"><span class="job-badge${j.hasFullJd ? ' is-full' : ''}">${j.hasFullJd ? '有完整 JD' : '仅搜索卡片'}</span>${url ? `<a class="job-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">BOSS <span>↗</span></a>` : ''}</div>
     </article>`;
   }
   function renderJobs() {
@@ -228,7 +247,8 @@
     if (jobFilter.track !== '全部') bits.push(jobFilter.track);
     if (jobFilter.full !== '全部') bits.push(jobFilter.full);
     if (jobFilter.query) bits.push(`“${els.jobSearch.value.trim()}”`);
-    els.jobMeta.textContent = `显示 ${shown.length} / ${list.length} 个岗位 · 全部 ${allJobs.length} 个${bits.length ? ' · ' + bits.join(' / ') : ''}`;
+    const detailedCount = allJobs.filter((j) => (j.requirementsKind || 'card_only') !== 'card_only').length;
+    els.jobMeta.textContent = `显示 ${shown.length} / ${list.length} 个岗位 · 全部 ${allJobs.length} 个 · ${detailedCount} 个有具体要求${bits.length ? ' · ' + bits.join(' / ') : ''}`;
     els.jobGrid.innerHTML = shown.map(jobCardHTML).join('');
     els.emptyJobs.hidden = list.length > 0;
     els.jobMore.hidden = list.length <= jobVisibleCount;
@@ -528,6 +548,15 @@
   els.videoSearch.addEventListener('input', () => { filter.query = els.videoSearch.value.trim().toLowerCase(); renderVideos(); });
   els.jobSearch.addEventListener('input', () => { jobFilter.query = els.jobSearch.value.trim().toLowerCase(); jobVisibleCount = JOB_PAGE_SIZE; renderJobs(); });
   els.jobMore.addEventListener('click', () => { jobVisibleCount += JOB_PAGE_SIZE; renderJobs(); });
+  els.jobGrid.addEventListener('click', (e) => {
+    const btn = e.target.closest('.job-req-toggle');
+    if (!btn) return;
+    const box = btn.closest('.job-req');
+    if (!box) return;
+    const expanded = box.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', String(expanded));
+    btn.textContent = expanded ? '收起要求' : '展开全部要求';
+  });
   els.musicSearch.addEventListener('input', () => { musicFilter.query = els.musicSearch.value.trim().toLowerCase(); renderMusic(); });
   els.randomPick.addEventListener('click', () => {
     const list = filteredVideos();

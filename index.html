@@ -218,6 +218,16 @@ body.is-playing .vinyl{animation-play-state:running}
 .job-card h3{margin:2px 0 0;font-family:var(--serif);font-size:20px;font-weight:800;line-height:1.35;letter-spacing:-.015em}
 .job-company{margin:0;color:var(--ink-soft);font-size:12.5px;line-height:1.5;font-weight:650}
 .job-meta{margin:0;color:var(--muted);font-size:11.5px;line-height:1.55}
+.job-req{margin-top:2px;padding-top:9px;border-top:1px dashed var(--hair)}
+.job-req-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 8px;margin-bottom:4px}
+.job-req-label{color:var(--ink);font-size:10.5px;font-weight:800;letter-spacing:.06em}
+.job-req-src{color:var(--muted);font-size:9px;font-weight:700;letter-spacing:.02em;white-space:nowrap}
+.job-req-facts{margin:0 0 5px;color:var(--ink-soft);font-size:11px;line-height:1.55;font-weight:650}
+.job-req-text{margin:0;color:var(--ink-soft);font-size:11.5px;line-height:1.7;white-space:pre-line;overflow-wrap:anywhere}
+.job-req.is-clamp:not(.is-open) .job-req-text{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.job-req.is-brief .job-req-text{color:var(--ochre)}
+.job-req-toggle{appearance:none;background:none;border:0;border-bottom:1px solid var(--ink);padding:1px 0;margin-top:6px;color:var(--ink);font:inherit;font-size:10px;font-weight:800;cursor:pointer}
+.job-req-toggle:hover{color:var(--red);border-color:var(--red)}
 .job-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:9px;border-top:1px solid var(--hair)}
 .job-badge{display:inline-block;border:1px solid var(--hair);border-radius:1px;padding:3px 6px;color:var(--muted);font-size:9.5px;line-height:1.3}
 .job-badge.is-full{border-color:var(--green);color:var(--green)}
@@ -449,7 +459,7 @@ body.is-playing .disc{animation-play-state:running}
         <header class="section-head">
           <span class="section-no" aria-hidden="true">01</span>
           <div><p class="kicker">Job Index</p><h2 id="jobsTitle">岗位卡片</h2></div>
-          <p class="section-desc">数据来自 BOSS 上我们看过的岗位卡片与完整 JD；不包含投递状态或私人评估。点「BOSS」打开原岗位。</p>
+          <p class="section-desc">数据来自 BOSS 上我们看过的岗位卡片与完整 JD；不包含投递状态或私人评估。有完整 JD 的岗位展示岗位要求原文（可展开全部）；仅搜索卡片的岗位展示经验、学历门槛并标注「未读取完整 JD」。点「BOSS」打开原岗位。</p>
         </header>
         <div class="filters" role="search">
           <div class="filter-row"><span class="filter-name">城市</span><div class="chips" id="jobCityFilters" role="group" aria-label="按城市筛选"></div></div>
@@ -537,6 +547,6 @@ body.is-playing .disc{animation-play-state:running}
   </div>
 </div>
 <audio id="audio" preload="metadata" playsinline></audio>
-<script src="app.js?v=20270101-three-views"></script>
+<script src="app.js?v=20270101-job-requirements"></script>
 </body>
 </html>
