@@ -9,11 +9,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="TAKEOFF">
-<meta name="description" content="TAKEOFF：多语言技术视频推荐、看过的岗位卡片档案与音乐库。">
+<meta name="description" content="TAKEOFF：多语言技术视频推荐、看过的岗位卡片与小白岗位拆解、长期岗位方向研究、音乐库。">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192-v2.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-v2.png">
-<title>TAKEOFF · 视频、岗位与音乐</title>
+<title>TAKEOFF · 视频、岗位、方向与音乐</title>
 <style>
 :root{
   --paper:#f2ede2;--card:#fbf8f1;--ink:#151610;--ink-soft:#2d2f26;--muted:#6e6b5e;
@@ -41,7 +41,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .brand-name{display:block;font-family:var(--display);font-size:22px;font-weight:900;letter-spacing:.05em;line-height:1}
 .brand-sub{display:block;margin-top:4px;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.2em}
 .modes{display:flex;align-items:center;gap:3px}
-.mode{appearance:none;border:1px solid transparent;background:none;color:var(--muted);font-size:13px;font-weight:800;letter-spacing:.08em;padding:7px 14px;cursor:pointer;border-radius:2px}
+.mode{appearance:none;display:inline-flex;align-items:center;border:1px solid transparent;background:none;color:var(--muted);font-size:13px;font-weight:800;letter-spacing:.08em;padding:7px 14px;cursor:pointer;border-radius:2px;text-decoration:none}
 .mode:hover{color:var(--ink)}
 .mode[aria-selected="true"]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
 .topbar-note{margin-left:auto;font-family:var(--display);font-size:10px;letter-spacing:.18em;color:var(--muted)}
@@ -223,6 +223,13 @@ body.is-playing .vinyl{animation-play-state:running}
 .job-card h3{margin:2px 0 0;font-family:var(--serif);font-size:20px;font-weight:800;line-height:1.35;letter-spacing:-.015em}
 .job-company{margin:0;color:var(--ink-soft);font-size:12.5px;line-height:1.5;font-weight:650}
 .job-meta{margin:0;color:var(--muted);font-size:11.5px;line-height:1.55}
+.job-guide-title{color:inherit;text-decoration:none;border-bottom:1px solid rgba(21,22,15,.3);padding-bottom:1px}
+.job-guide-title:hover{color:var(--red);border-color:var(--red)}
+.job-guide-cta{display:flex;align-items:center;gap:8px;margin-top:2px;padding:8px 10px;border-left:4px solid var(--red);background:var(--ink);color:var(--cream);font-size:10.5px;font-weight:750;line-height:1.4;text-decoration:none;transition:background .14s ease}
+.job-guide-cta:hover{background:var(--red)}
+.job-guide-badge{flex:0 0 auto;font-family:var(--display);font-size:12px;font-weight:900;color:#ffc4b4;letter-spacing:.02em;white-space:nowrap}
+.job-guide-cta:hover .job-guide-badge{color:var(--cream)}
+.job-guide-arrow{margin-left:auto;font-size:13px;line-height:1}
 .job-req{margin-top:2px;padding-top:9px;border-top:1px dashed var(--hair)}
 .job-req-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 8px;margin-bottom:4px}
 .job-req-label{color:var(--ink);font-size:10.5px;font-weight:800;letter-spacing:.06em}
@@ -318,7 +325,7 @@ body.is-playing .disc{animation-play-state:running}
   .brand-name{font-size:19px}
   .brand-sub{display:none}
   .modes{margin-left:auto}
-  .mode{padding:7px 10px;font-size:12px;letter-spacing:.04em}
+  .mode{padding:7px 8px;font-size:11.5px;letter-spacing:.03em}
   .install{order:3;width:100%}
   .wrap{width:calc(100% - 32px)}
   .hero{padding:36px 0 46px}
@@ -378,12 +385,13 @@ body.is-playing .disc{animation-play-state:running}
 <header class="topbar">
   <button class="brand" id="brandLink" type="button" aria-label="返回发现">
     <span class="brand-mark" aria-hidden="true">T</span>
-    <span><span class="brand-name">TAKEOFF</span><span class="brand-sub">视频 · 岗位 · 音乐</span></span>
+    <span><span class="brand-name">TAKEOFF</span><span class="brand-sub">视频 · 岗位 · 方向 · 音乐</span></span>
   </button>
   <nav class="modes" role="tablist" aria-label="频道">
     <button class="mode" id="modeVideos" type="button" role="tab" data-view="videos" aria-selected="true">发现</button>
     <button class="mode" id="modeJobs" type="button" role="tab" data-view="jobs" aria-selected="false">岗位</button>
     <button class="mode" id="modeMusic" type="button" role="tab" data-view="music" aria-selected="false">音乐</button>
+    <a class="mode" href="direction.html" aria-label="岗位方向研究栏目">方向</a>
   </nav>
   <span class="topbar-note">CURATED FOR DEVELOPERS</span>
   <button class="install" id="installBtn" type="button" hidden>安装到桌面</button>
@@ -574,6 +582,6 @@ body.is-playing .disc{animation-play-state:running}
   </div>
 </div>
 <audio id="audio" preload="metadata" playsinline></audio>
-<script src="app.js?v=20270102-job-page-size"></script>
+<script src="app.js?v=20270102-guides-directions"></script>
 </body>
 </html>

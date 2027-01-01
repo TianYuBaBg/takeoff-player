@@ -4,6 +4,7 @@
   const params = new URLSearchParams(location.search);
   const DATA_URL = params.get('data') || 'albums.json';
   const JOBS_URL = 'jobs.json';
+  const GUIDES_URL = 'job-guides.json';
   const RESOURCES_URL = 'language-resources.json';
   const STORAGE_KEY = 'takeoff-player-state-v2';
   const RATES = [0.75, 1, 1.25, 1.5, 1.75, 2];
@@ -28,6 +29,7 @@
   };
 
   let allVideos = [], allMusic = [], allJobs = [], allResources = [], active = null, pendingSeek = null;
+  let jobGuides = {};
   let filter = { lang: '全部', category: '全部', level: '全部', query: '' };
   let jobFilter = { city: '全部', track: '全部', full: '全部', query: '' };
   let jobPage = 1;
@@ -233,11 +235,18 @@
   }
   function jobCardHTML(j) {
     const url = safeUrl(j.url);
+    const guide = jobGuides[j.id];
+    const guideHref = guide && /^guides\/[A-Za-z0-9._-]+\.html$/.test(String(guide.url || '')) ? String(guide.url) : '';
+    const title = esc(j.title || '未命名岗位');
+    const titleHTML = guideHref ? `<a class="job-guide-title" href="${esc(guideHref)}">${title}</a>` : title;
+    const guideMinutes = guide && guide.readingMinutes ? ` · 约 ${esc(guide.readingMinutes)} 分钟` : '';
+    const guideCTA = guideHref ? `<a class="job-guide-cta" href="${esc(guideHref)}"><span class="job-guide-badge">小白拆解${guideMinutes}</span><span>从零看懂这个岗位，准备面试</span><span class="job-guide-arrow" aria-hidden="true">→</span></a>` : '';
     return `<article class="job-card ${trackClass(j.track)}">
       <div class="job-top"><span class="job-track">${esc(j.track || '其他')}</span><span>${esc(j.date || '')}</span></div>
-      <h3>${esc(j.title || '未命名岗位')}</h3>
+      <h3>${titleHTML}</h3>
       <p class="job-company">${esc(j.company || '')}</p>
       <p class="job-meta">${esc(j.city || '城市未标注')}${j.salary ? ' · ' + esc(j.salary) : ''}</p>
+      ${guideCTA}
       ${jobReqHTML(j)}
       <div class="job-foot"><span class="job-badge${j.hasFullJd ? ' is-full' : ''}">${j.hasFullJd ? '有完整 JD' : '仅搜索卡片'}</span>${url ? `<a class="job-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">BOSS <span>↗</span></a>` : ''}</div>
     </article>`;
@@ -310,6 +319,16 @@
         ${url ? `<a class="watch" href="${esc(url)}" target="_blank" rel="noopener noreferrer">开始学习 <span>↗</span></a>` : ''}
       </article>`;
     }).join('');
+  }
+  function loadJobGuides() {
+    fetch(GUIDES_URL, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((data) => {
+      const next = {};
+      (Array.isArray(data.guides) ? data.guides : []).forEach((g) => {
+        if (g && g.job_id && /^guides\/[A-Za-z0-9._-]+\.html$/.test(String(g.url || ''))) next[g.job_id] = g;
+      });
+      jobGuides = next;
+      if (allJobs.length) renderJobs();
+    }).catch(() => { jobGuides = {}; });
   }
   function loadJobs() {
     fetch(JOBS_URL, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((data) => {
@@ -642,6 +661,7 @@
 
   /* ---------- boot ---------- */
   els.jobPageSize.value = String(jobPageSize);
+  loadJobGuides();
   loadJobs();
   loadResources();
   fetch(DATA_URL, { cache: 'no-store' }).then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then((data) => {
