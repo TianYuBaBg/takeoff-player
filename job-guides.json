@@ -1,8 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:28:50+08:00",
-  "count": 1,
+  "updatedAt": "2027-01-02T10:23:33+08:00",
+  "count": 2,
   "guides": [
+    {
+      "job_id": "c0e1ea595f1fbf8f03Nz09m-FlNZ",
+      "title": "高级Java开发零基础拆解：广告平台、高并发与面试差距",
+      "summary": "面向零基础读者拆解上海旺脉科技高级Java开发 JD（40-55K·13薪，5-10年，限定广告行业）：讲清程序化广告、并发/JVM/MySQL/Redis/MQ、学习路线和20道面试题，如实说明零基础及资深Java后端与岗位的差距。本文不保证录用。",
+      "date": "2027-01-02",
+      "url": "guides/c0e1ea595f1fbf8f03Nz09m-FlNZ.html",
+      "readingMinutes": 50,
+      "company": "旺脉科技",
+      "role": "高级java开发",
+      "city": "上海",
+      "salary": "40-55K·13薪"
+    },
     {
       "job_id": "47345819407d4ffa0nNy2NW5EltR",
       "title": "Java开发工程师零基础面试指南：读懂JD与学习路线",

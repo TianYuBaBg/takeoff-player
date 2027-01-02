@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f2ede2">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="面向零基础读者拆解上海旺脉科技高级Java开发 JD（40-55K·13薪，5-10年，限定广告行业）：讲清程序化广告、并发/JVM/MySQL/Redis/MQ、学习路线和20道面试题，如实说明零基础及资深Java后端与岗位的差距。本文不保证录用。">
+<title>高级Java开发零基础拆解：广告平台、高并发与面试差距｜高级java开发 · TAKEOFF</title>
+<link rel="stylesheet" href="../reading.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+  <a class="brand" href="../index.html" aria-label="返回 TAKEOFF 首页"><span class="brand-mark">T</span><span><span class="brand-name">TAKEOFF</span><span class="brand-sub">视频 · 岗位 · 音乐 · 方向 · 创业 · 终身</span></span></a>
+  <nav class="static-nav" aria-label="频道"><a href="../index.html">发现</a><a href="../index.html?view=jobs" aria-current="page">岗位</a><a href="../index.html?view=music">音乐</a><a href="../direction.html">方向</a><a href="../startups.html">创业</a><a href="../lifelong.html">终身</a></nav>
+</header>
+<main class="reading-wrap" id="main">
+
+<div class="reading-head">
+  <p class="kicker">岗位拆解 / FIELD GUIDE · <span>2027-01-02</span></p>
+  <h1>高级Java开发零基础拆解：广告平台、高并发与面试差距</h1>
+  <p class="lede">面向零基础读者拆解上海旺脉科技高级Java开发 JD（40-55K·13薪，5-10年，限定广告行业）：讲清程序化广告、并发/JVM/MySQL/Redis/MQ、学习路线和20道面试题，如实说明零基础及资深Java后端与岗位的差距。本文不保证录用。</p>
+  <div class="reading-actions">
+    <a class="btn btn-ink" href="../index.html?view=jobs">← 返回岗位卡片</a>
+    <span class="reading-meta">约 50 分钟阅读 · 零基础可读</span>
+  </div>
+  <dl class="fact-grid"><div><dt>目标岗位</dt><dd>高级java开发</dd></div><div><dt>公司（存档字段）</dt><dd>旺脉科技</dd></div><div><dt>城市</dt><dd>上海</dd></div><div><dt>月薪</dt><dd>40-55K·13薪</dd></div><div><dt>经验 / 学历</dt><dd>5-10年 / 大专</dd></div><div><dt>方向</dt><dd>研发</dd></div><div><dt>存档日期</dt><dd>2027-01-01</dd></div></dl>
+  <div class="note"><strong>先说明白：</strong>这是一份基于岗位存档 JD 的公开学习拆解，不是招聘方的官方文件，也不能保证通过面试；实际录用取决于岗位硬门槛、你的真实经验与面试表现。文中的练习或小项目请如实说明为练习，不能写成生产工作经历。</div>
+</div>
+<article class="prose">
+<h2>一、先说清楚：读完能做什么，不能保证什么</h2>
+<p>这是一篇岗位拆解与面试准备文档，不是招聘广告或“速成”承诺。依据 2027-01-01 的岗位存档和完整 JD，参考公开文档与视频；不掌握招聘方内部信息，也不掌握读者履历。</p>
+<p>读完可：看懂两条职责、七条资格和门槛；理解程序化广告、并发、JVM、MySQL、Redis、Kafka、RocketMQ、Go、Rust；按路线练习；用 20 题准备表达；对照“约 9 年 Java 后端经验”的情形认清差距。零基础读者也能看清：这不是读完一篇文档就能跨过的门槛。</p>
+<p>不能保证：获得面试或录用；把阅读、视频和练习变成生产经验；替代 5-10 年实践。岗位要求多语言和多项中间件“精通”，且写明“非广告行业工请勿投递”，行业限制需正面核实。公司业务、团队、福利、加班、面试轮次 JD 均未写，本文不猜。</p>
+<blockquote><p>本文是学习与准备资料，不是招聘方官方文件，不构成录用承诺；所有代码、SQL、模拟竞价和压测都只是练习，面试中必须如实标注。</p></blockquote>
+<h2>二、这个高级 Java 岗位在做什么</h2>
+<div class="table-wrap"><table><thead><tr><th>项目</th><th>存档内容</th></tr></thead><tbody><tr><td>岗位名称</td><td>高级java开发（原文大小写）</td></tr><tr><td>公司（存档字段）</td><td>旺脉科技</td></tr><tr><td>城市</td><td>上海</td></tr><tr><td>薪资</td><td>40-55K·13薪</td></tr><tr><td>经验 / 学历</td><td>5-10年 / 大专</td></tr><tr><td>方向</td><td>研发</td></tr><tr><td>信息日期</td><td>2027-01-01（完整 JD 打开时间为 2027-01-02 09:17）</td></tr><tr><td>原岗位链接</td><td><a href="https://www.zhipin.com/job_detail/c0e1ea595f1fbf8f03Nz09m-FlNZ.html" target="_blank" rel="noopener noreferrer">BOSS 直聘岗位页</a></td></tr></tbody></table></div>
+<p>公司仅写“旺脉科技”，本文未核实其工商、业务、产品、团队或融资；名称不能说明业务，JD 里的“程序化广告”和 SSP、DSP、ADX、SDK 才是线索。40-55K·13薪通常理解为月薪区间乘 13 个月；按 13 个月足额简单计算，税前约 52-71.5 万元/年，但月薪构成、绩效、试用期、社保基数和个税需核实，不是保底承诺。</p>
+<p>岗位职责原文两条：1）负责高性能广告平台的设计与开发（涉及 SSP、DSP、ADX、SDK 等业务）；2）提升现有广告系统的性能和稳定性，以应对业务的高速增长。资格七条见第三节。JD 标签含 Golang、JVM、百万计gps、Java、程序化广告、MySQL、Redis、搜索/推荐/广告经验及“非广告行业工请勿投递，谢谢配合~”；标签“百万计gps”与正文“百万级qps”不一致，按正文理解并需确认。</p>
+<p>白话：做广告投放后台。用户触发一次广告展示机会时，系统要在很短时间内决定是否展示、展示哪条、谁出价、如何记账统计；卡顿会影响展示和收入，所以强调性能、稳定性和高并发。“设计+开发”意味着还要参与方案、容量和一致性权衡；“提升现有系统”意味着可能在已有系统上优化排障，但架构、规模、是否重构 JD 未写；团队、值班、Spring 和云等也未写，不推断。“非广告行业…”可能是硬筛或倾向，需确认；“百万级 QPS 优先”是加分项，口径未定义。</p>
+<h2>三、JD 逐条翻译</h2>
+<p>左列是 JD 要点，第二列是白话解释，第三列是据要求推导的常见面试问法（不是旺脉科技真题），第四列是准备方向，最后一列是门槛或需核实处。</p>
+<div class="table-wrap"><table><thead><tr><th>JD 要点</th><th>人话解释</th><th>面试可能怎么问</th><th>准备方向</th><th>门槛与备注</th></tr></thead><tbody><tr><td>负责高性能广告平台的设计与开发（SSP、DSP、ADX、SDK）</td><td>做广告请求、竞价、展示、计费后台，要求低延迟、高吞吐</td><td>讲竞价流程；SSP/DSP/ADX/SDK 区别；怎么估算容量</td><td>程序化广告、并发网络、缓存和数据库</td><td>核心职责；具体业务模块 JD 未写</td></tr><tr><td>提升现有系统性能和稳定性，应对业务高速增长</td><td>在既有系统上找瓶颈、做优化，保高峰可用、数据准确</td><td>接口变慢、CPU 高、Full GC、消息积压怎么查</td><td>性能指标、JVM、MySQL、Redis、MQ、监控与压测</td><td>需真实证据；现有架构、规模、可用性指标 JD 未写</td></tr><tr><td>精通多线程、虚拟线程、高并发、网络通信</td><td>会用并解释线程、锁、线程池、虚拟线程和 NIO/Netty</td><td>线程池参数；锁与 volatile；虚拟线程边界；epoll/Netty</td><td>Java 并发、JDK 21（看项目版本）、网络通信</td><td>“精通”；JDK 版本 JD 未写</td></tr><tr><td>扎实编程基础，精通 Java、Golang，熟悉 Rust</td><td>Java、Go 能独立设计开发，Rust 至少能读懂和参与</td><td>Java 与 Go 对比；goroutine/channel；Rust 所有权</td><td>Java 深入、Go 并发与工程、Rust 基础</td><td>多语言要求高；“熟悉 Rust”低于“精通”</td></tr><tr><td>精通 JVM 调优，能快速定位性能问题</td><td>懂内存、GC、JIT 和工具，能定位并验证修复</td><td>内存区域；GC/G1；CPU 高、内存泄漏怎么查</td><td>GC 日志、jstack/jmap/jstat、JFR、Arthas、压测</td><td>要案例，不能只背参数</td></tr><tr><td>精通 MySQL、Redis、Kafka、RocketMQ 的使用与调优</td><td>索引与事务、缓存与锁、消息可靠性与堆积处理都要会</td><td>索引与 EXPLAIN、MVCC；缓存问题；MQ 可靠性与调优</td><td>四项逐一学习和练习</td><td>四项都“精通”；版本、规模 JD 未写</td></tr><tr><td>对数据敏感，具备独立思考和文献阅读能力</td><td>会看指标、提假设、读官方文档和论文并验证</td><td>如何分析指标异常；读过什么文献、怎么验证</td><td>指标口径、实验思维、官方文档与 JEP</td><td>软门槛，靠具体例子</td></tr><tr><td>责任心强、积极主动、沟通和团队合作好</td><td>对结果负责，主动推进，能讲清问题并协作</td><td>线上协作、意见冲突、任务延期怎么处理</td><td>复盘与表达（用真实经历）</td><td>团队结构 JD 未写</td></tr><tr><td>有百万级 QPS 的开发经验优先</td><td>超大规模流量经验加分，但不是绝对必需</td><td>做过多大流量；怎么压测和扩容</td><td>真实高并发经历；没有就如实说明</td><td>“优先”；QPS 口径 JD 未定义</td></tr></tbody></table></div>
+<p>九条合起来，考的是能否在真实系统里把功能做对、做稳并量化改进，并解释为什么这样做。</p>
+<h2>四、零基础先懂的核心概念</h2>
+<p>下面 11 组概念按“业务、并发与性能、数据与消息、语言、方法”排列。每学一个用三句话自测：解决什么问题、最小例子、代价是什么。视频是 B 站公开课，已核对到具体分P；英语术语的发音和讲解视频见本节末表格。视频只是辅助，不能替代读文档、敲代码和练习表达。</p>
+<h3>4.1 程序化广告：SSP、DSP、ADX、RTB 与 SDK</h3>
+<p>广告位过去靠人工谈价排期；程序化广告用系统和数据自动决定给谁看、值多少钱、展示什么。SSP（供给方平台）站在媒体侧管理广告位、发起请求；DSP（需求方平台）站在广告主侧，按预算、定向和效果决定是否出价及出多少；ADX（广告交易平台）连接买卖双方、组织竞价；RTB（实时竞价）针对单次展示机会出价，程序化广告还包括私有交易等方式；SDK（软件开发工具包）在这里多指 App 内的广告组件，负责请求、展示和上报。</p>
+<p>流程：用户打开 App → SDK 请求 → SSP/媒体 → ADX → 多个 DSP 询价出价 → 选出胜出者返回素材 → SDK 展示并上报曝光、点击、转化 → 计费报表。平台还涉及反作弊、频控、预算、数据与结算，JD 未写旺脉具体做哪块。常用指标有曝光、点击、转化、消耗、eCPM（千次展示等效收入或成本）、CTR（点击率）、CVR（转化率），口径要先确认。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1Tz4y1R7Yc" target="_blank" rel="noopener noreferrer">B站·浅析计算广告《计算广告——程序化广告01 程序化广告定义，价值和交易模式》</a>；<a href="https://www.bilibili.com/video/BV1dX4y1K7zr" target="_blank" rel="noopener noreferrer">B站·浅析计算广告《MKT-API、RTA、RTB相关内容分享》</a>；<a href="https://www.bilibili.com/video/BV1hnKg6cEN6" target="_blank" rel="noopener noreferrer">B站·计算机大白话《什么是SDK》</a>。这些是通用行业资料，不代表旺脉科技的产品或流程。</p>
+<h3>4.2 Java 并发基础</h3>
+<p>多线程像多位服务员同时修改同一本账，会竞态。synchronized 是 JVM 关键字锁，自动释放、可重入；ReentrantLock 是类库锁，须在 finally 中 unlock，支持 tryLock、中断、公平锁和 Condition；锁只保护同一把锁下的临界区。volatile 保证可见性并限制重排，不保证 <code>count++</code> 原子性。CAS 是“当前值等于预期才写入”的乐观并发，Atomic 类基于它，高竞争自旋耗 CPU，ABA 可用带版本号的引用处理。ThreadLocal 给每个线程一份副本，线程池中必须 finally remove，否则串数据或滞留内存。JUC 还有线程池、CountDownLatch、Semaphore、读写锁等；要能解释锁范围、可见性、有序性和死锁。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1Kw411Z7dF?p=5" target="_blank" rel="noopener noreferrer">B站·尚硅谷《大厂必备技术之JUC并发编程》P5 Synchronized复习和案例分析</a>、<a href="https://www.bilibili.com/video/BV1Kw411Z7dF?p=7" target="_blank" rel="noopener noreferrer">P7 Lock接口概述和实现案例</a>、<a href="https://www.bilibili.com/video/BV1Kw411Z7dF?p=22" target="_blank" rel="noopener noreferrer">P22 多线程锁-死锁</a>；<a href="https://www.bilibili.com/video/BV1ar4y1x727?p=63" target="_blank" rel="noopener noreferrer">B站·尚硅谷《JUC全套教程》P63 volatile之两大特性</a>。</p>
+<h3>4.3 线程池与虚拟线程</h3>
+<p>线程池像固定服务员加等候区：复用线程、限制并发。ThreadPoolExecutor 七参数是核心线程数、最大线程数、空闲存活时间、单位、工作队列、线程工厂、拒绝策略；任务先给核心线程，核心满入队，队列满扩到最大，仍满则拒绝。参数按 CPU/I/O 类型、延迟和下游容量定，并监控线程数、队列、拒绝和耗时。</p>
+<p>虚拟线程是 JDK 21 正式特性（JEP 444）：大量轻量线程复用少量 OS 线程，阻塞 I/O 时释放承载线程，适合 I/O 等待为主的高并发，提升吞吐而非单任务速度，不加速 CPU 计算；按设计不应池化，部分阻塞会钉住载体线程，需按版本和库验证。平台线程池仍用于 CPU 任务和限制稀缺资源；JD 未写 JDK 版本。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1Xg4y197DB?p=2" target="_blank" rel="noopener noreferrer">B站·尚硅谷《新版JDK21，深度详解java21虚拟线程新特性》P2 02.JDK21新特性之：虚拟线程</a>；<a href="https://www.bilibili.com/video/BV1Kw411Z7dF?p=36" target="_blank" rel="noopener noreferrer">B站·尚硅谷《大厂必备技术之JUC并发编程》P36 线程池-概述和架构</a>、<a href="https://www.bilibili.com/video/BV1Kw411Z7dF?p=38" target="_blank" rel="noopener noreferrer">P38 线程池-七个参数介绍</a>。官方依据见 <a href="https://openjdk.org/jeps/444" target="_blank" rel="noopener noreferrer">OpenJDK JEP 444</a>。</p>
+<h3>4.4 高并发与性能指标</h3>
+<p>QPS 是每秒查询或请求数，TPS 常指每秒事务数，RT 是响应时间，吞吐量是单位时间处理的量，P99 是 99% 请求的响应时间上界，比平均值更能反映尾部。口径因团队而异，回答先说明定义。利特尔法则：稳定系统中并发数约等于 QPS 乘平均响应时间；1,000 QPS、100 毫秒约 100 并发，100 万 QPS、10 毫秒约 1 万并发。</p>
+<p>高并发需无状态扩展、负载均衡、缓存、异步、限流降级、容量规划和监控；广告还强调延迟预算、超时兜底、预算和频控准确、计费幂等。“百万级 QPS 优先”是加分项；没有真实规模时，要区分“我实际做过的”和“我了解的通用设计”，不能把公司指标或压测数字说成个人成果。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1PpWi6qEMP" target="_blank" rel="noopener noreferrer">B站·计算机大白话《什么是QPS和TPS?》</a>；<a href="https://www.bilibili.com/video/BV1BQS2YtEZ5" target="_blank" rel="noopener noreferrer">B站·楼兰说技术《面试高频题解析：如何设计一个高并发系统，教会一个是一个！》</a>。</p>
+<h3>4.5 网络通信：TCP、NIO、epoll 与 Netty</h3>
+<p>TCP 面向连接、可靠、按字节流传输，需三次握手、通常四次挥手；它不保留消息边界，应用层要用长度字段、分隔符或固定长度设计帧，否则出现粘包和拆包。大量连接可用阻塞线程、NIO 多路复用或事件驱动框架；epoll 让内核维护关注集合、只通知就绪事件，select、poll 每次传入并扫描，各有平台和数量限制。</p>
+<p>Netty 封装 NIO：EventLoop 串行处理多个 Channel 的事件，boss 和 worker 分工，Pipeline 串联编解码和 Handler，ByteBuf 支持池化、堆外内存、切片和组合；耗时阻塞业务必须移出 EventLoop，否则拖住该线程上的连接。Netty 的零拷贝多指缓冲区层面的 slice、composite 或堆外内存，和操作系统 sendfile 不同。JD 只说“网络通信”，未点名 Netty。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1py4y1E7oA?p=2" target="_blank" rel="noopener noreferrer">B站·黑马程序员《Netty全套教程》P2 第1章_01_nio三大组件-channel-buffer</a>、<a href="https://www.bilibili.com/video/BV1py4y1E7oA?p=58" target="_blank" rel="noopener noreferrer">P58 第2章_06-netty入门-eventloop-概述</a>；<a href="https://www.bilibili.com/video/BV1cr4y1671t?p=166" target="_blank" rel="noopener noreferrer">B站·黑马程序员《Redis入门到实战教程》P166 原理篇-22.Redis网络模型-IO多路复用之epoll</a>。</p>
+<h3>4.6 JVM 内存、GC、JIT 与调优</h3>
+<p>JVM 常见区域：堆（对象实例，线程共享，GC 主战场）、虚拟机栈（线程私有调用帧）、程序计数器、方法区或元空间（类元信息）、本地方法栈、直接内存。类加载经加载、验证、准备、解析、初始化；双亲委派默认先父后子，可被自定义加载器打破。GC 从 GC Roots 做可达性分析；分新生代和老年代、Minor GC 和 Full GC；收集器有 Serial、Parallel、CMS、G1、ZGC、Shenandoah 等，版本相关。G1 把堆分成 Region，并发标记并按停顿目标回收，有额外开销，不是“换 G1 就没 GC 问题”。调优先定目标（吞吐或延迟）、建基线、测瓶颈，再提出假设、单变量、压测对比和回滚；工具包括 jstat、jstack、jmap、jcmd、GC 日志、JFR、Arthas。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1Dz4y1A7FB?p=39" target="_blank" rel="noopener noreferrer">B站·尚硅谷《JVM精讲与GC调优教程》P39 39.GC的基本概念</a>、<a href="https://www.bilibili.com/video/BV1Dz4y1A7FB?p=53" target="_blank" rel="noopener noreferrer">P53 53.G1GC</a>、<a href="https://www.bilibili.com/video/BV1Dz4y1A7FB?p=61" target="_blank" rel="noopener noreferrer">P61 61.调优的步骤</a>、<a href="https://www.bilibili.com/video/BV1Dz4y1A7FB?p=69" target="_blank" rel="noopener noreferrer">P69 69.优化案例4：CPU占用很高的排查方案</a>、<a href="https://www.bilibili.com/video/BV1Dz4y1A7FB?p=74" target="_blank" rel="noopener noreferrer">P74 74.Arthas的基本使用</a>。</p>
+<h3>4.7 MySQL：索引、事务、锁与优化</h3>
+<p>InnoDB 常用 B+ 树索引：非叶存键，叶存数据或主键并相连，适合等值、范围和排序。主键索引（聚簇）叶存整行；二级索引叶存主键，查其他列需回表；覆盖索引可免回表；联合索引按最左前缀。索引不是越多越好；函数、隐式转换、前导模糊或优化器判断成本时都可能失效。用 <code>EXPLAIN</code> 看 type、key、rows、Extra，新版可用 <code>EXPLAIN ANALYZE</code> 看实际执行。</p>
+<p>事务 ACID；并发问题有脏读、不可重复读、幻读；隔离级别为读未提交、读已提交、可重复读、串行化。InnoDB 在 RR 下用 MVCC（隐藏字段、undo 版本链、ReadView）减少读写阻塞；当前读用记录锁、间隙锁、临键锁，具体看是快照读还是当前读，以及版本和配置。调优先定位慢 SQL 和等待，看执行计划和数据量，再改 SQL、索引或表结构，必要时分库分表；深分页用延迟关联或游标分页，并在大数据量下验证。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1iq4y1u7vj?p=118" target="_blank" rel="noopener noreferrer">B站·尚硅谷《MySQL数据库入门到大牛》P118 118-聚簇索引、二级索引与联合索引的概念</a>、<a href="https://www.bilibili.com/video/BV1iq4y1u7vj?p=136" target="_blank" rel="noopener noreferrer">P136 136-EXPLAIN的概述与table、id字段剖析</a>、<a href="https://www.bilibili.com/video/BV1iq4y1u7vj?p=164" target="_blank" rel="noopener noreferrer">P164 164-数据并发问题与4种隔离级别</a>、<a href="https://www.bilibili.com/video/BV1iq4y1u7vj?p=183" target="_blank" rel="noopener noreferrer">P183 183-MVCC解决读写问题</a>。</p>
+<h3>4.8 Redis：缓存、锁与高可用</h3>
+<p>Redis 是基于内存的键值库，常用于缓存、分布式锁、计数、排行榜、会话；数据类型有 String、List、Hash、Set、ZSet。命令执行长期以单线程事件循环和 I/O 多路复用为主；Redis 6 起网络 I/O 可多线程，命令执行仍串行，持久化、异步删除等有后台线程，具体看版本。</p>
+<p>缓存模式 cache-aside：读缓存，未命中读库回填，更新库后失效缓存。穿透（查不存在数据）用空值缓存、布隆过滤器、校验限流；击穿（热 key 过期）用互斥重建、逻辑过期、预热；雪崩（大量过期或故障）用 TTL 抖动、多级缓存、高可用、熔断限流降级。一致性通常最终一致，有延迟双删、订阅 binlog 等方案和窗口。持久化 RDB 和 AOF 各有取舍；高可用靠主从、哨兵、Cluster。分布式锁用 <code>SET key token NX PX</code> 抢锁、Lua 比较 token 删除，须处理续期、可重入、GC 停顿、时钟漂移、主从切换丢锁和 fencing token；Redisson 降低难度，但不消除所有问题。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1cr4y1671t?p=38" target="_blank" rel="noopener noreferrer">B站·黑马程序员《Redis入门到实战教程》P38 实战篇-商户查询缓存-04.缓存更新策略</a>、<a href="https://www.bilibili.com/video/BV1cr4y1671t?p=56" target="_blank" rel="noopener noreferrer">P56 实战篇-09.分布式锁-基本原理和不同实现方式对比</a>、<a href="https://www.bilibili.com/video/BV1cr4y1671t?p=105" target="_blank" rel="noopener noreferrer">P105 高级篇-分布式缓存-10.Redis哨兵-哨兵的作用和工作原理</a>、<a href="https://www.bilibili.com/video/BV1cr4y1671t?p=166" target="_blank" rel="noopener noreferrer">P166 原理篇-22.Redis网络模型-IO多路复用之epoll</a>。</p>
+<h3>4.9 Kafka 与 RocketMQ</h3>
+<p>Kafka：消息按 Topic 归类，Topic 分 Partition，Broker 存副本，生产者写、消费者按消费组读；分区内有序、有 offset，分区间不保序；副本、ISR、acks 影响可靠性和吞吐。同一消费组内一个分区同一时刻只由一个消费者处理，消费者数超过分区数通常不再提升并行度；扩分区会改 key 路由。调优常看吞吐、延迟、lag、分区均衡、错误重试、磁盘网络、页缓存、GC、批量和压缩。</p>
+<p>RocketMQ：NameServer 做路由，Broker 存储投递，Topic 下有队列；同步或异步刷盘与复制是可靠性取舍；支持顺序、延迟、事务、过滤、重试、死信消息。事务消息是半消息加本地事务提交或回滚再加回查，用于协调本地事务和发送，不自动保证消费幂等。堆积要看 lag、生产与消费速率、线程、错误重试、下游 RT、GC；加消费者受分区数和下游瓶颈限制，扩分区会改路由和顺序。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1dpuXzSEZN?p=1" target="_blank" rel="noopener noreferrer">B站·GeekHour《30分钟Kafka光速入门，2025年新版Kafka4.0.0教程！》P1 Kafka简介和原理</a>、<a href="https://www.bilibili.com/video/BV1dpuXzSEZN?p=7" target="_blank" rel="noopener noreferrer">P7 搭建和使用Kafka集群</a>；<a href="https://www.bilibili.com/video/BV1cf4y157sz?p=27" target="_blank" rel="noopener noreferrer">B站·尚硅谷《RocketMQ教程丨深度掌握MQ消息中间件》P27 027-数据复制与刷盘策略</a>、<a href="https://www.bilibili.com/video/BV1cf4y157sz?p=67" target="_blank" rel="noopener noreferrer">P67 067-消息堆积与消费延迟及产生原因分析</a>。</p>
+<h3>4.10 Go 与 Rust</h3>
+<p>Go 编译型、带 GC，网络和并发标准库强。goroutine 是由运行时调度的轻量并发单元，channel 是带类型的通信管道，select 多路等待，sync.Mutex、WaitGroup 做同步。GMP：G 是 goroutine、M 是 OS 线程、P 是调度上下文，配合本地队列、work stealing、sysmon 和 netpoll。常见坑是 goroutine 泄漏、关闭 channel 的规则和数据竞态（可用 <code>go test -race</code> 检查）。JD 要“精通 Golang”，不能只背语法。</p>
+<p>Rust 无 GC，用所有权（每值一个所有者）、借用（多个共享借用或一个可变借用，不能悬垂）和生命周期在编译期检查，Send、Sync 约束并发安全；运行时无 GC 停顿，适合低延迟系统编程，但学习曲线高；Rust 也可能有内存泄漏（Rc 循环）或 unsafe 绕过检查。JD 对 Rust 只要求“熟悉”。</p>
+<p><strong>配套视频</strong>：<a href="https://www.bilibili.com/video/BV1ME411Y71o?p=265" target="_blank" rel="noopener noreferrer">B站·尚硅谷《Golang入门到实战教程》P265 263_尚硅谷_goroutine的基本介绍</a>、<a href="https://www.bilibili.com/video/BV1ME411Y71o?p=272" target="_blank" rel="noopener noreferrer">P272 270_尚硅谷_管道基本介绍</a>；<a href="https://www.bilibili.com/video/BV1hp4y1k7SV?p=16" target="_blank" rel="noopener noreferrer">B站·软件工艺师《Rust编程语言入门教程》P16 4.1.2 - 所有权规则、内存与分配</a>、<a href="https://www.bilibili.com/video/BV1hp4y1k7SV?p=18" target="_blank" rel="noopener noreferrer">P18 4.2 - 引用与借用</a>。</p>
+<h3>4.11 性能排查、数据敏感与文献阅读</h3>
+<p>排查通用顺序：确认影响范围、开始时间和最近变更，必要时止损；看指标（QPS、RT、错误率、CPU、内存、GC、线程池、连接池、磁盘、网络、MQ lag）；分层定位（网关、应用、JVM、数据库、缓存、中间件、第三方、网络）；用日志、调用链、线程栈、GC 日志、堆转储、采样剖析取证；修复后验证、复盘补监控。每一步受公司权限和工具限制。</p>
+<p>“对数据敏感”是能定义指标口径、发现异常、提假设并用数据验证；广告里常见曝光、点击、转化、消耗、eCPM、CTR、CVR，要注意回传延迟、归因窗口和作弊。“独立思考、文献阅读”是读 JEP、官方文档、论文后做实验复现并记录条件与局限；例如发现“百万计gps”与“百万级qps”不一致应确认而不是想当然。本节是方法与软技能，未单配视频。</p>
+<h3>英语关键词怎么读（听发音 + 讲解视频）</h3>
+<p><strong>“听发音”是有道词典的朗读音频；“讲解视频”是 B 站公开课的具体分P或整段短视频。</strong> 发音和视频只是辅助，不能代替理解、练习和表达；技术含义以正文和官方文档为准。</p>
+<h4>并发、JVM 与性能</h4>
+<div class="table-wrap"><table><thead><tr><th>英语词（含义）</th><th>听发音</th><th>讲解视频（B站）</th></tr></thead><tbody><tr><td><strong>JVM</strong>（Java 虚拟机）</td><td><a href="https://dict.youdao.com/dictvoice?audio=JVM&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1Dz4y1A7FB?p=3" target="_blank" rel="noopener noreferrer">P3 03.JVM概述内容</a></td></tr><tr><td><strong>GC</strong>（垃圾回收）</td><td><a href="https://dict.youdao.com/dictvoice?audio=GC&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1Dz4y1A7FB?p=39" target="_blank" rel="noopener noreferrer">P39 39.GC的基本概念</a></td></tr><tr><td><strong>synchronized</strong>（同步关键字）</td><td><a href="https://dict.youdao.com/dictvoice?audio=synchronized&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1Kw411Z7dF?p=5" target="_blank" rel="noopener noreferrer">P5 Synchronized复习和案例分析</a></td></tr><tr><td><strong>volatile</strong>（可见性关键字）</td><td><a href="https://dict.youdao.com/dictvoice?audio=volatile&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1ar4y1x727?p=63" target="_blank" rel="noopener noreferrer">P63 volatile之两大特性</a></td></tr><tr><td><strong>CAS</strong>（比较并交换）</td><td><a href="https://dict.youdao.com/dictvoice?audio=CAS&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1ar4y1x727?p=71" target="_blank" rel="noopener noreferrer">P71 CAS之原理简介</a></td></tr><tr><td><strong>ThreadLocal</strong>（线程本地变量）</td><td><a href="https://dict.youdao.com/dictvoice?audio=ThreadLocal&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1ar4y1x727?p=100" target="_blank" rel="noopener noreferrer">P100 ThreadLocal之是什么能干嘛</a></td></tr><tr><td><strong>virtual thread</strong>（虚拟线程）</td><td><a href="https://dict.youdao.com/dictvoice?audio=virtual&amp;type=2" target="_blank" rel="noopener noreferrer">virtual</a> + <a href="https://dict.youdao.com/dictvoice?audio=thread&amp;type=2" target="_blank" rel="noopener noreferrer">thread</a>（整词无音频，拆词听）</td><td><a href="https://www.bilibili.com/video/BV1Xg4y197DB?p=2" target="_blank" rel="noopener noreferrer">P2 02.JDK21新特性之：虚拟线程</a></td></tr><tr><td><strong>QPS</strong>（每秒查询/请求数）</td><td><a href="https://dict.youdao.com/dictvoice?audio=QPS&amp;type=1" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1PpWi6qEMP" target="_blank" rel="noopener noreferrer">什么是QPS和TPS?</a></td></tr><tr><td><strong>throughput</strong>（吞吐量）</td><td><a href="https://dict.youdao.com/dictvoice?audio=throughput&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1Su4y1R7rV" target="_blank" rel="noopener noreferrer">QPS、TPS、RT、吞吐量面试题</a></td></tr><tr><td><strong>epoll</strong>（Linux I/O 多路复用）</td><td><a href="https://dict.youdao.com/dictvoice?audio=epoll&amp;type=1" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1cr4y1671t?p=166" target="_blank" rel="noopener noreferrer">P166 原理篇-22.Redis网络模型-IO多路复用之epoll</a></td></tr><tr><td><strong>Netty</strong>（网络框架）</td><td><a href="https://dict.youdao.com/dictvoice?audio=Netty&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1py4y1E7oA?p=1" target="_blank" rel="noopener noreferrer">P1 Netty-导学</a></td></tr><tr><td><strong>NIO</strong>（非阻塞 I/O）</td><td><a href="https://dict.youdao.com/dictvoice?audio=NIO&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1py4y1E7oA?p=2" target="_blank" rel="noopener noreferrer">P2 第1章_01_nio三大组件-channel-buffer</a></td></tr></tbody></table></div>
+<h4>数据库、缓存、消息与语言</h4>
+<div class="table-wrap"><table><thead><tr><th>英语词（含义）</th><th>听发音</th><th>讲解视频（B站）</th></tr></thead><tbody><tr><td><strong>MySQL</strong>（关系型数据库）</td><td><a href="https://dict.youdao.com/dictvoice?audio=MySQL&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1iq4y1u7vj?p=2" target="_blank" rel="noopener noreferrer">P2 02-为什么使用数据库及数据库常用概念</a></td></tr><tr><td><strong>EXPLAIN</strong>（执行计划）</td><td><a href="https://dict.youdao.com/dictvoice?audio=EXPLAIN&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1iq4y1u7vj?p=136" target="_blank" rel="noopener noreferrer">P136 136-EXPLAIN的概述与table、id字段剖析</a></td></tr><tr><td><strong>transaction</strong>（事务）</td><td><a href="https://dict.youdao.com/dictvoice?audio=transaction&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1iq4y1u7vj?p=161" target="_blank" rel="noopener noreferrer">P161 161-事务的ACID特性与事务的状态</a></td></tr><tr><td><strong>MVCC</strong>（多版本并发控制）</td><td><a href="https://dict.youdao.com/dictvoice?audio=MVCC&amp;type=1" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1iq4y1u7vj?p=183" target="_blank" rel="noopener noreferrer">P183 183-MVCC解决读写问题</a></td></tr><tr><td><strong>Redis</strong>（键值数据库）</td><td><a href="https://dict.youdao.com/dictvoice?audio=Redis&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1cr4y1671t?p=2" target="_blank" rel="noopener noreferrer">P2 基础篇-01.Redis入门课程介绍</a></td></tr><tr><td><strong>cache</strong>（缓存）</td><td><a href="https://dict.youdao.com/dictvoice?audio=cache&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1cr4y1671t?p=35" target="_blank" rel="noopener noreferrer">P35 实战篇-商户查询缓存-01.什么是缓存</a></td></tr><tr><td><strong>sentinel</strong>（哨兵）</td><td><a href="https://dict.youdao.com/dictvoice?audio=sentinel&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1cr4y1671t?p=105" target="_blank" rel="noopener noreferrer">P105 高级篇-分布式缓存-10.Redis哨兵-哨兵的作用和工作原理</a></td></tr><tr><td><strong>Kafka</strong>（消息与流平台）</td><td><a href="https://dict.youdao.com/dictvoice?audio=Kafka&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1dpuXzSEZN?p=1" target="_blank" rel="noopener noreferrer">P1 Kafka简介和原理</a></td></tr><tr><td><strong>RocketMQ</strong>（消息中间件）</td><td><a href="https://dict.youdao.com/dictvoice?audio=RocketMQ&amp;type=1" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1cf4y157sz?p=6" target="_blank" rel="noopener noreferrer">P6 006-RocketMQ发展历程</a></td></tr><tr><td><strong>idempotent</strong>（幂等的）</td><td><a href="https://dict.youdao.com/dictvoice?audio=idempotent&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1cf4y157sz?p=63" target="_blank" rel="noopener noreferrer">P63 063-消费幂等及消息重复场景分析</a></td></tr><tr><td><strong>Golang</strong>（Go 语言）</td><td><a href="https://dict.youdao.com/dictvoice?audio=Golang&amp;type=1" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1ME411Y71o?p=1" target="_blank" rel="noopener noreferrer">P1 001_尚硅谷_Golang可以做什么</a></td></tr><tr><td><strong>goroutine</strong>（Go 轻量并发单元）</td><td><a href="https://dict.youdao.com/dictvoice?audio=goroutine&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1ME411Y71o?p=265" target="_blank" rel="noopener noreferrer">P265 263_尚硅谷_goroutine的基本介绍</a></td></tr><tr><td><strong>channel</strong>（通道）</td><td><a href="https://dict.youdao.com/dictvoice?audio=channel&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1ME411Y71o?p=272" target="_blank" rel="noopener noreferrer">P272 270_尚硅谷_管道基本介绍</a></td></tr><tr><td><strong>Rust</strong>（Rust 语言）</td><td><a href="https://dict.youdao.com/dictvoice?audio=Rust&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1hp4y1k7SV?p=1" target="_blank" rel="noopener noreferrer">P1 1.1 - 简介</a></td></tr><tr><td><strong>ownership</strong>（所有权）</td><td><a href="https://dict.youdao.com/dictvoice?audio=ownership&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1hp4y1k7SV?p=16" target="_blank" rel="noopener noreferrer">P16 4.1.2 - 所有权规则、内存与分配</a></td></tr><tr><td><strong>borrowing</strong>（借用）</td><td><a href="https://dict.youdao.com/dictvoice?audio=borrowing&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1hp4y1k7SV?p=18" target="_blank" rel="noopener noreferrer">P18 4.2 - 引用与借用</a></td></tr></tbody></table></div>
+<h4>广告技术</h4>
+<div class="table-wrap"><table><thead><tr><th>英语词（含义）</th><th>听发音</th><th>讲解视频（B站）</th></tr></thead><tbody><tr><td><strong>SSP</strong>（供给方平台）</td><td><a href="https://dict.youdao.com/dictvoice?audio=SSP&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1Tz4y1R7Yc" target="_blank" rel="noopener noreferrer">程序化广告01：定义、价值和交易模式</a>（交易模式背景）</td></tr><tr><td><strong>DSP</strong>（需求方平台）</td><td><a href="https://dict.youdao.com/dictvoice?audio=DSP&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1ms4y1L7VY" target="_blank" rel="noopener noreferrer">什么是DSP广告？DSP广告投放平台是哪一些？</a></td></tr><tr><td><strong>ADX</strong>（广告交易平台）</td><td><a href="https://dict.youdao.com/dictvoice?audio=ADX&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV14L4y1a77a" target="_blank" rel="noopener noreferrer">ADX广告交易平台广告的交易模式</a></td></tr><tr><td><strong>RTB</strong>（实时竞价）</td><td><a href="https://dict.youdao.com/dictvoice?audio=RTB&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1dX4y1K7zr" target="_blank" rel="noopener noreferrer">MKT-API、RTA、RTB相关内容分享</a></td></tr><tr><td><strong>SDK</strong>（软件开发工具包）</td><td><a href="https://dict.youdao.com/dictvoice?audio=SDK&amp;type=2" target="_blank" rel="noopener noreferrer">听发音</a></td><td><a href="https://www.bilibili.com/video/BV1hnKg6cEN6" target="_blank" rel="noopener noreferrer">什么是SDK</a></td></tr></tbody></table></div>
+<p>发音与视频核对说明：2027-01-02 对表中每个听发音链接发起请求，确认返回 <code>audio/mpeg</code>；QPS、epoll、Golang、MVCC、RocketMQ 使用有道 <code>type=1</code>，其余单列词使用 <code>type=2</code>；<code>virtual thread</code> 整词无音频，拆成 <code>virtual</code> 与 <code>thread</code>。<code>G1</code>、<code>distributed lock</code>、<code>transactional message</code>、<code>programmatic advertising</code> 等未取得可用的整词音频，未在表中单列，正文用中文解释。视频通过 B 站公开视频信息接口核对了标题、UP 主和分P名称；均为公开视频，未下载或转存；分P可能调整或下架，如打不开，请在对应 UP 主主页按标题查找。发音和视频只是辅助，不等于掌握。</p>
+<h2>五、学习与练习路线</h2>
+<p>时间只是量级估计，因人而异；练习作品都必须标注“练习/demo”，不能写成生产经历。</p>
+<h3>5.1 零基础路线</h3>
+<p>零基础可按“Java 基础（数周）→ 并发与 JVM（数周至数月）→ SQL 与 Redis（数周至数月）→ Web、Netty 与消息（数周至数月）→ 性能与广告（数月至更久）→ 求职面试”推进；每阶段留下可运行的 demo、README 和测试或复盘记录，时间仅供参考。</p>
+<p>零基础到“高级 Java”不是这些时间之和；高级岗位通常需要在真实团队中多年承担设计、优化、故障和协作责任，还要有广告行业经验。</p>
+<h3>5.2 如果已有约 9 年 Java 后端经验：与这个岗位的真实差距</h3>
+<p>本文不掌握任何读者履历，以下按“约 9 年 Java 后端经验”这一情形做条件分析，请自行核对，不是对个人的评价。年限不等于能力；9 年业务系统开发可能让你熟悉 Java、数据库和线上协作，但本 JD 的行业、多语言、规模和调优要逐项用证据核对。</p>
+<div class="table-wrap"><table><thead><tr><th>维度</th><th>JD 要求</th><th>真实差距或风险</th><th>可行动作</th></tr></thead><tbody><tr><td>广告行业</td><td>非广告行业请勿投递；程序化广告；搜索/推荐/广告经验</td><td>没有广告、搜索、推荐或实时竞价经历是筛选风险，背概念不能消除</td><td>先确认自己的经历；读行业资料、做模拟竞价；没有就优先不卡行业的岗位，或如实沟通并接受被筛</td></tr><tr><td>规模与高并发</td><td>高并发；百万级 QPS 优先</td><td>9 年经验不等于百万级 QPS；要说清峰值、接口、机器数、延迟和个人贡献</td><td>整理 1-2 个真实量化案例；补容量估算、压测和瓶颈分析；没有百万级就写实际量级</td></tr><tr><td>语言</td><td>Java、Golang 精通，Rust 熟悉</td><td>Go 的生产经验、Rust 的熟悉度常是短板</td><td>用 Go 重写小服务并压测；读完 Rust 所有权、借用和并发并写练习；不凭语法称“精通 Go”</td></tr><tr><td>JVM 调优</td><td>精通 JVM 调优，快速定位性能问题</td><td>能否独立读 GC 日志、线程栈、堆转储并做对照实验？有无可复述案例？</td><td>本地复现 OOM、CPU 高、Full GC，用 jstat、jstack、jmap、Arthas 留证据；生产操作需权限和评估</td></tr><tr><td>中间件</td><td>MySQL、Redis、Kafka、RocketMQ 使用与调优</td><td>是否调过参、定位过慢 SQL、缓存击穿、热 key、消息堆积或消费 lag？</td><td>每项整理一个“现象—证据—根因—改动—结果”案例；缺少的搭本地环境练习</td></tr></tbody></table></div>
+<p>9 年 Java 后端是资产，但不能自动换成“广告行业 + Go/Rust + 百万级 QPS + 四项中间件精通”的组合。若广告行业是硬门槛，越早确认口径越好；不要虚构行业经历或流量数字。</p>
+<h3>5.3 可以做的练习项目（全部标注练习）</h3>
+<p>可做三类练习：模拟竞价 demo（本地实现请求、出价、胜出、计费并压测，不是 RTB 生产系统）；平台线程池与虚拟线程处理 1 万个模拟 I/O 和 CPU 任务的对比实验；10 万级数据的索引和深分页对比、缓存空值或热点过期模拟，以及本地 Kafka 或 RocketMQ 的突增、重复消息、lag 和死信实验。</p>
+<p>练习数字只描述当时的本地环境；面试时写清机器、版本、数据量、方法和局限，不说成生产经验。</p>
+<h2>六、面试题与答法（20 题）</h2>
+<p>以下 20 题按知识域分组，是根据 JD 与常见高级 Java 面试范围整理的练习，不是旺脉科技真题。答题先给结论，再解释原理，再举真实例子（练习就说是练习），最后说边界和取舍；第 19 题给出无相关经验时的话术。</p>
+<h3>6.1 并发与 JVM（第 1-5 题）</h3>
+<h4>第 1 题：线程池的核心参数和执行流程是什么？线上怎么设置？</h4>
+<p><strong>白话理解</strong>：固定服务员加等候区，复用线程并限制同时处理的任务数。</p>
+<p><strong>答题骨架</strong>：ThreadPoolExecutor 七参数：核心线程数、最大线程数、空闲存活时间、时间单位、工作队列、线程工厂、拒绝策略。流程：核心线程→队列→扩到最大→拒绝（抛异常、调用者执行、丢弃、丢弃最旧）。按 CPU/I/O 类型、延迟和下游容量压测定，监控线程、队列、拒绝和耗时。</p>
+<p><strong>常见追问或陷阱</strong>：Executors 快捷工厂的无界队列或无界线程风险；核心线程能否超时回收；submit 与 execute 的异常差异；虚拟线程不应池化。</p>
+<h4>第 2 题：synchronized、ReentrantLock、volatile、CAS 和 ThreadLocal 分别是什么？</h4>
+<p><strong>白话理解</strong>：锁让线程排队进入临界区；volatile 只保可见性和一定有序性；CAS 先比较再改；ThreadLocal 给每个线程副本。</p>
+<p><strong>答题骨架</strong>：synchronized 是关键字锁，自动释放、可重入；ReentrantLock 需 finally unlock，支持 tryLock、中断、公平锁和 Condition。volatile 不保证 <code>count++</code> 原子性。CAS 用 Atomic 类，高竞争自旋耗 CPU，ABA 用版本号处理，热点用 LongAdder。ThreadLocal 的键是 ThreadLocal 对象、值是线程副本，线程池中用完必须 remove。</p>
+<p><strong>常见追问或陷阱</strong>：换锁对象会失效；volatile 不能替代锁；锁升级细节随 JDK 版本；死锁的四个条件和线程栈排查。</p>
+<h4>第 3 题：虚拟线程能解决什么？和线程池、Go goroutine 有什么区别？</h4>
+<p><strong>白话理解</strong>：JDK 21 正式特性；大量轻量线程复用少量 OS 线程，阻塞 I/O 时释放承载线程。</p>
+<p><strong>答题骨架</strong>：平台线程约 1:1 OS 线程，成本高；虚拟线程由 JVM 调度（JEP 444），适合 I/O 等待为主的高并发，提升吞吐而不加速 CPU 计算；不应池化，用信号量限制下游并发；部分阻塞会钉住载体，需按版本和库验证。Go goroutine 同为运行时调度，但语言和调度器不同。</p>
+<p><strong>常见追问或陷阱</strong>：JDK 8、11、17 不能直接用；框架兼容和压测；不要神化；没有实测就说没有。</p>
+<h4>第 4 题：JVM 运行时数据区、类加载、GC 和 G1 是什么？</h4>
+<p><strong>白话理解</strong>：JVM 管理堆、栈等内存；类加载生成类定义；GC 回收不可达对象。</p>
+<p><strong>答题骨架</strong>：区域有堆（对象，共享）、虚拟机栈（调用帧，私有）、程序计数器、方法区或元空间、本地方法栈、直接内存。类加载经加载、验证、准备、解析、初始化；双亲委派先父后子，可自定义打破。GC 用可达性分析；收集器有 Serial、Parallel、CMS、G1、ZGC、Shenandoah 等，版本相关。G1 按 Region 管理，并发标记并按停顿目标回收，有额外开销。JIT 编译热点代码；逃逸分析可能栈上分配、标量替换、锁消除，取决于版本和代码。</p>
+<p><strong>常见追问或陷阱</strong>：方法区不等于永久代；元空间用本地内存；CMS 在新 JDK 已不推荐或移除；G1 不等于低延迟保证；类卸载条件。</p>
+<h4>第 5 题：线上 CPU 飙高或频繁 Full GC，怎么排查？怎么理解 JVM 调优？</h4>
+<p><strong>白话理解</strong>：先看范围和最近变更，必要时止损；再测指标、分层找根因。</p>
+<p><strong>答题骨架</strong>：CPU 高：top 或 pidstat 找进程，再找热点线程，jstack 看栈，区分计算、GC、锁、序列化、死循环；配合 jstat、GC 日志、JFR、async-profiler、Arthas。内存或 Full GC：GC 日志、jmap 直方图或堆转储（评估停顿）、大对象、缓存、连接、元空间。调优：定目标→基线→瓶颈→假设→单变量→压测对比→灰度或回滚，参数最后。</p>
+<p><strong>常见追问或陷阱</strong>：生产抓转储需权限、评估停顿并脱敏；“CPU 不高但慢”可能是锁、下游、线程池、数据库或 GC；不要编案例。</p>
+<h3>6.2 网络与高并发（第 6-8 题）</h3>
+<h4>第 6 题：TCP 粘包是什么？select、poll、epoll 有何区别？Netty 的线程模型是什么？</h4>
+<p><strong>白话理解</strong>：TCP 是字节流，不保留消息边界；epoll 让单线程等大量连接；Netty 是封装 NIO 的事件驱动框架。</p>
+<p><strong>答题骨架</strong>：粘包用长度字段、固定长度或分隔符，Netty 可用 LengthFieldBasedFrameDecoder 等。select、poll 每次传入并扫描文件描述符；epoll 在内核维护兴趣列表、只返回就绪，适合大量连接，有 LT/ET；多路复用是就绪通知，不是完全异步 I/O。Netty 的 boss 接连接、worker 读写，每个 Channel 绑定一个 EventLoop 串行处理多个 Channel 事件；Pipeline 编排编解码与 Handler，ByteBuf 支持池化、堆外和切片；阻塞业务必须移出 EventLoop。</p>
+<p><strong>常见追问或陷阱</strong>：epoll 不一定更快；TCP 粘包不是 bug；Netty 零拷贝与 sendfile 不同；Netty 不总优于 Tomcat；Netty 线程数怎么设。</p>
+<h4>第 7 题：QPS、TPS、RT、吞吐量和 P99 是什么？怎么估算容量？</h4>
+<p><strong>白话理解</strong>：它们是描述性能和容量的不同侧面，先说明口径。</p>
+<p><strong>答题骨架</strong>：QPS 是每秒请求数，TPS 常指每秒事务数，RT 是响应时间，吞吐量是单位时间处理的量，P99 是 99% 请求的响应时间上界。稳定系统并发数约等于 QPS 乘平均 RT：1,000 QPS、100 毫秒约 100 并发；100 万 QPS、10 毫秒约 1 万并发。容量还看峰值与均值、增长、冗余和瓶颈；压测观察 RT、错误率、CPU、内存、GC、连接池、数据库、缓存和下游。</p>
+<p><strong>常见追问或陷阱</strong>：平均 RT 掩盖尾部延迟；QPS 和 TPS 定义因团队而异；QPS 高不代表健康；百万 QPS 的口径要问清。</p>
+<h4>第 8 题：如何设计高并发系统？放到广告竞价场景要注意什么？</h4>
+<p><strong>白话理解</strong>：高并发是分层取舍；广告竞价要毫秒级决策，并保证预算、频控和计费准确。</p>
+<p><strong>答题骨架</strong>：先定约束（流量、延迟、可用性、一致性、合规）→ 负载均衡→网关（鉴权、限流、路由）→无状态服务→缓存→异步 MQ→数据库（索引、读写分离、分库分表、热路径避开数据库）→监控、日志、链路和预案。广告还要加：超时与不出价降级、多 DSP 并发询价、预算频控的原子性与最终一致、计费幂等、反作弊、回传延迟。无生产经验就说明这是通用框架和练习。</p>
+<p><strong>常见追问或陷阱</strong>：限流、熔断、降级的区别；缓存一致性；不能只加机器；具体数字要真实，没有就说没有。</p>
+<h3>6.3 数据库与缓存（第 9-13 题）</h3>
+<h4>第 9 题：为什么 MySQL 用 B+ 树？聚簇索引、二级索引、覆盖索引和最左前缀是什么？</h4>
+<p><strong>白话理解</strong>：索引像目录；B+ 树适合磁盘上的范围查找和排序。</p>
+<p><strong>答题骨架</strong>：B+ 树叶存数据或主键并相连，非叶存键，树低则 I/O 少；聚簇索引叶存整行，二级索引叶存主键，查其他列要回表；覆盖索引免回表；联合索引按最左前缀，范围条件之后的列通常难定位。索引占空间、增加写入成本；对索引列做函数、隐式转换、前导模糊等会使索引失效。</p>
+<p><strong>常见追问或陷阱</strong>：主键过长或频繁更新；随机主键与自增主键的页分裂差异要具体分析；索引不是越多越好。</p>
+<h4>第 10 题：一条 SQL 变慢了，如何用 EXPLAIN 定位和优化？</h4>
+<p><strong>白话理解</strong>：先找慢 SQL，再看执行计划和数据分布，改完用数据对比。</p>
+<p><strong>答题骨架</strong>：用慢日志、监控或调用链找 SQL；EXPLAIN 看 type、key、key_len、rows、filtered、Extra（Using index/where、filesort、temporary、index condition），新版可用 EXPLAIN ANALYZE 看实际执行。检查全表扫描、回表多、排序分组、JOIN 顺序、SELECT *、深分页。顺序是 SQL 改写→索引→表结构或冷热分离→架构扩展；在接近真实的数据量验证并保留回滚。</p>
+<p><strong>常见追问或陷阱</strong>：走索引不一定快；小表全扫可能更优；rows 是估算值；统计信息会过期；深分页用延迟关联或游标分页。</p>
+<h4>第 11 题：事务隔离级别有哪些？MVCC 和 InnoDB 的锁怎么配合？</h4>
+<p><strong>白话理解</strong>：事务是不可分割的操作组；隔离级别决定并发事务的可见性；MVCC 提供版本读，锁处理当前读和写冲突。</p>
+<p><strong>答题骨架</strong>：ACID；脏读、不可重复读、幻读；读未提交、读已提交、可重复读、串行化四级。InnoDB 在可重复读下用隐藏字段、undo 版本链和 ReadView 实现 MVCC；RC 与 RR 的 ReadView 时机不同（每条语句还是事务第一次快照读）。普通 SELECT 是快照读；SELECT ... FOR UPDATE、UPDATE、DELETE 是当前读，使用记录锁、间隙锁、临键锁；间隙锁和临键锁降低幻读，也增加锁冲突和死锁。应用要读死锁日志、统一加锁顺序、缩短事务。</p>
+<p><strong>常见追问或陷阱</strong>：RR 的快照读与当前读要分开讲；间隙锁何时加；隔离越低不一定越好；大事务的危害。</p>
+<h4>第 12 题：Redis 为什么快？它是单线程的吗？持久化怎么选？</h4>
+<p><strong>白话理解</strong>：Redis 是内存键值库，常用于缓存、分布式锁、计数、排行榜和会话。</p>
+<p><strong>答题骨架</strong>：快因是内存访问、高效数据结构、I/O 多路复用和单线程命令执行避免锁竞争。Redis 6 起网络 I/O 可多线程，命令执行仍串行，持久化等有后台线程。RDB 是快照，恢复快但可能丢最近数据；AOF 记录写命令，更完整但文件大、恢复慢，appendfsync 有每次、每秒、由操作系统决定三种策略；可混用。高可用有主从、哨兵和 Cluster；按 RPO/RTO 选择。</p>
+<p><strong>常见追问或陷阱</strong>：fork 和写时复制的开销；大 key、热 key；“单线程”说法要修正；AOF 与 RDB 的取舍。</p>
+<h4>第 13 题：缓存穿透、击穿、雪崩和一致性问题怎么处理？分布式锁和高可用呢？</h4>
+<p><strong>白话理解</strong>：缓存是数据库前的小抄；没有、过期或大面积失效会让请求涌向数据库；分布式锁让多个实例互斥。</p>
+<p><strong>答题骨架</strong>：穿透→空值缓存短 TTL、布隆过滤器、校验限流；击穿→互斥重建、逻辑过期、预热；雪崩→TTL 抖动、多级缓存、高可用、熔断降级。一致性用 cache-aside：更新数据库后删缓存，必要时延迟双删或订阅 binlog；都有窗口，要说明业务能接受多长时间的旧数据。分布式锁用 <code>SET key token NX PX</code> 抢锁、Lua 比较删除，要处理续期、可重入、GC 停顿、时钟漂移和主从切换丢锁；关键操作可考虑数据库唯一约束、事务或 fencing token。</p>
+<p><strong>常见追问或陷阱</strong>：先删缓存还是先改数据库；延迟双删不保证强一致；布隆过滤器“可能存在或一定不存在”；Redisson 解决什么、没解决什么；哨兵与 Cluster 的区别。</p>
+<h3>6.4 消息队列（第 14-16 题）</h3>
+<h4>第 14 题：Kafka 和 RocketMQ 的架构有什么不同？怎么选型？</h4>
+<p><strong>白话理解</strong>：两者都是分布式消息中间件；Kafka 强在事件流和高吞吐，RocketMQ 的业务特性更丰富。</p>
+<p><strong>答题骨架</strong>：Kafka 的 Topic 分为 Partition，Broker 存副本，生产者和消费组协调，消息按 offset 消费，分区内有序；消费者数超过分区数通常不再提升并行度，扩分区会改 key 路由。RocketMQ 的 NameServer 做路由，Broker 存储投递，Topic 下有队列；同步或异步刷盘与复制是取舍；支持顺序、延迟、事务、过滤、重试和死信消息。两者都能高吞吐高可用，快慢取决于版本、配置、硬件和用法；选型看业务语义、生态、团队经验和运维。</p>
+<p><strong>常见追问或陷阱</strong>：Kafka 为什么吞吐高（顺序写、页缓存、批量、压缩、副本并行）；两种事务消息的区别；MQ 与 RPC 的区别；顺序的代价。</p>
+<h4>第 15 题：如何保证消息不丢、不重复、有序？事务消息的原理是什么？</h4>
+<p><strong>白话理解</strong>：生产、Broker、消费三段都可能丢或重复；恰好一次要靠全链路和业务设计，不是打开一个开关。</p>
+<p><strong>答题骨架</strong>：不丢：生产端同步或回调、重试、合适 acks 或事务；Broker 有副本、刷盘和确认；消费端手动确认，业务成功后再提交位点。不重：多数为至少一次，消费端幂等（唯一键加去重表、状态机或版本）；生产端可用本地事务表、outbox 或事务消息。有序：Kafka 用同一 key 进同一分区；RocketMQ 用顺序消息，同一业务键进同一队列并顺序消费；加分区或并行会牺牲顺序。RocketMQ 事务消息：半消息→本地事务→提交或回滚→回查本地事务状态。</p>
+<p><strong>常见追问或陷阱</strong>：Kafka exactly-once 与 RocketMQ 事务消息不是同一层面；自动提交位点可能丢消息；去重表并发；重试和死信队列的用法。</p>
+<h4>第 16 题：消息大量堆积怎么排查和处理？</h4>
+<p><strong>白话理解</strong>：进得长期比出得快；先分是生产突增还是消费变慢。</p>
+<p><strong>答题骨架</strong>：看 lag、生产与消费速率、实例和线程、错误重试和死信、下游 RT、CPU、GC、数据库、网络；检查线程不足、单条慢、未批量、下游限流、锁竞争、重试风暴、消费者多于分区、掉线重平衡。短期在分区允许内扩消费者、优化消费逻辑、批量、限流、隔离坏消息；长期做容量规划、分区和副本设计、监控告警、压测演练。加消费者不一定提速。</p>
+<p><strong>常见追问或陷阱</strong>：扩分区会改 key 路由和顺序；能否跳过消息看业务；先恢复还是先查根因按风险定；消费幂等和重放能力。</p>
+<h3>6.5 Go、Rust 与综合（第 17-20 题）</h3>
+<h4>第 17 题：goroutine、channel 和 GMP 是什么？Rust 的所有权和借用解决什么问题？</h4>
+<p><strong>白话理解</strong>：goroutine 是 Go 的轻量并发单元，channel 用于通信和同步；Rust 用所有权、借用和生命周期在编译期保证内存安全。</p>
+<p><strong>答题骨架</strong>：Go 用 <code>go</code> 启动 goroutine；channel 有缓冲和无缓冲，关闭后不能再发送，接收得零值；select 处理多个 channel，WaitGroup 或 Mutex 做同步，注意 goroutine 泄漏和 <code>go test -race</code>。GMP 中 G 是 goroutine、M 是 OS 线程、P 是调度上下文，配合本地队列、work stealing、sysmon 和 netpoll。Rust 值有唯一所有者，离开作用域释放；<code>&amp;T</code> 可有多个共享借用，<code>&amp;mut T</code> 同一作用域只能一个且不能与共享借用共存；生命周期防悬垂；Send、Sync 约束并发；无 GC 停顿但学习曲线高，Rc 循环可泄漏，unsafe 可绕过检查。</p>
+<p><strong>常见追问或陷阱</strong>：goroutine 泄漏的原因（channel 无人接收、无限循环、未关闭的 ticker）；关闭 channel 的规则；不要硬套 GMP 到虚拟线程；Rust 不是毫无内存问题；“熟悉 Rust”要如实说范围。</p>
+<h4>第 18 题：程序化广告里 SSP、DSP、ADX、RTB、SDK 分别是什么？一次竞价怎么走？</h4>
+<p><strong>白话理解</strong>：SSP 代表供给，DSP 代表需求，ADX 撮合，RTB 按每次展示实时竞价，SDK 在客户端请求、展示和上报。</p>
+<p><strong>答题骨架</strong>：用户打开 App→SDK 请求→SSP 或媒体→ADX→多个 DSP 询价出价→选出胜出者返回素材→SDK 展示并上报曝光、点击、转化→计费报表。程序化广告不止 RTB，还有私有交易；平台还有投放、数据、反作弊和结算；各公司对 SSP、DSP、ADX 的边界和 SDK 能力不同，JD 未写旺脉产品，面试以对方业务为准。指标有曝光、点击、转化、eCPM、CTR、CVR，口径先确认。</p>
+<p><strong>常见追问或陷阱</strong>：RTB 延迟与超时；预算和频控准确；作弊流量；没有广告经验不要背熟术语就冒充做过。</p>
+<h4>第 19 题：JD 写“非广告行业请勿投递”和“百万级 QPS 优先”，没有相关经验怎么回答？</h4>
+<p><strong>白话理解</strong>：这是诚实与匹配度的问题，不是话术；可展示可迁移能力但不能造假，也要接受可能被筛掉。</p>
+<p><strong>答题骨架</strong>：先如实说“没有广告行业经验”或“没有百万级 QPS 生产经验”；讲真实项目的规模、指标、角色、结果（没有数字就说明原因）；展示准备，如竞价流程、模拟竞价、压测、JVM、MySQL、Redis、MQ 实验，并区分通用设计与生产验证；说明计划；若行业是硬门槛就尊重筛选。用 STAR 讲真实问题，练习要标注。</p>
+<p><strong>常见追问或陷阱</strong>：“最大不足”“为什么选你”“没广告经验怎么保证”；不要承诺“三个月做到百万 QPS”；不要把练习说成工作。</p>
+<h4>第 20 题：怎么体现“对数据敏感、独立思考和文献阅读”？举一个读资料并验证的例子。</h4>
+<p><strong>白话理解</strong>：面试官想听你如何定义问题、找证据、验证假设，而不是罗列读过的书名。</p>
+<p><strong>答题骨架</strong>：按“问题—资料—实验—结论与局限”讲。例：读 JEP 444，问“虚拟线程是否让接口都变快”，对比模拟 I/O 和 CPU 任务，记录耗时、CPU、内存，结论是提升 I/O 等待吞吐、不加速 CPU、不池化，并需验证 JDK 版本与库；说明本地小规模局限。数据例子：发现指标口径不一致，先查定义，再按不同口径计算，定位重试、延迟上报或过滤条件。真实案例不泄露前雇主或客户信息。</p>
+<p><strong>常见追问或陷阱</strong>：别列没读过的论文；会追问结论、条件和反例；独立思考不是固执；注意保密和脱敏。</p>
+<h2>七、代码与 SQL 小例子（仅练习）</h2>
+<p>下面三段都是帮助理解的练习材料，不是生产代码，也不代表该岗位真实代码。重点不是照抄，而是能逐行解释，再改一个点观察变化。</p>
+<h3>7.1 Java：平台线程池与虚拟线程的耗时对比（需要 JDK 21 及以上）</h3>
+<div class="code-wrap"><div class="code-lang">java</div><pre><code>import java.time.Duration;
+import java.time.Instant;
+import java.util.concurrent.Executors;
+import java.util.stream.IntStream;
+
+public class ThreadPoolVsVirtualDemo {
+    static final int TASKS = 10_000;
+    static final long WAIT_MILLIS = 50;
+
+    public static void main(String[] args) throws Exception {
+        Instant start = Instant.now();
+        try (var pool = Executors.newFixedThreadPool(200)) {
+            IntStream.range(0, TASKS).forEach(i -&gt; pool.submit(() -&gt; {
+                try {
+                    Thread.sleep(WAIT_MILLIS);
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                }
+                return i;
+            }));
+        } // close() 会等待已提交任务完成
+        System.out.println("平台线程池耗时(ms): " + Duration.between(start, Instant.now()).toMillis());
+
+        start = Instant.now();
+        try (var executor = Executors.newVirtualThreadPerTaskExecutor()) {
+            IntStream.range(0, TASKS).forEach(i -&gt; executor.submit(() -&gt; {
+                Thread.sleep(WAIT_MILLIS);
+                return i;
+            }));
+        }
+        System.out.println("虚拟线程耗时(ms): " + Duration.between(start, Instant.now()).toMillis());
+    }
+}</code></pre></div>
+<p>说明：保存为 <code>ThreadPoolVsVirtualDemo.java</code>，用 JDK 21 及以上执行 <code>javac ThreadPoolVsVirtualDemo.java</code> 和 <code>java ThreadPoolVsVirtualDemo</code>。前一段用 200 个平台线程处理 1 万个睡眠 50 毫秒的任务，后一段每个任务用一个虚拟线程，睡眠模拟 I/O 等待。它通常展示虚拟线程在等待型任务上的吞吐优势，但耗时受机器影响，不能当生产压测数据；把睡眠换成 CPU 计算再测，会发现线程更多并不会让计算变快。JDK 19、20 的虚拟线程是预览特性，JDK 21 才正式交付（JEP 444）。</p>
+<h3>7.2 SQL：广告事件表、联合索引与执行计划</h3>
+<div class="code-wrap"><div class="code-lang">sql</div><pre><code>CREATE TABLE practice_ad_events (
+    id BIGINT PRIMARY KEY,
+    campaign_id BIGINT NOT NULL,
+    event_type VARCHAR(16) NOT NULL,
+    occurred_at DATETIME(3) NOT NULL,
+    cost_micros BIGINT NOT NULL,
+    KEY idx_practice_ad_events_campaign_time (campaign_id, occurred_at)
+);
+
+-- 仅练习：查询某广告计划某天的点击事件，按时间倒序取前 50 条
+EXPLAIN
+SELECT id, occurred_at, cost_micros
+FROM practice_ad_events
+WHERE campaign_id = 1001
+  AND event_type = 'CLICK'
+  AND occurred_at &gt;= '2027-01-01 00:00:00'
+  AND occurred_at &lt;  '2027-01-02 00:00:00'
+ORDER BY occurred_at DESC
+LIMIT 50;</code></pre></div>
+<p>说明：表名、字段和索引名都带 practice 前缀，表示练习表。联合索引 <code>(campaign_id, occurred_at)</code> 支持按计划和时间范围读取，event_type 在定位到的行上再过滤；是否改成 <code>(campaign_id, event_type, occurred_at)</code> 要看数据分布和查询模式，需用真实感的数据量和 EXPLAIN 对比。<code>cost_micros</code> 用整数存最小货币单位，是广告计费避免浮点误差的一种做法，但精度、币种和幂等规则按业务设计。真实表还要考虑分区、归档、唯一约束、事务边界和写入压力。</p>
+<h3>7.3 Redis：加锁与安全删除的演示</h3>
+<div class="code-wrap"><div class="code-lang">bash</div><pre><code># 仅练习：在单机 Redis 上演示加锁与安全删除（不是完整的生产锁实现）
+SET lock:campaign:1001 token-7f3a NX PX 5000
+
+# 只有持有者 token 匹配时才删除，避免误删他人的锁
+EVAL "if redis.call('get', KEYS[1]) == ARGV[1] then return redis.call('del', KEYS[1]) else return 0 end" 1 lock:campaign:1001 token-7f3a</code></pre></div>
+<p>说明：<code>NX</code> 表示键不存在才设置，<code>PX 5000</code> 表示 5 秒后过期，<code>token-7f3a</code> 应换成每个持有者唯一的随机值。第二条用 Lua 把“比较并删除”做成原子操作，避免判断后被别人改掉。这只演示基本思想，没有处理超时续期、可重入、客户端重试、主从故障切换和 fencing token，不能直接当生产锁使用。</p>
+<h2>八、面试前检查清单、进一步资源与边界</h2>
+<h3>面试前检查清单</h3>
+<p>每一项以“我能做到、能举例”为标准，而不是“我看过”。</p>
+<ul><li>能解释两条职责、七条资格和一次程序化广告的请求、竞价、展示、上报流程，知道硬门槛、优先项和 JD 未写的信息；能说明线程池、锁、CAS、ThreadLocal、虚拟线程的适用条件和代价，并诚实说明项目 JDK 版本。</li><li>能用 EXPLAIN 分析练习 SQL；能说明 MVCC、隔离级别与锁的关系；能讲清 Redis 缓存三类问题、分布式锁风险和高可用，以及 Kafka、RocketMQ 的可靠性、顺序、幂等和堆积处理。</li><li>有一个可运行的练习作品（如虚拟线程对比或模拟竞价 demo），能说清解决的问题、测试方法、结果和局限，并提供代码、README 和测试记录；能如实说清真实项目的规模、负责部分和量化结果，不把团队成果或练习说成个人生产成果。</li><li>准备好“没有广告行业或百万级 QPS 经验”的如实回答和备选计划；准备关于岗位模块、JDK、Go、Rust、系统规模、团队、值班、面试流程、13 薪构成和试用期的反问。</li><li>面试只讲真实经历，不泄露前雇主或客户数据。</li></ul>
+<h3>进一步学习资源</h3>
+<p>以下链接在 2027-01-02 实际访问核验，内容和版本会变化，以官方最新文档为准；视频链接见第四节和术语表。</p>
+<ul><li><a href="https://docs.oracle.com/en/java/" target="_blank" rel="noopener noreferrer">Java 官方文档</a>：Java SE 文档入口。</li><li><a href="https://openjdk.org/jeps/444" target="_blank" rel="noopener noreferrer">OpenJDK JEP 444: Virtual Threads</a>：虚拟线程的设计、适用场景和限制。</li><li><a href="https://redis.io/docs/latest/" target="_blank" rel="noopener noreferrer">Redis 官方文档</a>：命令、数据结构、持久化、主从和集群。</li><li><a href="https://kafka.apache.org/documentation/" target="_blank" rel="noopener noreferrer">Apache Kafka 官方文档</a>：主题、分区、副本、生产者和消费者配置。</li><li><a href="https://rocketmq.apache.org/docs/" target="_blank" rel="noopener noreferrer">Apache RocketMQ 官方文档</a>：概念、部署、事务消息和运维。</li><li><a href="https://netty.io/" target="_blank" rel="noopener noreferrer">Netty 官网</a>：框架文档与项目资料。</li><li><a href="https://go.dev/tour/concurrency/1" target="_blank" rel="noopener noreferrer">Go 并发教程（Go Tour）</a>：goroutine 和 channel 的交互式入门。</li><li><a href="https://doc.rust-lang.org/book/" target="_blank" rel="noopener noreferrer">The Rust Programming Language</a>：所有权、借用、生命周期和并发章节。</li><li><a href="https://arthas.aliyun.com/en/" target="_blank" rel="noopener noreferrer">Arthas 官方文档</a>：Java 线上诊断工具使用说明。</li><li>广告技术概念可参考<a href="https://commission.europa.eu/document/download/a88859a5-2d87-49f7-a3bd-ab2d041b61b1_en?filename=JUST_template_comingsoon_standard_12.pdf" target="_blank" rel="noopener noreferrer">欧盟委员会文件（PDF，英文，含程序化广告与 RTB 说明）</a>和文中视频；公司业务与真实技术栈需向招聘方核实。</li></ul>
+<h3>边界与声明</h3>
+<p>本文根据 2027-01-01 的 BOSS 岗位存档和 2027-01-02 打开的完整 JD 整理，是通用学习与面试准备说明，不是招聘方官方资料，也不代表其真实业务、团队、面试流程、题库或录用标准；公司名称、薪资、经验与学历、城市等字段均来自存档，公司信息未经独立核实，最终以招聘方为准。</p>
+<p>这个岗位对零基础读者是长期目标：5-10 年经验、广告行业限定、多语言和多项中间件“精通”，每一条都需要真实项目和时间。对有约 9 年 Java 后端经验的读者，第 5.2 节只是条件式差距分析，不构成个人能力评价。读完本文、看完视频或完成练习项目，不等于满足岗位要求，更不保证获得面试或录用。若内容与招聘方最新信息不一致，以招聘方为准；合同主体、薪资结构、工作地点、业务线和面试安排请直接向招聘方确认。</p>
+</article>
+
+</main>
+<footer class="reading-footer"><span><strong>TAKEOFF</strong><br>视频 · 岗位 · 音乐 · 方向 · 创业 · 终身</span><span>基于岗位存档与公开资料整理，仅供学习、面试与长期培养参考；不构成录用、薪资、职业或收入保证。</span></footer>
+</body>
+</html>
